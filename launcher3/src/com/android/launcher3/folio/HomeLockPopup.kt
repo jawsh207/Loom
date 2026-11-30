@@ -61,7 +61,8 @@ import kotlinx.coroutines.launch
 
 /**
  * Shown when something on a locked home screen is long-pressed: a small card next to it with
- * a button that unlocks the home screen for a while once it has been held down.
+ * a button that unlocks the home screen once it has been held down. The unlock lasts until
+ * "Lock desktop" in the empty-spot menu, leaving Loom or the screen turning off (see [HomeLock]).
  */
 class HomeLockPopup private constructor(
     private val launcher: Launcher,
@@ -126,7 +127,7 @@ class HomeLockPopup private constructor(
 
     private fun unlock() {
         if (!mIsOpen) return
-        HomeLock.unlockForAWhile(launcher)
+        HomeLock.unlock(launcher)
         close(true)
     }
 

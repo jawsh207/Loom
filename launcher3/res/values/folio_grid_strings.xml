@@ -33,12 +33,13 @@
 
     <!-- Lock home screen -->
     <string name="folio_lock_title">Lock home screen</string>
-    <string name="folio_lock_summary">Shortcuts, folders and widgets on the home screen and dock can\'t be moved, removed or added. Apps still open and their menus still work. Touch and hold an empty spot on the home screen to unlock it for 45 seconds.</string>
+    <string name="folio_lock_summary">Shortcuts, folders and widgets on the home screen and dock can\'t be moved, removed or added. Apps still open and their menus still work. Touch and hold an empty spot on the home screen, then hold the button to unlock it. It stays unlocked until you choose Lock desktop from that menu, leave Loom or lock the screen.</string>
     <string name="folio_lock_toast">Home screen is locked. Touch and hold an empty spot to unlock it.</string>
     <string name="folio_lock_popup_title">Home screen locked</string>
-    <string name="folio_lock_popup_body">Touch and hold below to unlock it for 45 seconds. It locks again on its own.</string>
+    <string name="folio_lock_popup_body">Touch and hold below to unlock it. It stays unlocked until you lock it again from an empty spot\'s menu, leave Loom or lock the screen.</string>
     <string name="folio_lock_popup_hold">Hold to unlock</string>
     <string name="folio_lock_popup_action">Unlock home screen</string>
-    <string name="folio_lock_unlocked">Unlocked for 45 seconds</string>
+    <string name="folio_lock_unlocked">Home screen unlocked. Choose Lock desktop from an empty spot\'s menu to lock it again.</string>
+    <string name="folio_lock_desktop">Lock desktop</string>
     <string name="folio_lock_relocked">Home screen locked again</string>
 </resources>

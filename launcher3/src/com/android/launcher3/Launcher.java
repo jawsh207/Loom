@@ -407,6 +407,8 @@ public class Launcher extends StatefulActivity<LauncherState>
         TraceHelper.INSTANCE.beginSection(ON_CREATE_EVT);
         Trace.beginAsyncSection(DISPLAY_WORKSPACE_TRACE_METHOD_NAME, SINGLE_TRACE_COOKIE);
         Trace.beginAsyncSection(DISPLAY_ALL_APPS_TRACE_METHOD_NAME, SINGLE_TRACE_COOKIE);
+        // Loom: lets the home screen lock tell Loom's own screens from other apps.
+        com.android.launcher3.folio.HomeLock.INSTANCE.install(getApplication());
         mStartupLatencyLogger = StartupLatencyLogger.getLogger(this);
         mStartupLatencyLogger.logStart(LAUNCHER_LATENCY_STARTUP_ACTIVITY_ON_CREATE);
 
@@ -936,6 +938,11 @@ public class Launcher extends StatefulActivity<LauncherState>
     @Override
     protected void onStop() {
         super.onStop();
+        // Loom: leaving for another app locks an unlocked home screen again. Loom's own screens
+        // and a rotation (which also stops the launcher) keep the unlock.
+        if (!isChangingConfigurations()) {
+            com.android.launcher3.folio.HomeLock.INSTANCE.onLeftLauncher();
+        }
         hideKeyboard();
         logStopAndResume(false /* isResume */);
         mAppWidgetHolder.setActivityStarted(false);

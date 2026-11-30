@@ -4,8 +4,10 @@
 """Emulator test of the home screen lock and grid changes.
 
 1. Lock the home screen: a long press shows the unlock popup and nothing moves; holding the
-   popup's button unlocks it, and it locks again after 45 seconds; apps dragged from the
-   drawer aren't added; the Grid screen's home screen controls are disabled.
+   popup's button unlocks it, and it stays unlocked (still unlocked after 50 seconds) until
+   "Lock desktop" in an empty spot's menu locks it again (opening Loom's own Home settings
+   doesn't), or the screen turns off; apps dragged
+   from the drawer aren't added; the Grid screen's home screen controls are disabled.
 2. Unlock, change the home screen grid: no warning, and the home screen's icons are all still
    there (devtest_layout.py checks the whole layout in depth).
 3. Change only the drawer columns: no warning, nothing cleared.
@@ -210,12 +212,42 @@ def main():
             log(f"  icon moves while unlocked: {bool(moved) and moved['bounds'] != gallery['bounds']}")
             if moved:
                 x, y = center(moved)
-            time.sleep(max(0, unlocked_at + 48 - time.time()))
-            snap("relocked-toast")
+            time.sleep(max(0, unlocked_at + 50 - time.time()))
             long_press(ex, ey)
-            log(f"  locked again after 45 s: "
+            still = snap("unlocked-after-50s")
+            lock_item = find(still, r"^lock desktop$")
+            log(f"  still unlocked after 50 s (menu offers Lock desktop): "
+                f"{bool(lock_item) and not find(still, 'home screen locked')}")
+            close_popup()
+            # Opening Loom's own Home settings doesn't relock it.
+            open_settings()
+            go_home()
+            long_press(ex, ey)
+            log(f"  opening Home settings keeps it unlocked: "
+                f"{bool(find(snap('unlocked-after-settings'), r'^lock desktop$'))}")
+            close_popup()
+            if lock_item:
+                tap_xy(*center(lock_item))
+                time.sleep(2)
+            long_press(ex, ey)
+            log(f"  Lock desktop locks it again: "
                 f"{bool(find(snap('relocked-press'), 'home screen locked'))}")
             close_popup()
+            # Unlock again, then turn the screen off: it should lock when the screen comes back.
+            long_press(ex, ey)
+            again = find(snap("popup-unlock-again"), r"^hold to unlock$")
+            if again:
+                bx, by = center(again)
+                long_press(bx, by, 1800)
+                sh("input keyevent KEYCODE_POWER")
+                time.sleep(2)
+                sh("input keyevent KEYCODE_WAKEUP")
+                time.sleep(3)
+                go_home()
+                long_press(ex, ey)
+                log(f"  screen off locks it again: "
+                    f"{bool(find(snap('screen-off-relocked'), 'home screen locked'))}")
+                close_popup()
             before = home_icons(snap("home-before-drawer"))
         else:
             log("  !! no hold button")

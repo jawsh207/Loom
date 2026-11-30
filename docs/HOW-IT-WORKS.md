@@ -30,7 +30,8 @@ standard launcher behaviour, plus:
   an open folder, which also renames the folder.
 - **Lock home screen.** Stops anything on the home screen and dock from being moved, removed,
   resized or added. Apps still open and their menus still work. Touching and holding an empty
-  spot offers to unlock it for 45 seconds.
+  spot offers to unlock it. The unlock stays until you choose **Lock desktop** from an empty
+  spot's menu, leave Loom for another app, or turn the screen off.
 - **Gestures.** Double-tap an empty spot to turn the screen off, and swipe down anywhere to
   open the notifications. Turning the screen off needs Loom's accessibility service (Android
   only lets accessibility services lock the screen).

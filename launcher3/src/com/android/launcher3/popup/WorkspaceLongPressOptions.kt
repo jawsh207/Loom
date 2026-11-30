@@ -67,6 +67,19 @@ object WorkspaceLongPressOptions {
                 startWallpaperPicker(ac, v)
             }
         )
+        // Loom: after an unlock from the lock popup, this relocks the home screen.
+        if (com.android.launcher3.folio.HomeLock.isUnlockedFromPopup(ctx)) {
+            add(
+                PopupData(
+                    R.drawable.ic_lock,
+                    R.string.folio_lock_desktop,
+                    SYSTEM_SHORTCUT,
+                    IGNORE,
+                ) { ac, _, _ ->
+                    (ac as? Launcher)?.let { com.android.launcher3.folio.HomeLock.lockNow(it) }
+                }
+            )
+        }
         if (BuildConfig.WIDGETS_ENABLED &&
                 !com.android.launcher3.folio.HomeLock.isLocked(ctx)) {
             add(
