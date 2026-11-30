@@ -21,7 +21,7 @@ on:
       test:
         description: "What to test"
         type: choice
-        options: [feed, feedtop, widgets, grid, apps, icons, theme, dots, backup, layout, a11y, profiles]
+        options: [feed, feedtop, widgets, grid, apps, icons, theme, dots, backup, layout, a11y, profiles, shortcuts]
         default: feed
       flavor:
         description: "System image type to prefer (default, google_apis, aosp_atd...); blank: default"
@@ -219,6 +219,8 @@ jobs:
             python3 build-support/devtest_apps.py out folio.apk testbank1.apk testbank2.apk 2>&1 | tee devtest.log
           elif [ "${{ inputs.test }}" = "grid" ]; then
             python3 build-support/devtest_grid.py out folio.apk 2>&1 | tee devtest.log
+          elif [ "${{ inputs.test }}" = "shortcuts" ]; then
+            python3 build-support/devtest_shortcuts.py out folio.apk 2>&1 | tee devtest.log
           else
             # The local test site, reached from the emulator as 10.0.2.2:8000.
             python3 -m http.server 8000 --directory build-support/devtest-feed > http.log 2>&1 &
