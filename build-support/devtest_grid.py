@@ -218,14 +218,15 @@ def main():
             lock_item = find(still, r"^lock desktop$")
             log(f"  still unlocked after 50 s (menu offers Lock desktop): "
                 f"{bool(lock_item) and not find(still, 'home screen locked')}")
-            close_popup()
             # Opening Loom's own Home settings doesn't relock it.
+            close_popup()
             open_settings()
             go_home()
             long_press(ex, ey)
+            menu = snap("unlocked-after-settings")
             log(f"  opening Home settings keeps it unlocked: "
-                f"{bool(find(snap('unlocked-after-settings'), r'^lock desktop$'))}")
-            close_popup()
+                f"{bool(find(menu, r'^lock desktop$'))}")
+            lock_item = find(menu, r"^lock desktop$")
             if lock_item:
                 tap_xy(*center(lock_item))
                 time.sleep(2)
