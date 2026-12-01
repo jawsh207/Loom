@@ -6,6 +6,7 @@
 1. Long-presses the same home screen icon, then a drawer icon, many times over.
 2. Then, in rounds, does common things first (drawer, Home settings, Recents, the feed, another
    app, screen off, a long press on an empty spot) and long-presses a home icon after each one.
+3. Switches dark mode on and off, which re-creates the launcher, and long-presses again.
 Records whether the menu opened each time. The launcher logs (tag Launcher, "LongPressDiag")
 show why a long press did nothing when it didn't open.
 
@@ -132,6 +133,14 @@ def main():
             close_popup()
             log(f"  round {rnd} after {name}: menu {'opened' if opened else 'DID NOT OPEN'}")
             go_home()
+    # Dark mode re-creates the launcher (Loom doesn't handle that configuration change), as a
+    # wallpaper colour change does. Long-press icons again after each switch.
+    for mode in ("yes", "no"):
+        sh(f"cmd uimode night {mode}")
+        time.sleep(5)
+        go_home()
+        probe(f"night-{mode}-icon", first_home_icon, tries=3)
+        go_home()
     save_logs()
 
 
