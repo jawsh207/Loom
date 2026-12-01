@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+## 0.6.6 (2026-12-01)
+
 - Fixed: locking with the double-tap gesture could open the hold-to-unlock popup when the screen came back on. Power button and screen timeout locks weren't affected.
 
 ## 0.6.5 (2026-12-01)
