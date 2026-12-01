@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+## 0.6.5 (2026-12-01)
+
 - Fixed: icon long presses could stop working after the wallpaper changed, until Loom was restarted.
 
 ## 0.6.4 (2026-11-30)
