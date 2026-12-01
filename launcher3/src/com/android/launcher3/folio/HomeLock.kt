@@ -95,6 +95,7 @@ object HomeLock {
             listening = true
         }
         tempUnlocked = true
+        LongPressLog.log("unlocked from popup")
         registerScreenOff(launcher.applicationContext)
         Toast.makeText(launcher, R.string.folio_lock_unlocked, Toast.LENGTH_SHORT).show()
     }
@@ -155,7 +156,10 @@ object HomeLock {
         if (screenReceiver != null) return
         val receiver = object : BroadcastReceiver() {
             override fun onReceive(c: Context, intent: Intent) {
-                if (intent.action == Intent.ACTION_SCREEN_OFF) endUnlock()
+                if (intent.action == Intent.ACTION_SCREEN_OFF) {
+                    LongPressLog.log("screen off, unlocked=$tempUnlocked")
+                    endUnlock()
+                }
             }
         }
         ContextCompat.registerReceiver(context, receiver,

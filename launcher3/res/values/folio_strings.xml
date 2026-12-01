@@ -101,4 +101,12 @@
     <!-- Home settings: let the home screen turn with the phone -->
     <string name="folio_allow_rotation_title">Allow home screen rotation</string>
     <string name="folio_allow_rotation_summary">Turn with the phone when auto-rotate is on. Off keeps the home screen and Loom\'s settings upright.</string>
+    <!-- Temporary diagnostics for the long-press bug; remove with LongPressLog. -->
+    <string name="folio_long_press_log_title">Long-press log</string>
+    <string name="folio_long_press_log_summary">Recent long presses on icons, and why a menu didn\'t open. Copy it after a failure.</string>
+    <string name="folio_long_press_log_refresh">Refresh</string>
+    <string name="folio_long_press_log_copy">Copy</string>
+    <string name="folio_long_press_log_clear">Clear</string>
+    <string name="folio_long_press_log_copied">Copied</string>
+    <string name="folio_long_press_log_empty">No long presses recorded yet.</string>
 </resources>

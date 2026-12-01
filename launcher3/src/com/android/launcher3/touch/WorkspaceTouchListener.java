@@ -211,6 +211,11 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
 
     @Override
     public void onLongPress(MotionEvent event) {
+        // Loom: temporary log for the unlock-popup bug, see LongPressLog.
+        com.android.launcher3.folio.LongPressLog.log("long press: down=" + event.getDownTime()
+                + " event=" + event.getEventTime() + " now=" + android.os.SystemClock.uptimeMillis()
+                + " doubleTapLockDown=" + mDoubleTapLockDownTime
+                + " source=" + event.getSource());
         // Loom: ignore the long press of a touch that double-tapped to lock (see above).
         if (event.getDownTime() <= mDoubleTapLockDownTime) {
             return;
@@ -230,6 +235,8 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
             return false;
         }
         cancelLongPress();
+        com.android.launcher3.folio.LongPressLog.log("double-tap lock: down=" + event.getDownTime()
+                + " event=" + event.getEventTime() + " now=" + android.os.SystemClock.uptimeMillis());
         mDoubleTapLockDownTime = event.getDownTime();
         DoubleTapToLock.onDoubleTap(mLauncher);
         return true;
