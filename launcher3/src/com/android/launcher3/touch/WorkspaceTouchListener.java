@@ -76,6 +76,11 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
     private final float mTouchSlop;
 
     private int mLongPressState = STATE_CANCELLED;
+    /**
+     * Loom: down time of the tap that double-tapped to lock. Its long press is still scheduled
+     * and fires while the screen is off, which would open the hold-to-unlock popup on unlock.
+     */
+    private long mDoubleTapLockDownTime = Long.MIN_VALUE;
 
     private final GestureDetector mGestureDetector;
     private final BoxSelectionHelper mBoxSelectionHelper;
@@ -206,6 +211,10 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
 
     @Override
     public void onLongPress(MotionEvent event) {
+        // Loom: ignore the long press of a touch that double-tapped to lock (see above).
+        if (event.getDownTime() <= mDoubleTapLockDownTime) {
+            return;
+        }
         if (event.getSource() == InputDevice.SOURCE_MOUSE && shouldEnableMouseInteractionChanges(
                 mWorkspace.getContext())) {
             // Stop mouse long press events from showing the menu.
@@ -221,6 +230,7 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
             return false;
         }
         cancelLongPress();
+        mDoubleTapLockDownTime = event.getDownTime();
         DoubleTapToLock.onDoubleTap(mLauncher);
         return true;
     }
