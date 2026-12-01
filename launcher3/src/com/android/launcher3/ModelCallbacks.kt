@@ -226,6 +226,10 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
     fun clearPendingBinds() {
         pendingExecutor?.cancel() ?: return
         pendingExecutor = null
+        // Loom: the cancelled executor held finishBindingItems, the only thing that clears
+        // workspaceLoading. Without this the workspace stays locked after a rebind (icon long
+        // presses are refused) until Loom is restarted, e.g. after a wallpaper change.
+        workspaceLoading = false
 
         // We might have set this flag previously and forgot to clear it.
         launcher.activityComponent.appsStore.disableDeferUpdatesSilently(

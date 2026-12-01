@@ -63,7 +63,8 @@ public class ItemLongClickListener {
                 // Loom: temporary diagnostic (see LongPressLog): every workspace long press, and why one is refused.
         LongPressLog.log("workspace long press on " + v.getClass().getSimpleName());
         if (!canStartDrag(launcher)) {
-            LongPressLog.log("drag blocked: workspaceLocked="
+            LongPressLog.log("drag blocked: workspaceLoading="
+                    + launcher.isWorkspaceLoading() + " workspaceLocked="
                     + launcher.isWorkspaceLocked() + " dragging="
                     + launcher.getDragController().isDragging() + " splitSelection="
                     + launcher.isSplitSelectionActive());
