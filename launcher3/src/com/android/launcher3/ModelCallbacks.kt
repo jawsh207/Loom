@@ -674,6 +674,16 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
                 tracer.close()
                 emptyList<Void>()
             }
+            // Loom: a cancelled stage skips the rest of the chain, and an exception ends it
+            // silently, so finishBindingItems may never run. Record that, and if this bind is
+            // still the current one, unlock the workspace rather than leave it locked.
+            .whenCompleteAsync({ _, err ->
+                if (err != null) LongPressLog.log("home screen bind failed: $err")
+                if (activeBindTask.get() === taskTracker && workspaceLoading) {
+                    LongPressLog.log("home screen bind ended without finishing; unlocking")
+                    workspaceLoading = false
+                }
+            }, MAIN_EXECUTOR)
     }
 
     override fun bindExtraContainerItems(item: FixedContainerItems) {
