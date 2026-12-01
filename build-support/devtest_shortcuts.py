@@ -3,15 +3,17 @@
 # SPDX-License-Identifier: Apache-2.0
 """Emulator probe of long-pressing app icons for their shortcut menu.
 
-Long-presses the same home screen icon, then a drawer icon, many times over and records each
-time whether the menu opened. The launcher logs (tag Launcher, "LongPressDiag") show why a
-long press did nothing when it didn't open.
+1. Long-presses the same home screen icon, then a drawer icon, many times over.
+2. Then, in rounds, does common things first (drawer, Home settings, Recents, the feed, another
+   app, screen off, a long press on an empty spot) and long-presses a home icon after each one.
+Records whether the menu opened each time. The launcher logs (tag Launcher, "LongPressDiag")
+show why a long press did nothing when it didn't open.
 
 usage: devtest_shortcuts.py OUT_DIR LOOM_APK"""
 
 import time
 
-from devtest import find, log, save_logs, screen_size, setup_home, snap
+from devtest import PKG, find, log, save_logs, screen_size, setup_home, sh, snap
 from devtest_grid import center, close_popup, go_home, long_press, open_drawer
 
 TRIES = 15
@@ -54,6 +56,61 @@ def probe(label, pick, tries=TRIES):
     log(f"  {label} results: {results}")
 
 
+def do_drawer():
+    open_drawer("before-drawer")
+    close_popup()
+
+
+def do_home_settings():
+    sh(f"am start -a android.intent.action.APPLICATION_PREFERENCES -p {PKG}")
+    time.sleep(4)
+    close_popup()
+
+
+def do_recents():
+    sh("input keyevent KEYCODE_APP_SWITCH")
+    time.sleep(2)
+    sh("input keyevent KEYCODE_HOME")
+    time.sleep(2)
+
+
+def do_feed():
+    w, h = screen_size()
+    sh(f"input swipe 20 {h // 2} {w * 3 // 4} {h // 2} 300")
+    time.sleep(2)
+    close_popup()
+
+
+def do_other_app():
+    sh("am start -a android.settings.SETTINGS")
+    time.sleep(3)
+    close_popup()
+
+
+def do_screen_off():
+    sh("input keyevent KEYCODE_POWER")
+    time.sleep(2)
+    sh("input keyevent KEYCODE_WAKEUP")
+    time.sleep(2)
+
+
+def do_empty_spot_menu():
+    w, h = screen_size()
+    long_press(w // 2, h * 4 // 5)
+    close_popup()
+
+
+ACTIONS = [
+    ("drawer", do_drawer),
+    ("home-settings", do_home_settings),
+    ("recents", do_recents),
+    ("feed", do_feed),
+    ("other-app", do_other_app),
+    ("screen-off", do_screen_off),
+    ("empty-spot-menu", do_empty_spot_menu),
+]
+
+
 def main():
     setup_home()
     go_home()
@@ -61,6 +118,20 @@ def main():
     go_home()
     open_drawer("shortcuts-drawer")
     probe("drawer-icon", first_drawer_icon)
+    go_home()
+    for rnd in range(3):
+        for name, action in ACTIONS:
+            action()
+            go_home()
+            node = first_home_icon(snap(f"round{rnd}-{name}-pick"))
+            if node is None:
+                log(f"  !! no home icon after {name}")
+                continue
+            long_press(*center(node))
+            opened = menu_open(f"round{rnd}-{name}-menu")
+            close_popup()
+            log(f"  round {rnd} after {name}: menu {'opened' if opened else 'DID NOT OPEN'}")
+            go_home()
     save_logs()
 
 
