@@ -2423,9 +2423,6 @@ public class Launcher extends StatefulActivity<LauncherState>
     public void showDefaultOptions(float x, float y) {
         // Folio: on a locked home screen, a long press offers to unlock it instead.
         if (com.android.launcher3.folio.HomeLock.isLocked(this)) {
-            // Loom: temporary log for the unlock-popup bug, see LongPressLog.
-            com.android.launcher3.folio.LongPressLog.log("locked popup opened via "
-                    + com.android.launcher3.folio.LongPressLog.callers());
             com.android.launcher3.folio.HomeLock.onLockedLongPressAt(this, x, y);
             return;
         }

@@ -355,14 +355,6 @@ public class SettingsActivity extends FragmentActivity
                         return true;
                     });
                     return true;
-                case "pref_folio_long_press_log":
-                    // Loom: temporary long-press log, see LongPressLog.
-                    preference.setOnPreferenceClickListener(p -> {
-                        startActivity(new Intent(getContext(),
-                                com.android.launcher3.folio.LongPressLogActivity.class));
-                        return true;
-                    });
-                    return true;
                 case "pref_folio_backup":
                     // Folio: Backup & restore.
                     preference.setOnPreferenceClickListener(p -> {

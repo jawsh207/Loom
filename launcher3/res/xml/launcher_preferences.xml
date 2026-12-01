@@ -92,11 +92,6 @@
             android:title="@string/folio_backup_title"
             android:summary="@string/folio_backup_summary"
             android:persistent="false" />
-        <Preference
-            android:key="pref_folio_long_press_log"
-            android:title="@string/folio_long_press_log_title"
-            android:summary="@string/folio_long_press_log_summary"
-            android:persistent="false" />
     </PreferenceCategory>
 
     <PreferenceCategory android:key="group_lock" android:persistent="false">
