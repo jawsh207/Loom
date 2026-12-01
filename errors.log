@@ -1,0 +1,19 @@
+446:/home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:32: error: cannot find symbol
+449:  symbol:   class ActivityThread
+450:  location: package android.app
+451:/home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:148: error: cannot find symbol
+454:  symbol:   variable ActivityThread
+455:  location: class Utilities
+456:/home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:151: error: cannot find symbol
+459:  symbol:   method isInstrumenting()
+460:  location: variable instrumentation of type Instrumentation
+496:* What went wrong:
+499:  /home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:32: error: cannot find symbol
+502:    symbol:   class ActivityThread
+503:    location: package android.app
+504:  /home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:148: error: cannot find symbol
+507:    symbol:   variable ActivityThread
+508:    location: class Utilities
+509:  /home/runner/work/Loom/Loom/launcher3/src/com/android/launcher3/Utilities.java:151: error: cannot find symbol
+512:    symbol:   method isInstrumenting()
+513:    location: variable instrumentation of type Instrumentation
