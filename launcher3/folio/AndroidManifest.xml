@@ -140,12 +140,6 @@
 
         <!-- Backup & restore -->
         <activity
-            android:name="com.android.launcher3.folio.LongPressLogActivity"
-            android:label="@string/folio_long_press_log_title"
-            android:theme="@style/FolioFeedSettings"
-            android:exported="false"
-            android:parentActivityName="com.android.launcher3.settings.SettingsActivity" />
-        <activity
             android:name="com.android.launcher3.folio.BackupActivity"
             android:label="@string/folio_backup_title"
             android:theme="@style/FolioFeedSettings"

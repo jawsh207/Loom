@@ -35,7 +35,6 @@ import com.android.launcher3.model.data.WorkspaceChangeEvent.UpdateEvent
 import com.android.launcher3.model.data.WorkspaceData
 import com.android.launcher3.popup.PopupContainer
 import com.android.launcher3.util.Executors
-import com.android.launcher3.folio.LongPressLog
 import com.android.launcher3.util.Executors.MAIN_EXECUTOR
 import com.android.launcher3.util.Executors.UI_HELPER_EXECUTOR
 import com.android.launcher3.util.HybridHotseatOrganizer
@@ -67,7 +66,6 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
 
     var pendingExecutor: ViewOnDrawExecutor? = null
     var workspaceLoading = true
-    private var loadGeneration = 0
 
     var hybridHotseatOrganizer: HybridHotseatOrganizer? = null
 
@@ -141,15 +139,6 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
             AbstractFloatingView.TYPE_ALL and AbstractFloatingView.TYPE_REBIND_SAFE.inv(),
         )
         workspaceLoading = true
-        // Loom: if this bind's finish step is dropped, the workspace stays locked until Loom
-        // restarts (icon long presses are refused). Unlock if no finish comes after a while.
-        val generation = ++loadGeneration
-        MAIN_EXECUTOR.handler.postDelayed({
-            if (workspaceLoading && generation == loadGeneration) {
-                LongPressLog.log("workspace still loading after $LOADING_TIMEOUT_MS ms; unlocking")
-                workspaceLoading = false
-            }
-        }, LOADING_TIMEOUT_MS)
 
         // Clear the workspace because it's going to be rebound
         launcher.dragController.cancelDrag()
@@ -675,12 +664,12 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
                 emptyList<Void>()
             }
             // Loom: a cancelled stage skips the rest of the chain, and an exception ends it
-            // silently, so finishBindingItems may never run. Record that, and if this bind is
-            // still the current one, unlock the workspace rather than leave it locked.
+            // silently, so finishBindingItems may never run. Log that, and if this bind is still
+            // the current one, unlock the workspace rather than leave it locked.
             .whenCompleteAsync({ _, err ->
-                if (err != null) LongPressLog.log("home screen bind failed: $err")
+                if (err != null) Log.e(TAG, "Home screen bind failed", err)
                 if (activeBindTask.get() === taskTracker && workspaceLoading) {
-                    LongPressLog.log("home screen bind ended without finishing; unlocking")
+                    Log.e(TAG, "Home screen bind ended without finishing; unlocking")
                     workspaceLoading = false
                 }
             }, MAIN_EXECUTOR)
@@ -694,6 +683,3 @@ class ModelCallbacks(private var launcher: Launcher) : BgDataModel.Callbacks {
         private const val TAG = "ModelCallbacks"
     }
 }
-
-/** Loom: how long the workspace may stay locked for loading before it's unlocked anyway. */
-private const val LOADING_TIMEOUT_MS = 5_000L

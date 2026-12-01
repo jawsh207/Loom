@@ -69,7 +69,6 @@ public interface WorkspaceLayoutManager {
             // throws, which stops the rest of the bind. The view was inflated for this item, so
             // put the tag back.
             child.setTag(info);
-            com.android.launcher3.folio.LongPressLog.log("restored a missing tag on " + info.title);
         }
 
         addInScreen(child, info.container, presenterPos.screenId, x, y, info.spanX, info.spanY);

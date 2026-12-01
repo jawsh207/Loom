@@ -25,7 +25,6 @@ import static com.android.launcher3.LauncherState.OVERVIEW;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ALLAPPS_ITEM_LONG_PRESSED;
 
 import android.view.View;
-import com.android.launcher3.folio.LongPressLog;
 import android.view.View.OnLongClickListener;
 
 import com.android.launcher3.DropTarget;
@@ -60,16 +59,7 @@ public class ItemLongClickListener {
             TestLogging.recordEvent(TestProtocol.SEQUENCE_MAIN, "onWorkspaceItemLongClick");
         }
         Launcher launcher = Launcher.getLauncher(v.getContext());
-                // Loom: temporary diagnostic (see LongPressLog): every workspace long press, and why one is refused.
-        LongPressLog.log("workspace long press on " + v.getClass().getSimpleName());
-        if (!canStartDrag(launcher)) {
-            LongPressLog.log("drag blocked: workspaceLoading="
-                    + launcher.isWorkspaceLoading() + " workspaceLocked="
-                    + launcher.isWorkspaceLocked() + " dragging="
-                    + launcher.getDragController().isDragging() + " splitSelection="
-                    + launcher.isSplitSelectionActive());
-            return false;
-        }
+        if (!canStartDrag(launcher)) return false;
         if (!launcher.isInState(NORMAL)
                 && !launcher.isInState(OVERVIEW)
                 && !launcher.isInState(EDIT_MODE)) {
@@ -110,12 +100,7 @@ public class ItemLongClickListener {
                 ? ((BubbleTextHolder) view).getBubbleText()
                 : view;
         Launcher launcher = Launcher.getLauncher(v.getContext());
-                // Loom: temporary diagnostic (see LongPressLog): every drawer long press, and why one is refused.
-        LongPressLog.log("drawer long press on " + v.getClass().getSimpleName());
-        if (!canStartAllAppsItemDrag(launcher)) {
-            LongPressLog.log("drawer drag blocked: " + canStartDrag(launcher));
-            return false;
-        }
+        if (!canStartAllAppsItemDrag(launcher)) return false;
         if (com.android.launcher3.folio.HomeLock.isLocked(launcher)) return com.android.launcher3.folio.HomeLock.onLockedLongPress(launcher, v);
 
         StatsLogger logger = launcher.getStatsLogManager().logger();
