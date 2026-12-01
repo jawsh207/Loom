@@ -17,7 +17,7 @@
 package com.android.launcher3.touch
 
 import android.view.View
-import android.util.Log
+import com.android.launcher3.folio.LongPressLog
 import com.android.launcher3.BubbleTextView
 import com.android.launcher3.DropTarget.DragObject
 import com.android.launcher3.Launcher
@@ -80,9 +80,9 @@ abstract class BaseItemCustomActionsListener : CustomActionsListener {
 
         when {
             hasFlags(actionMask, ACTION_POPUP_MENU or ACTION_START_DRAG) -> {
-                // Loom: temporary diagnostic (LongPressDiag), remove once the shortcut bug is found.: a long click that nothing handled.
+                // Loom: temporary diagnostic (see LongPressLog): a long click that nothing handled.
                 if (!target.performLongClick()) {
-                    Log.d("Launcher", "LongPressDiag: performLongClick returned false on " +
+                    LongPressLog.log("performLongClick returned false on " +
                         target.javaClass.simpleName)
                 }
             }

@@ -18,7 +18,7 @@ package com.android.launcher3.popup
 
 import android.content.Context
 import android.os.Trace
-import android.util.Log
+import com.android.launcher3.folio.LongPressLog
 import android.view.View
 import com.android.launcher3.BubbleTextView
 import com.android.launcher3.Flags
@@ -46,19 +46,16 @@ class PopupControllerForAppIcon<T> : PopupController<T> where T : Context, T : A
             val openPopup = PopupContainer.getOpen(activityContext)
             if (openPopup != null) {
                 // There is already an items container open, so don't open this one.
-                // Loom: temporary diagnostic (LongPressDiag), remove once the shortcut bug is found.: logs the open popup's icon, to find stale popups.
-                Log.d("Launcher", "LongPressDiag: popup already open, originalView=" +
+                // Loom: temporary diagnostic (see LongPressLog): which open popup is in the way.
+                LongPressLog.log("popup already open, originalView=" +
                     openPopup.originalView + " attached=" +
                     (openPopup.originalView as? View)?.isAttachedToWindow + " item=" +
                     item.title)
-                // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
-                android.widget.Toast.makeText(activityContext,
-                    "Loom diag: another menu is still open", android.widget.Toast.LENGTH_LONG).show()
                 icon.clearFocus()
                 return null
             }
             if (!ShortcutUtil.supportsShortcuts(item)) {
-                Log.d("Launcher", "LongPressDiag: item does not support shortcuts: " + item.itemType)
+                LongPressLog.log("item does not support shortcuts: " + item.itemType)
                 return null
             }
             val popupDataProvider = activityContext.activityComponent.popupDataProvider
@@ -106,6 +103,7 @@ class PopupControllerForAppIcon<T> : PopupController<T> where T : Context, T : A
             }
             activityContext.refreshAndBindWidgetsForPackageUser(PackageUserKey.fromItemInfo(item))
             container.requestFocus()
+            LongPressLog.log("menu opened for " + item.title)
         } finally {
             logEvent(activityContext.statsLogManager, item.itemType, PopupEvent.OPEN)
             Trace.endSection()

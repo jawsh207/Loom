@@ -25,7 +25,7 @@ import static com.android.launcher3.LauncherState.OVERVIEW;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_ALLAPPS_ITEM_LONG_PRESSED;
 
 import android.view.View;
-import android.util.Log;
+import com.android.launcher3.folio.LongPressLog;
 import android.view.View.OnLongClickListener;
 
 import com.android.launcher3.DropTarget;
@@ -60,18 +60,13 @@ public class ItemLongClickListener {
             TestLogging.recordEvent(TestProtocol.SEQUENCE_MAIN, "onWorkspaceItemLongClick");
         }
         Launcher launcher = Launcher.getLauncher(v.getContext());
-        // Loom: temporary diagnostic (LongPressDiag), remove once the shortcut bug is found.: every workspace long press, and why one is refused.
-        Log.d("Launcher", "LongPressDiag: workspace long press on " + v.getClass().getSimpleName());
+                // Loom: temporary diagnostic (see LongPressLog): every workspace long press, and why one is refused.
+        LongPressLog.log("workspace long press on " + v.getClass().getSimpleName());
         if (!canStartDrag(launcher)) {
-            Log.d("Launcher", "LongPressDiag: drag blocked: workspaceLocked="
+            LongPressLog.log("drag blocked: workspaceLocked="
                     + launcher.isWorkspaceLocked() + " dragging="
                     + launcher.getDragController().isDragging() + " splitSelection="
                     + launcher.isSplitSelectionActive());
-            // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
-            android.widget.Toast.makeText(launcher, "Loom diag: drag blocked (workspaceLocked="
-                    + launcher.isWorkspaceLocked() + ", dragging="
-                    + launcher.getDragController().isDragging() + ", split="
-                    + launcher.isSplitSelectionActive() + ")", android.widget.Toast.LENGTH_LONG).show();
             return false;
         }
         if (!launcher.isInState(NORMAL)
@@ -114,15 +109,10 @@ public class ItemLongClickListener {
                 ? ((BubbleTextHolder) view).getBubbleText()
                 : view;
         Launcher launcher = Launcher.getLauncher(v.getContext());
-        // Loom: temporary diagnostic (LongPressDiag), remove once the shortcut bug is found.: every drawer long press, and why one is refused.
-        Log.d("Launcher", "LongPressDiag: drawer long press on " + v.getClass().getSimpleName());
+                // Loom: temporary diagnostic (see LongPressLog): every drawer long press, and why one is refused.
+        LongPressLog.log("drawer long press on " + v.getClass().getSimpleName());
         if (!canStartAllAppsItemDrag(launcher)) {
-            Log.d("Launcher", "LongPressDiag: drawer drag blocked: " + canStartDrag(launcher));
-            // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
-            android.widget.Toast.makeText(launcher, "Loom diag: drawer drag blocked (workspaceLocked="
-                    + launcher.isWorkspaceLocked() + ", dragging="
-                    + launcher.getDragController().isDragging() + ", split="
-                    + launcher.isSplitSelectionActive() + ")", android.widget.Toast.LENGTH_LONG).show();
+            LongPressLog.log("drawer drag blocked: " + canStartDrag(launcher));
             return false;
         }
         if (com.android.launcher3.folio.HomeLock.isLocked(launcher)) return com.android.launcher3.folio.HomeLock.onLockedLongPress(launcher, v);
