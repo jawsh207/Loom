@@ -81,6 +81,8 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
      * and fires while the screen is off, which would open the hold-to-unlock popup on unlock.
      */
     private long mDoubleTapLockDownTime = Long.MIN_VALUE;
+    /** Set by onDoubleTap; the next touch-down is the second tap that locked the screen. */
+    private boolean mDoubleTapLockPending;
 
     private final GestureDetector mGestureDetector;
     private final BoxSelectionHelper mBoxSelectionHelper;
@@ -108,6 +110,12 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
 
         int action = ev.getActionMasked();
         if (action == ACTION_DOWN) {
+            if (mDoubleTapLockPending) {
+                // Loom: GestureDetector reports a double-tap with the first tap's event, so the
+                // second tap (this touch) is the one whose long press must be ignored.
+                mDoubleTapLockDownTime = ev.getDownTime();
+                mDoubleTapLockPending = false;
+            }
             // Check if we can handle long press.
             boolean handleLongPress = canHandleLongPress();
 
@@ -237,7 +245,7 @@ public class WorkspaceTouchListener extends GestureDetector.SimpleOnGestureListe
         cancelLongPress();
         com.android.launcher3.folio.LongPressLog.log("double-tap lock: down=" + event.getDownTime()
                 + " event=" + event.getEventTime() + " now=" + android.os.SystemClock.uptimeMillis());
-        mDoubleTapLockDownTime = event.getDownTime();
+        mDoubleTapLockPending = true;
         DoubleTapToLock.onDoubleTap(mLauncher);
         return true;
     }
