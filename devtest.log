@@ -1,0 +1,158 @@
+system ready
+system ready
+system ready
+Performing Streamed Install
+Success
+
+Success
+
+setup 0: home role=app.folio.launcher top=topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[01-home-icon-pick0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[02-home-icon-menu0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[03-home-icon-pick1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[04-home-icon-menu1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[05-home-icon-pick2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[06-home-icon-menu2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[07-home-icon-pick3] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[08-home-icon-menu3] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[09-home-icon-pick4] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[10-home-icon-menu4] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[11-home-icon-pick5] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[12-home-icon-menu5] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[13-home-icon-pick6] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[14-home-icon-menu6] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[15-home-icon-pick7] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[16-home-icon-menu7] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[17-home-icon-pick8] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[18-home-icon-menu8] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[19-home-icon-pick9] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[20-home-icon-menu9] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[21-home-icon-pick10] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[22-home-icon-menu10] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[23-home-icon-pick11] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[24-home-icon-menu11] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[25-home-icon-pick12] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[26-home-icon-menu12] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[27-home-icon-pick13] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[28-home-icon-menu13] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[29-home-icon-pick14] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[30-home-icon-menu14] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  home-icon: menu opened 15 of 15 long presses
+  home-icon results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+[31-shortcuts-drawer-0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[32-shortcuts-drawer-1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[33-drawer-icon-pick0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[34-drawer-icon-menu0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[35-drawer-icon-pick1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[36-drawer-icon-menu1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[37-drawer-icon-pick2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[38-drawer-icon-menu2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[39-drawer-icon-pick3] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[40-drawer-icon-menu3] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[41-drawer-icon-pick4] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[42-drawer-icon-menu4] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[43-drawer-icon-pick5] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[44-drawer-icon-menu5] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[45-drawer-icon-pick6] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[46-drawer-icon-menu6] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[47-drawer-icon-pick7] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[48-drawer-icon-menu7] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[49-drawer-icon-pick8] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[50-drawer-icon-menu8] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[51-drawer-icon-pick9] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[52-drawer-icon-menu9] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[53-drawer-icon-pick10] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[54-drawer-icon-menu10] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[55-drawer-icon-pick11] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[56-drawer-icon-menu11] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[57-drawer-icon-pick12] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[58-drawer-icon-menu12] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[59-drawer-icon-pick13] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[60-drawer-icon-menu13] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[61-drawer-icon-pick14] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[62-drawer-icon-menu14] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  drawer-icon: menu opened 15 of 15 long presses
+  drawer-icon results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+[63-before-drawer-0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[64-before-drawer-1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[65-round0-drawer-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[66-round0-drawer-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after drawer: menu opened
+[67-round0-home-settings-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[68-round0-home-settings-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after home-settings: menu opened
+[69-round0-recents-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[70-round0-recents-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after recents: menu opened
+[71-round0-feed-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[72-round0-feed-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after feed: menu opened
+[73-round0-other-app-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[74-round0-other-app-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after other-app: menu opened
+[75-round0-screen-off-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[76-round0-screen-off-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after screen-off: menu opened
+[77-round0-empty-spot-menu-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[78-round0-empty-spot-menu-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 0 after empty-spot-menu: menu opened
+[79-before-drawer-0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[80-round1-drawer-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[81-round1-drawer-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after drawer: menu opened
+[82-round1-home-settings-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[83-round1-home-settings-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after home-settings: menu opened
+[84-round1-recents-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[85-round1-recents-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after recents: menu opened
+[86-round1-feed-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[87-round1-feed-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after feed: menu opened
+[88-round1-other-app-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[89-round1-other-app-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after other-app: menu opened
+[90-round1-screen-off-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[91-round1-screen-off-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after screen-off: menu opened
+[92-round1-empty-spot-menu-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[93-round1-empty-spot-menu-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 1 after empty-spot-menu: menu opened
+[94-before-drawer-0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[95-round2-drawer-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[96-round2-drawer-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after drawer: menu opened
+[97-round2-home-settings-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[98-round2-home-settings-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after home-settings: menu opened
+[99-round2-recents-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[100-round2-recents-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after recents: menu opened
+[101-round2-feed-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[102-round2-feed-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after feed: menu opened
+[103-round2-other-app-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[104-round2-other-app-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after other-app: menu opened
+[105-round2-screen-off-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[106-round2-screen-off-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after screen-off: menu opened
+[107-round2-empty-spot-menu-pick] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[108-round2-empty-spot-menu-menu] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  round 2 after empty-spot-menu: menu opened
+[109-night-yes-icon-pick0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[110-night-yes-icon-menu0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[111-night-yes-icon-pick1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[112-night-yes-icon-menu1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[113-night-yes-icon-pick2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[114-night-yes-icon-menu2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  night-yes-icon: menu opened 3 of 3 long presses
+  night-yes-icon results: [True, True, True]
+[115-night-no-icon-pick0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[116-night-no-icon-menu0] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[117-night-no-icon-pick1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[118-night-no-icon-menu1] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[119-night-no-icon-pick2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[120-night-no-icon-menu2] activity: topResumedActivity=ActivityRecord{163875835 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  night-no-icon: menu opened 3 of 3 long presses
+  night-no-icon results: [True, True, True]

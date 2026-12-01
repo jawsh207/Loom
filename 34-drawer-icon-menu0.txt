@@ -1,0 +1,22 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[0, 0, 1080, 2400] text='' desc='' id=app.folio.launcher:id/launcher click=false
+[0, 0, 1080, 2400] text='' desc='' id=app.folio.launcher:id/drag_layer click=false
+[82, 152, 649, 842] text='' desc='' id=app.folio.launcher:id/popup_container click=false
+[82, 152, 649, 700] text='' desc='' id=app.folio.launcher:id/system_shortcuts_container click=false
+[82, 152, 649, 289] text='' desc='' id=app.folio.launcher:id/system_shortcut click=true
+[82, 152, 649, 289] text='App info' desc='' id=app.folio.launcher:id/bubble_text click=false
+[124, 194, 177, 247] text='' desc='' id=app.folio.launcher:id/icon click=false
+[82, 289, 649, 426] text='' desc='' id=app.folio.launcher:id/system_shortcut click=true
+[82, 289, 649, 426] text='Rename' desc='' id=app.folio.launcher:id/bubble_text click=false
+[124, 331, 177, 384] text='' desc='' id=app.folio.launcher:id/icon click=false
+[82, 426, 649, 563] text='' desc='' id=app.folio.launcher:id/system_shortcut click=true
+[82, 426, 649, 563] text='Add to tab' desc='' id=app.folio.launcher:id/bubble_text click=false
+[124, 468, 177, 521] text='' desc='' id=app.folio.launcher:id/icon click=false
+[82, 563, 649, 700] text='' desc='' id=app.folio.launcher:id/system_shortcut click=true
+[82, 563, 649, 700] text='Hide' desc='' id=app.folio.launcher:id/bubble_text click=false
+[124, 605, 177, 658] text='' desc='' id=app.folio.launcher:id/icon click=false
+[82, 705, 649, 842] text='' desc='' id=app.folio.launcher:id/deep_shortcuts_container click=false
+[82, 705, 649, 842] text='' desc='' id=app.folio.launcher:id/deep_shortcut_material click=false
+[82, 705, 649, 842] text='Images' desc='Images' id=app.folio.launcher:id/bubble_text click=true
+[108, 727, 200, 819] text='' desc='' id=app.folio.launcher:id/icon click=false
+[523, 710, 649, 836] text='' desc='Add to home screen' id=app.folio.launcher:id/deep_shortcut_add_button click=true

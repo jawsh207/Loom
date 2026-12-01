@@ -1,0 +1,972 @@
+--------- beginning of system
+12-01 01:00:31.982   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:00:31.985   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:00:39.003   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:00:39.005   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+--------- beginning of main
+12-01 01:00:42.256  2737  2737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:00:42.258  2737  2737 I AndroidRuntime: Using default boot image
+12-01 01:00:42.258  2737  2737 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:00:42.330  2737  2737 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:00:43.354  2737  2737 D AndroidRuntime: Shutting down VM
+12-01 01:00:44.629  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:00:44.637  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:00:44.638   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:00:47.611  2774  2774 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:00:47.614  2774  2774 I AndroidRuntime: Using default boot image
+12-01 01:00:47.614  2774  2774 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:00:47.686  2774  2774 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:00:48.704  2774  2774 D AndroidRuntime: Shutting down VM
+12-01 01:00:51.755  2804  2804 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:00:51.757  2804  2804 I AndroidRuntime: Using default boot image
+12-01 01:00:51.757  2804  2804 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:00:51.828  2804  2804 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:00:52.846  2804  2804 D AndroidRuntime: Shutting down VM
+12-01 01:00:54.123  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:00:54.129  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:00:54.132   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:00:57.111  2839  2839 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:00:57.114  2839  2839 I AndroidRuntime: Using default boot image
+12-01 01:00:57.114  2839  2839 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:00:57.184  2839  2839 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:00:58.203  2839  2839 D AndroidRuntime: Shutting down VM
+12-01 01:01:01.296  2868  2868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:01.298  2868  2868 I AndroidRuntime: Using default boot image
+12-01 01:01:01.298  2868  2868 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:01.368  2868  2868 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:02.388  2868  2868 D AndroidRuntime: Shutting down VM
+12-01 01:01:03.668  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:03.674  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:03.676   660  1563 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:06.705  2903  2903 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:06.708  2903  2903 I AndroidRuntime: Using default boot image
+12-01 01:01:06.708  2903  2903 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:06.777  2903  2903 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:07.797  2903  2903 D AndroidRuntime: Shutting down VM
+12-01 01:01:10.848  2931  2931 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:10.850  2931  2931 I AndroidRuntime: Using default boot image
+12-01 01:01:10.850  2931  2931 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:10.920  2931  2931 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:11.940  2931  2931 D AndroidRuntime: Shutting down VM
+12-01 01:01:13.215  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:13.220  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:13.223   660  1563 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:16.204  2966  2966 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:16.207  2966  2966 I AndroidRuntime: Using default boot image
+12-01 01:01:16.207  2966  2966 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:16.276  2966  2966 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:17.296  2966  2966 D AndroidRuntime: Shutting down VM
+12-01 01:01:20.340  2994  2994 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:20.342  2994  2994 I AndroidRuntime: Using default boot image
+12-01 01:01:20.342  2994  2994 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:20.416  2994  2994 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:21.438  2994  2994 D AndroidRuntime: Shutting down VM
+12-01 01:01:22.715  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:22.721  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:22.721   660   675 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:25.712  3029  3029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:25.714  3029  3029 I AndroidRuntime: Using default boot image
+12-01 01:01:25.714  3029  3029 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:25.785  3029  3029 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:26.806  3029  3029 D AndroidRuntime: Shutting down VM
+12-01 01:01:29.852  3057  3057 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:29.855  3057  3057 I AndroidRuntime: Using default boot image
+12-01 01:01:29.855  3057  3057 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:29.923  3057  3057 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:30.942  3057  3057 D AndroidRuntime: Shutting down VM
+12-01 01:01:32.242  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:32.248  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:32.248   660  1165 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:35.228  3093  3093 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:35.230  3093  3093 I AndroidRuntime: Using default boot image
+12-01 01:01:35.230  3093  3093 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:35.301  3093  3093 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:36.320  3093  3093 D AndroidRuntime: Shutting down VM
+12-01 01:01:39.375  3121  3121 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:39.378  3121  3121 I AndroidRuntime: Using default boot image
+12-01 01:01:39.378  3121  3121 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:39.451  3121  3121 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:40.471  3121  3121 D AndroidRuntime: Shutting down VM
+12-01 01:01:41.751  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:41.757  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:41.759   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:44.742  3156  3156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:44.745  3156  3156 I AndroidRuntime: Using default boot image
+12-01 01:01:44.745  3156  3156 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:44.817  3156  3156 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:45.833  3156  3156 D AndroidRuntime: Shutting down VM
+12-01 01:01:48.885  3184  3184 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:48.888  3184  3184 I AndroidRuntime: Using default boot image
+12-01 01:01:48.888  3184  3184 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:48.959  3184  3184 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:49.981  3184  3184 D AndroidRuntime: Shutting down VM
+12-01 01:01:51.262  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:01:51.268  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:01:51.268   660   675 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:01:54.243  3219  3219 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:54.246  3219  3219 I AndroidRuntime: Using default boot image
+12-01 01:01:54.246  3219  3219 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:54.317  3219  3219 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:55.335  3219  3219 D AndroidRuntime: Shutting down VM
+12-01 01:01:58.388  3247  3247 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:01:58.391  3247  3247 I AndroidRuntime: Using default boot image
+12-01 01:01:58.391  3247  3247 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:01:58.464  3247  3247 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:01:59.484  3247  3247 D AndroidRuntime: Shutting down VM
+12-01 01:02:00.765  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:00.771  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:00.774   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:03.760  3282  3282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:03.762  3282  3282 I AndroidRuntime: Using default boot image
+12-01 01:02:03.763  3282  3282 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:03.832  3282  3282 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:04.853  3282  3282 D AndroidRuntime: Shutting down VM
+12-01 01:02:07.906  3310  3310 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:07.909  3310  3310 I AndroidRuntime: Using default boot image
+12-01 01:02:07.909  3310  3310 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:07.979  3310  3310 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:08.999  3310  3310 D AndroidRuntime: Shutting down VM
+12-01 01:02:10.281  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:10.288  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:10.291   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:13.275  3345  3345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:13.277  3345  3345 I AndroidRuntime: Using default boot image
+12-01 01:02:13.277  3345  3345 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:13.348  3345  3345 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:14.376  3345  3345 D AndroidRuntime: Shutting down VM
+12-01 01:02:17.444  3373  3373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:17.447  3373  3373 I AndroidRuntime: Using default boot image
+12-01 01:02:17.447  3373  3373 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:17.520  3373  3373 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:18.541  3373  3373 D AndroidRuntime: Shutting down VM
+12-01 01:02:19.818  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:19.823  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:19.824   660  1165 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:22.814  3408  3408 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:22.816  3408  3408 I AndroidRuntime: Using default boot image
+12-01 01:02:22.816  3408  3408 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:22.886  3408  3408 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:23.907  3408  3408 D AndroidRuntime: Shutting down VM
+12-01 01:02:26.956  3437  3437 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:26.959  3437  3437 I AndroidRuntime: Using default boot image
+12-01 01:02:26.959  3437  3437 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:27.031  3437  3437 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:28.055  3437  3437 D AndroidRuntime: Shutting down VM
+12-01 01:02:29.337  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:29.345  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:29.349   660  2038 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:32.324  3472  3472 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:32.326  3472  3472 I AndroidRuntime: Using default boot image
+12-01 01:02:32.326  3472  3472 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:32.396  3472  3472 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:33.416  3472  3472 D AndroidRuntime: Shutting down VM
+12-01 01:02:36.461  3500  3500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:36.463  3500  3500 I AndroidRuntime: Using default boot image
+12-01 01:02:36.463  3500  3500 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:36.531  3500  3500 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:37.549  3500  3500 D AndroidRuntime: Shutting down VM
+12-01 01:02:38.825  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:38.830  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:38.834   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:41.804  3535  3535 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:41.807  3535  3535 I AndroidRuntime: Using default boot image
+12-01 01:02:41.807  3535  3535 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:41.875  3535  3535 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:42.897  3535  3535 D AndroidRuntime: Shutting down VM
+12-01 01:02:45.944  3563  3563 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:45.946  3563  3563 I AndroidRuntime: Using default boot image
+12-01 01:02:45.946  3563  3563 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:46.016  3563  3563 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:47.044  3563  3563 D AndroidRuntime: Shutting down VM
+12-01 01:02:48.345  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:48.350  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:48.353   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:02:51.325  3599  3599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:51.327  3599  3599 I AndroidRuntime: Using default boot image
+12-01 01:02:51.327  3599  3599 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:51.396  3599  3599 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:52.416  3599  3599 D AndroidRuntime: Shutting down VM
+12-01 01:02:55.466  3627  3627 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:02:55.469  3627  3627 I AndroidRuntime: Using default boot image
+12-01 01:02:55.469  3627  3627 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:02:55.539  3627  3627 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:02:56.559  3627  3627 D AndroidRuntime: Shutting down VM
+12-01 01:02:57.853  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:02:57.859  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:02:57.861   660  1307 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:03:00.841  3663  3663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:00.843  3663  3663 I AndroidRuntime: Using default boot image
+12-01 01:03:00.843  3663  3663 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:00.918  3663  3663 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:01.940  3663  3663 D AndroidRuntime: Shutting down VM
+12-01 01:03:04.819   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:03:04.821   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:03:11.594  3710  3710 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:11.597  3710  3710 I AndroidRuntime: Using default boot image
+12-01 01:03:11.597  3710  3710 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:11.665  3710  3710 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:12.688  3710  3710 D AndroidRuntime: Shutting down VM
+12-01 01:03:13.550   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:03:13.552   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:03:22.178  3745  3745 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:22.180  3745  3745 I AndroidRuntime: Using default boot image
+12-01 01:03:22.180  3745  3745 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:22.247  3745  3745 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:23.268  3745  3745 D AndroidRuntime: Shutting down VM
+12-01 01:03:24.247  3769  3769 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:24.249  3769  3769 I AndroidRuntime: Using default boot image
+12-01 01:03:24.249  3769  3769 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:24.316  3769  3769 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:25.344  3769  3769 D AndroidRuntime: Shutting down VM
+12-01 01:03:26.630  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:03:26.637  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:03:26.655   660   675 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:03:29.580  3807  3807 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:29.582  3807  3807 I AndroidRuntime: Using default boot image
+12-01 01:03:29.582  3807  3807 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:29.649  3807  3807 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:30.668  3807  3807 D AndroidRuntime: Shutting down VM
+12-01 01:03:33.663  3835  3835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:33.665  3835  3835 I AndroidRuntime: Using default boot image
+12-01 01:03:33.665  3835  3835 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:33.732  3835  3835 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:34.754  3835  3835 D AndroidRuntime: Shutting down VM
+12-01 01:03:36.034  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:03:36.042  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:03:36.047   660  1307 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:03:38.978  3871  3871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:38.980  3871  3871 I AndroidRuntime: Using default boot image
+12-01 01:03:38.980  3871  3871 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:39.050  3871  3871 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:40.076  3871  3871 D AndroidRuntime: Shutting down VM
+12-01 01:03:43.084  3899  3899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:43.086  3899  3899 I AndroidRuntime: Using default boot image
+12-01 01:03:43.086  3899  3899 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:43.154  3899  3899 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:44.173  3899  3899 D AndroidRuntime: Shutting down VM
+12-01 01:03:45.449  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:03:45.455  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:03:45.460   660  2037 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:03:48.394  3935  3935 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:48.397  3935  3935 I AndroidRuntime: Using default boot image
+12-01 01:03:48.397  3935  3935 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:48.465  3935  3935 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:49.493  3935  3935 D AndroidRuntime: Shutting down VM
+12-01 01:03:52.509  3963  3963 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:52.511  3963  3963 I AndroidRuntime: Using default boot image
+12-01 01:03:52.512  3963  3963 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:52.581  3963  3963 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:53.602  3963  3963 D AndroidRuntime: Shutting down VM
+12-01 01:03:54.882  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:03:54.888  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:03:54.893   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:03:57.827  3999  3999 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:03:57.829  3999  3999 I AndroidRuntime: Using default boot image
+12-01 01:03:57.829  3999  3999 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:03:57.898  3999  3999 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:03:58.914  3999  3999 D AndroidRuntime: Shutting down VM
+12-01 01:04:01.909  4027  4027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:01.912  4027  4027 I AndroidRuntime: Using default boot image
+12-01 01:04:01.912  4027  4027 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:01.981  4027  4027 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:03.001  4027  4027 D AndroidRuntime: Shutting down VM
+12-01 01:04:04.275  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:04.280  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:04.286   660  2037 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:07.215  4063  4063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:07.217  4063  4063 I AndroidRuntime: Using default boot image
+12-01 01:04:07.217  4063  4063 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:07.290  4063  4063 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:08.310  4063  4063 D AndroidRuntime: Shutting down VM
+12-01 01:04:11.312  4091  4091 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:11.314  4091  4091 I AndroidRuntime: Using default boot image
+12-01 01:04:11.314  4091  4091 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:11.383  4091  4091 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:12.408  4091  4091 D AndroidRuntime: Shutting down VM
+12-01 01:04:13.694  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:13.700  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:13.706   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:16.628  4128  4128 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:16.631  4128  4128 I AndroidRuntime: Using default boot image
+12-01 01:04:16.631  4128  4128 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:16.699  4128  4128 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:17.717  4128  4128 D AndroidRuntime: Shutting down VM
+12-01 01:04:20.716  4156  4156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:20.718  4156  4156 I AndroidRuntime: Using default boot image
+12-01 01:04:20.718  4156  4156 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:20.790  4156  4156 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:21.811  4156  4156 D AndroidRuntime: Shutting down VM
+12-01 01:04:23.104  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:23.110  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:23.116   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:26.044  4192  4192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:26.047  4192  4192 I AndroidRuntime: Using default boot image
+12-01 01:04:26.047  4192  4192 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:26.120  4192  4192 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:27.137  4192  4192 D AndroidRuntime: Shutting down VM
+12-01 01:04:30.135  4220  4220 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:30.138  4220  4220 I AndroidRuntime: Using default boot image
+12-01 01:04:30.138  4220  4220 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:30.210  4220  4220 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:31.231  4220  4220 D AndroidRuntime: Shutting down VM
+12-01 01:04:32.505  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:32.511  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:32.518   660  2038 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:35.444  4256  4256 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:35.447  4256  4256 I AndroidRuntime: Using default boot image
+12-01 01:04:35.447  4256  4256 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:35.515  4256  4256 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:36.532  4256  4256 D AndroidRuntime: Shutting down VM
+12-01 01:04:39.529  4284  4284 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:39.532  4284  4284 I AndroidRuntime: Using default boot image
+12-01 01:04:39.532  4284  4284 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:39.600  4284  4284 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:40.626  4284  4284 D AndroidRuntime: Shutting down VM
+12-01 01:04:41.904  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:41.910  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:41.917   660  1563 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:44.847  4320  4320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:44.849  4320  4320 I AndroidRuntime: Using default boot image
+12-01 01:04:44.849  4320  4320 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:44.918  4320  4320 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:45.939  4320  4320 D AndroidRuntime: Shutting down VM
+12-01 01:04:48.932  4348  4348 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:48.934  4348  4348 I AndroidRuntime: Using default boot image
+12-01 01:04:48.934  4348  4348 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:49.000  4348  4348 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:50.019  4348  4348 D AndroidRuntime: Shutting down VM
+12-01 01:04:51.301  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:04:51.308  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:04:51.314   660  2037 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:04:54.244  4384  4384 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:54.246  4384  4384 I AndroidRuntime: Using default boot image
+12-01 01:04:54.246  4384  4384 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:54.313  4384  4384 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:55.333  4384  4384 D AndroidRuntime: Shutting down VM
+12-01 01:04:58.331  4412  4412 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:04:58.334  4412  4412 I AndroidRuntime: Using default boot image
+12-01 01:04:58.334  4412  4412 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:04:58.401  4412  4412 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:04:59.434  4412  4412 D AndroidRuntime: Shutting down VM
+12-01 01:05:00.713  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:05:00.720  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:05:00.725   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:05:03.663  4448  4448 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:03.666  4448  4448 I AndroidRuntime: Using default boot image
+12-01 01:05:03.666  4448  4448 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:03.736  4448  4448 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:04.751  4448  4448 D AndroidRuntime: Shutting down VM
+12-01 01:05:07.749  4476  4476 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:07.752  4476  4476 I AndroidRuntime: Using default boot image
+12-01 01:05:07.752  4476  4476 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:07.820  4476  4476 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:08.844  4476  4476 D AndroidRuntime: Shutting down VM
+12-01 01:05:10.131  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:05:10.137  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:05:10.141   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:05:13.077  4512  4512 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:13.080  4512  4512 I AndroidRuntime: Using default boot image
+12-01 01:05:13.080  4512  4512 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:13.149  4512  4512 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:14.175  4512  4512 D AndroidRuntime: Shutting down VM
+12-01 01:05:17.191  4540  4540 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:17.194  4540  4540 I AndroidRuntime: Using default boot image
+12-01 01:05:17.194  4540  4540 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:17.263  4540  4540 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:18.290  4540  4540 D AndroidRuntime: Shutting down VM
+12-01 01:05:19.574  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:05:19.580  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:05:19.592   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:05:22.513  4576  4576 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:22.515  4576  4576 I AndroidRuntime: Using default boot image
+12-01 01:05:22.515  4576  4576 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:22.584  4576  4576 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:23.598  4576  4576 D AndroidRuntime: Shutting down VM
+12-01 01:05:26.590  4604  4604 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:26.592  4604  4604 I AndroidRuntime: Using default boot image
+12-01 01:05:26.592  4604  4604 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:26.660  4604  4604 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:27.681  4604  4604 D AndroidRuntime: Shutting down VM
+12-01 01:05:28.956  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:05:28.962  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:05:28.972   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:05:31.896  4640  4640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:31.898  4640  4640 I AndroidRuntime: Using default boot image
+12-01 01:05:31.898  4640  4640 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:31.965  4640  4640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:32.990  4640  4640 D AndroidRuntime: Shutting down VM
+12-01 01:05:35.984  4668  4668 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:35.986  4668  4668 I AndroidRuntime: Using default boot image
+12-01 01:05:35.986  4668  4668 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:36.054  4668  4668 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:37.076  4668  4668 D AndroidRuntime: Shutting down VM
+12-01 01:05:38.356  2671  2671 D Launcher: LongPressDiag: drawer long press on BubbleTextView
+12-01 01:05:38.362  2671  2671 D Launcher: LongPressDiag: menu opened for Files
+12-01 01:05:38.368   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:05:41.294  4705  4705 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:41.296  4705  4705 I AndroidRuntime: Using default boot image
+12-01 01:05:41.296  4705  4705 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:41.363  4705  4705 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:42.382  4705  4705 D AndroidRuntime: Shutting down VM
+12-01 01:05:45.259   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:05:45.261   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:05:51.890  4749  4749 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:05:51.893  4749  4749 I AndroidRuntime: Using default boot image
+12-01 01:05:51.893  4749  4749 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:05:51.961  4749  4749 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:05:52.980  4749  4749 D AndroidRuntime: Shutting down VM
+12-01 01:05:53.844   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:05:53.846   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:02.414  4784  4784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:02.416  4784  4784 I AndroidRuntime: Using default boot image
+12-01 01:06:02.416  4784  4784 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:02.485  4784  4784 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:03.509  4784  4784 D AndroidRuntime: Shutting down VM
+12-01 01:06:05.402   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:05.404   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:08.581  4818  4818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:08.584  4818  4818 I AndroidRuntime: Using default boot image
+12-01 01:06:08.584  4818  4818 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:08.652  4818  4818 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:09.670  4818  4818 D AndroidRuntime: Shutting down VM
+12-01 01:06:10.944  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:06:10.950  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:06:10.951   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:06:13.926  4853  4853 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:13.929  4853  4853 I AndroidRuntime: Using default boot image
+12-01 01:06:13.929  4853  4853 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:13.999  4853  4853 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:15.022  4853  4853 D AndroidRuntime: Shutting down VM
+12-01 01:06:16.900   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:16.901   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:19.918   660  2203 W ActivityTaskManager: callingPackage for (uid=2000, pid=4886) has no WPC
+12-01 01:06:19.921   660  2203 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:06:20.196   660   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +274ms
+12-01 01:06:20.413   660  2037 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:06:20.413   660  2037 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:06:23.951   660  2037 I AppWidgetServiceImpl: startListening() 0
+12-01 01:06:24.965   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:24.967   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:28.147  4905  4905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:28.149  4905  4905 I AndroidRuntime: Using default boot image
+12-01 01:06:28.149  4905  4905 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:28.217  4905  4905 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:29.241  4905  4905 D AndroidRuntime: Shutting down VM
+12-01 01:06:30.521  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:06:30.529  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:06:30.532   660  2037 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:06:33.509  4940  4940 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:33.512  4940  4940 I AndroidRuntime: Using default boot image
+12-01 01:06:33.512  4940  4940 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:33.581  4940  4940 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:34.602  4940  4940 D AndroidRuntime: Shutting down VM
+12-01 01:06:36.486   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:36.488   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:39.509  1564  1564 D ContextTracker: Registering callback: com.android.quickstep.util.ContextInitListener@7e2ffec, reason=OverviewCommandHelper: command.type=TOGGLE
+12-01 01:06:39.511   660   685 W ActivityTaskManager: callingPackage for (uid=1000, pid=660) is ambiguous: [android, com.android.providers.settings, com.android.server.telecom, com.android.location.fused]
+12-01 01:06:39.515   660   685 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.DEFAULT] flg=0x10000000 xflg=0x4 pkg=com.android.launcher3 cmp=com.android.launcher3/com.android.quickstep.RecentsActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10120 (realCallingUid=1000) (BAL_ALLOW_ALLOWLISTED_COMPONENT) result code=0
+12-01 01:06:39.524  1564  1564 D ContextTracker: handleIntent: mCallbacks=[com.android.quickstep.util.ContextInitListener@7e2ffec]
+12-01 01:06:39.595   660   682 I ActivityTaskManager: Displayed com.android.launcher3/com.android.quickstep.RecentsActivity for user 0: +75ms
+12-01 01:06:39.610  1564  1564 D ContextTracker: Unregistering callback: com.android.quickstep.util.ContextInitListener@7e2ffec, reason=AbsSwipeUpHandler.invalidateHandler
+12-01 01:06:39.797   660  2037 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:06:39.797   660  2037 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:06:41.524   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:41.528   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-01 01:06:41.530   660   675 I AppWidgetServiceImpl: startListening() 0
+12-01 01:06:43.542   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:43.544   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:06:46.723  4993  4993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:46.726  4993  4993 I AndroidRuntime: Using default boot image
+12-01 01:06:46.726  4993  4993 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:46.792  4993  4993 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:47.811  4993  4993 D AndroidRuntime: Shutting down VM
+12-01 01:06:49.108  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:06:49.115  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:06:49.118   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:06:52.097  5028  5028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:06:52.099  5028  5028 I AndroidRuntime: Using default boot image
+12-01 01:06:52.099  5028  5028 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:06:52.168  5028  5028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:06:53.191  5028  5028 D AndroidRuntime: Shutting down VM
+12-01 01:06:55.089   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:06:55.091   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:01.465   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:01.467   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:04.648  5081  5081 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:04.651  5081  5081 I AndroidRuntime: Using default boot image
+12-01 01:07:04.651  5081  5081 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:04.723  5081  5081 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:05.740  5081  5081 D AndroidRuntime: Shutting down VM
+12-01 01:07:07.019  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:07:07.024  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:07:07.027   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:07:10.005  5116  5116 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:10.007  5116  5116 I AndroidRuntime: Using default boot image
+12-01 01:07:10.007  5116  5116 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:10.075  5116  5116 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:11.092  5116  5116 D AndroidRuntime: Shutting down VM
+12-01 01:07:12.981   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:12.983   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:15.997   660  1563 W ActivityTaskManager: callingPackage for (uid=2000, pid=5149) has no WPC
+12-01 01:07:16.002   660  1563 I ActivityTaskManager: START u0 {act=android.settings.SETTINGS flg=0x10000000 xflg=0x4 cmp=com.android.settings/.homepage.SettingsHomepageActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:07:16.820   660   682 I ActivityTaskManager: Displayed com.android.settings/.homepage.SettingsHomepageActivity for user 0: +820ms
+12-01 01:07:16.820   660   682 I ActivityTaskManager: Fully drawn com.android.settings/.homepage.SettingsHomepageActivity: +820ms
+12-01 01:07:16.841   660   726 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:07:16.841   660   726 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:07:19.032   660  2037 I AppWidgetServiceImpl: startListening() 0
+12-01 01:07:20.048   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:20.050   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:23.232  5178  5178 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:23.234  5178  5178 I AndroidRuntime: Using default boot image
+12-01 01:07:23.234  5178  5178 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:23.301  5178  5178 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:24.317  5178  5178 D AndroidRuntime: Shutting down VM
+12-01 01:07:25.595  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:07:25.601  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:07:25.602   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:07:28.572  5213  5213 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:28.575  5213  5213 I AndroidRuntime: Using default boot image
+12-01 01:07:28.575  5213  5213 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:28.640  5213  5213 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:29.658  5213  5213 D AndroidRuntime: Shutting down VM
+12-01 01:07:31.553   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:31.555   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:34.913   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+12-01 01:07:34.993   660  1899 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:07:34.993   660  1899 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:07:36.594   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+12-01 01:07:36.602   660  2203 I AppWidgetServiceImpl: startListening() 0
+12-01 01:07:38.614   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:38.616   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:41.793  5264  5264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:41.795  5264  5264 I AndroidRuntime: Using default boot image
+12-01 01:07:41.795  5264  5264 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:41.863  5264  5264 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:42.878  5264  5264 D AndroidRuntime: Shutting down VM
+12-01 01:07:44.153  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:07:44.159  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:07:44.162   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:07:47.142  5299  5299 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:07:47.144  5299  5299 I AndroidRuntime: Using default boot image
+12-01 01:07:47.144  5299  5299 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:07:47.213  5299  5299 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:07:48.230  5299  5299 D AndroidRuntime: Shutting down VM
+12-01 01:07:50.114   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:50.116   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:07:57.398   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:07:57.400   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:00.581  5353  5353 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:00.584  5353  5353 I AndroidRuntime: Using default boot image
+12-01 01:08:00.584  5353  5353 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:00.655  5353  5353 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:01.681  5353  5353 D AndroidRuntime: Shutting down VM
+12-01 01:08:02.958  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:08:02.964  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:08:02.968   660  1563 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:08:05.940  5388  5388 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:05.943  5388  5388 I AndroidRuntime: Using default boot image
+12-01 01:08:05.943  5388  5388 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:06.015  5388  5388 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:07.035  5388  5388 D AndroidRuntime: Shutting down VM
+12-01 01:08:08.917   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:08.918   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:15.567  5432  5432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:15.569  5432  5432 I AndroidRuntime: Using default boot image
+12-01 01:08:15.569  5432  5432 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:15.638  5432  5432 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:16.659  5432  5432 D AndroidRuntime: Shutting down VM
+12-01 01:08:18.555   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:18.557   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:21.735  5466  5466 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:21.737  5466  5466 I AndroidRuntime: Using default boot image
+12-01 01:08:21.737  5466  5466 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:21.806  5466  5466 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:22.826  5466  5466 D AndroidRuntime: Shutting down VM
+12-01 01:08:24.114  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:08:24.120  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:08:24.123   660   675 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:08:27.108  5501  5501 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:27.111  5501  5501 I AndroidRuntime: Using default boot image
+12-01 01:08:27.111  5501  5501 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:27.178  5501  5501 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:28.195  5501  5501 D AndroidRuntime: Shutting down VM
+12-01 01:08:30.074   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:30.076   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:33.090   660  1563 W ActivityTaskManager: callingPackage for (uid=2000, pid=5534) has no WPC
+12-01 01:08:33.094   660  1563 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:08:33.340   660   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +250ms
+12-01 01:08:33.505   660  1563 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:08:33.505   660  1563 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:08:37.123   660  1332 I AppWidgetServiceImpl: startListening() 0
+12-01 01:08:38.140   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:38.142   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:41.319  5552  5552 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:41.322  5552  5552 I AndroidRuntime: Using default boot image
+12-01 01:08:41.322  5552  5552 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:41.387  5552  5552 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:42.407  5552  5552 D AndroidRuntime: Shutting down VM
+12-01 01:08:43.682  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:08:43.688  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:08:43.689   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:08:46.675  5587  5587 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:46.677  5587  5587 I AndroidRuntime: Using default boot image
+12-01 01:08:46.677  5587  5587 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:46.746  5587  5587 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:08:47.764  5587  5587 D AndroidRuntime: Shutting down VM
+12-01 01:08:49.647   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:49.649   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:52.667  1564  1564 D ContextTracker: Registering callback: com.android.quickstep.util.ContextInitListener@6e7d91f, reason=OverviewCommandHelper: command.type=TOGGLE
+12-01 01:08:52.726  1564  1564 D ContextTracker: Unregistering callback: com.android.quickstep.util.ContextInitListener@6e7d91f, reason=AbsSwipeUpHandler.invalidateHandler
+12-01 01:08:52.874   660  1332 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:08:52.874   660  1332 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:08:54.690   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:54.694   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-01 01:08:54.726   660  1563 I AppWidgetServiceImpl: startListening() 0
+12-01 01:08:56.708   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:08:56.710   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:08:59.892  5641  5641 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:08:59.895  5641  5641 I AndroidRuntime: Using default boot image
+12-01 01:08:59.895  5641  5641 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:08:59.964  5641  5641 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:00.985  5641  5641 D AndroidRuntime: Shutting down VM
+12-01 01:09:02.261  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:09:02.268  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:09:02.272   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:09:05.241  5676  5676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:05.243  5676  5676 I AndroidRuntime: Using default boot image
+12-01 01:09:05.243  5676  5676 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:05.313  5676  5676 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:06.330  5676  5676 D AndroidRuntime: Shutting down VM
+12-01 01:09:08.209   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:08.211   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:14.581   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:14.583   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:17.762  5729  5729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:17.764  5729  5729 I AndroidRuntime: Using default boot image
+12-01 01:09:17.764  5729  5729 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:17.834  5729  5729 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:18.860  5729  5729 D AndroidRuntime: Shutting down VM
+12-01 01:09:20.150  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:09:20.156  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:09:20.159   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:09:23.143  5764  5764 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:23.145  5764  5764 I AndroidRuntime: Using default boot image
+12-01 01:09:23.145  5764  5764 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:23.217  5764  5764 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:24.234  5764  5764 D AndroidRuntime: Shutting down VM
+12-01 01:09:26.118   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:26.120   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:29.134   660  2037 W ActivityTaskManager: callingPackage for (uid=2000, pid=5797) has no WPC
+12-01 01:09:29.137   660  2037 I ActivityTaskManager: START u0 {act=android.settings.SETTINGS flg=0x10000000 xflg=0x4 cmp=com.android.settings/.homepage.SettingsHomepageActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:09:29.927   660   682 I ActivityTaskManager: Displayed com.android.settings/.homepage.SettingsHomepageActivity for user 0: +791ms
+12-01 01:09:29.927   660   682 I ActivityTaskManager: Fully drawn com.android.settings/.homepage.SettingsHomepageActivity: +791ms
+12-01 01:09:29.954   660  2038 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:09:29.954   660  2038 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:09:32.163   660  2037 I AppWidgetServiceImpl: startListening() 0
+12-01 01:09:33.181   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:33.183   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:36.359  5817  5817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:36.361  5817  5817 I AndroidRuntime: Using default boot image
+12-01 01:09:36.361  5817  5817 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:36.428  5817  5817 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:37.443  5817  5817 D AndroidRuntime: Shutting down VM
+12-01 01:09:38.732  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:09:38.739  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:09:38.739   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:09:41.725  5852  5852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:41.727  5852  5852 I AndroidRuntime: Using default boot image
+12-01 01:09:41.727  5852  5852 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:41.794  5852  5852 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:42.812  5852  5852 D AndroidRuntime: Shutting down VM
+12-01 01:09:44.691   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:44.693   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:48.020   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+12-01 01:09:48.088   660  1900 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:09:48.088   660  1900 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:09:49.728   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+12-01 01:09:49.738   660  1332 I AppWidgetServiceImpl: startListening() 0
+12-01 01:09:51.750   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:09:51.752   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:09:54.932  5901  5901 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:09:54.934  5901  5901 I AndroidRuntime: Using default boot image
+12-01 01:09:54.934  5901  5901 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:09:55.010  5901  5901 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:09:56.051  5901  5901 D AndroidRuntime: Shutting down VM
+12-01 01:09:57.328  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:09:57.334  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:09:57.334   660  2037 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:10:00.314  5936  5936 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:00.317  5936  5936 I AndroidRuntime: Using default boot image
+12-01 01:10:00.317  5936  5936 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:00.384  5936  5936 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:01.406  5936  5936 D AndroidRuntime: Shutting down VM
+12-01 01:10:03.290   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:03.292   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:10.564   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:10.566   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:13.749  5990  5990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:13.751  5990  5990 I AndroidRuntime: Using default boot image
+12-01 01:10:13.751  5990  5990 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:13.823  5990  5990 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:14.842  5990  5990 D AndroidRuntime: Shutting down VM
+12-01 01:10:16.135  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:10:16.142  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:10:16.142   660  2038 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:10:19.126  6025  6025 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:19.129  6025  6025 I AndroidRuntime: Using default boot image
+12-01 01:10:19.129  6025  6025 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:19.199  6025  6025 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:20.222  6025  6025 D AndroidRuntime: Shutting down VM
+12-01 01:10:22.110   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:22.112   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:28.740  6069  6069 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:28.743  6069  6069 I AndroidRuntime: Using default boot image
+12-01 01:10:28.743  6069  6069 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:28.814  6069  6069 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:29.838  6069  6069 D AndroidRuntime: Shutting down VM
+12-01 01:10:31.725   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:31.727   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:34.913  6103  6103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:34.916  6103  6103 I AndroidRuntime: Using default boot image
+12-01 01:10:34.916  6103  6103 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:34.992  6103  6103 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:36.012  6103  6103 D AndroidRuntime: Shutting down VM
+12-01 01:10:37.287  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:10:37.293  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:10:37.296   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:10:40.269  6138  6138 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:40.271  6138  6138 I AndroidRuntime: Using default boot image
+12-01 01:10:40.271  6138  6138 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:40.337  6138  6138 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:41.358  6138  6138 D AndroidRuntime: Shutting down VM
+12-01 01:10:43.243   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:43.245   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:46.260   660  2038 W ActivityTaskManager: callingPackage for (uid=2000, pid=6171) has no WPC
+12-01 01:10:46.264   660  2038 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:10:46.507   660   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +245ms
+12-01 01:10:46.838   660   726 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:10:46.838   660   726 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:10:50.292   660  2038 I AppWidgetServiceImpl: startListening() 0
+12-01 01:10:51.307   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:10:51.309   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:10:54.494  6190  6190 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:54.497  6190  6190 I AndroidRuntime: Using default boot image
+12-01 01:10:54.497  6190  6190 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:54.566  6190  6190 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:10:55.589  6190  6190 D AndroidRuntime: Shutting down VM
+12-01 01:10:56.867  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:10:56.873  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:10:56.875   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:10:59.852  6225  6225 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:10:59.856  6225  6225 I AndroidRuntime: Using default boot image
+12-01 01:10:59.856  6225  6225 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:10:59.924  6225  6225 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:00.946  6225  6225 D AndroidRuntime: Shutting down VM
+12-01 01:11:02.825   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:02.827   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:05.845  1564  1564 D ContextTracker: Registering callback: com.android.quickstep.util.ContextInitListener@f9c4cc5, reason=OverviewCommandHelper: command.type=TOGGLE
+12-01 01:11:05.918  1564  1564 D ContextTracker: Unregistering callback: com.android.quickstep.util.ContextInitListener@f9c4cc5, reason=AbsSwipeUpHandler.invalidateHandler
+12-01 01:11:05.966   660  2037 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:11:05.969   660  2037 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:11:07.861   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:07.865   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-01 01:11:07.867   660   726 I AppWidgetServiceImpl: startListening() 0
+12-01 01:11:09.879   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:09.881   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:13.064  6275  6275 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:13.066  6275  6275 I AndroidRuntime: Using default boot image
+12-01 01:11:13.066  6275  6275 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:13.133  6275  6275 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:14.149  6275  6275 D AndroidRuntime: Shutting down VM
+12-01 01:11:15.424  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:11:15.431  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:11:15.435   660  1307 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:11:18.409  6310  6310 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:18.412  6310  6310 I AndroidRuntime: Using default boot image
+12-01 01:11:18.412  6310  6310 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:18.482  6310  6310 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:19.499  6310  6310 D AndroidRuntime: Shutting down VM
+12-01 01:11:21.403   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:21.405   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:27.782   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:27.784   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:30.965  6363  6363 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:30.968  6363  6363 I AndroidRuntime: Using default boot image
+12-01 01:11:30.968  6363  6363 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:31.035  6363  6363 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:32.052  6363  6363 D AndroidRuntime: Shutting down VM
+12-01 01:11:33.329  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:11:33.335  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:11:33.337   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:11:36.307  6398  6398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:36.309  6398  6398 I AndroidRuntime: Using default boot image
+12-01 01:11:36.309  6398  6398 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:36.377  6398  6398 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:37.395  6398  6398 D AndroidRuntime: Shutting down VM
+12-01 01:11:39.276   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:39.278   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:42.293   660  2037 W ActivityTaskManager: callingPackage for (uid=2000, pid=6431) has no WPC
+12-01 01:11:42.296   660  2037 I ActivityTaskManager: START u0 {act=android.settings.SETTINGS flg=0x10000000 xflg=0x4 cmp=com.android.settings/.homepage.SettingsHomepageActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 01:11:43.081   660   682 I ActivityTaskManager: Displayed com.android.settings/.homepage.SettingsHomepageActivity for user 0: +786ms
+12-01 01:11:43.096   660   682 I ActivityTaskManager: Fully drawn com.android.settings/.homepage.SettingsHomepageActivity: +786ms
+12-01 01:11:43.105   660  1332 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:11:43.105   660  1332 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:11:45.324   660  2038 I AppWidgetServiceImpl: startListening() 0
+12-01 01:11:46.339   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:46.341   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:11:49.518  6461  6461 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:49.520  6461  6461 I AndroidRuntime: Using default boot image
+12-01 01:11:49.520  6461  6461 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:49.585  6461  6461 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:50.602  6461  6461 D AndroidRuntime: Shutting down VM
+12-01 01:11:51.878  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:11:51.884  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:11:51.888   660  1307 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:11:54.856  6496  6496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:11:54.858  6496  6496 I AndroidRuntime: Using default boot image
+12-01 01:11:54.858  6496  6496 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:11:54.924  6496  6496 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:11:55.940  6496  6496 D AndroidRuntime: Shutting down VM
+12-01 01:11:57.819   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:11:57.821   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:01.132   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+12-01 01:12:01.178   660  1307 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:12:01.178   660  1307 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:12:02.860   660   711 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+12-01 01:12:02.866   660  2203 I AppWidgetServiceImpl: startListening() 0
+12-01 01:12:04.881   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:12:04.883   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:08.063  6546  6546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:08.065  6546  6546 I AndroidRuntime: Using default boot image
+12-01 01:12:08.065  6546  6546 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:08.134  6546  6546 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:09.152  6546  6546 D AndroidRuntime: Shutting down VM
+12-01 01:12:10.433  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:12:10.439  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:12:10.442   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:12:13.421  6581  6581 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:13.423  6581  6581 I AndroidRuntime: Using default boot image
+12-01 01:12:13.423  6581  6581 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:13.493  6581  6581 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:14.512  6581  6581 D AndroidRuntime: Shutting down VM
+12-01 01:12:16.392   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:12:16.394   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:23.665   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:12:23.667   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:26.844  6635  6635 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:26.846  6635  6635 I AndroidRuntime: Using default boot image
+12-01 01:12:26.846  6635  6635 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:26.912  6635  6635 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:27.929  6635  6635 D AndroidRuntime: Shutting down VM
+12-01 01:12:29.203  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:12:29.208  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:12:29.211   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:12:32.188  6670  6670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:32.191  6670  6670 I AndroidRuntime: Using default boot image
+12-01 01:12:32.191  6670  6670 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:32.257  6670  6670 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:33.276  6670  6670 D AndroidRuntime: Shutting down VM
+12-01 01:12:35.163   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:12:35.164   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:38.176   660  1899 I ActivityTaskManager: Config changes=200 {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.86 fontWeightAdjustment=0}
+12-01 01:12:38.178   660  1899 V ActivityTaskManager: Sending to IME proc com.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h818dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.113 fontWeightAdjustment=0}
+12-01 01:12:38.225   660  2203 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:12:38.225   660  2203 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:12:38.226   660  2203 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:12:38.240   660  1899 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:12:38.240   660  1899 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-01 01:12:38.266   660  1332 I AppWidgetServiceImpl: startListening() 0
+12-01 01:12:43.228   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:12:43.230   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:12:46.413  6715  6715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:46.415  6715  6715 I AndroidRuntime: Using default boot image
+12-01 01:12:46.415  6715  6715 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:46.482  6715  6715 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:47.501  6715  6715 D AndroidRuntime: Shutting down VM
+12-01 01:12:48.780  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:12:48.787  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:12:48.790   660  1900 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:12:51.769  6750  6750 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:51.771  6750  6750 I AndroidRuntime: Using default boot image
+12-01 01:12:51.771  6750  6750 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:51.838  6750  6750 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:52.862  6750  6750 D AndroidRuntime: Shutting down VM
+12-01 01:12:55.906  6778  6778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:12:55.908  6778  6778 I AndroidRuntime: Using default boot image
+12-01 01:12:55.908  6778  6778 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:12:55.973  6778  6778 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:12:56.990  6778  6778 D AndroidRuntime: Shutting down VM
+12-01 01:12:58.265  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:12:58.271  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:12:58.271   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:01.260  6813  6813 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:01.262  6813  6813 I AndroidRuntime: Using default boot image
+12-01 01:13:01.262  6813  6813 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:01.332  6813  6813 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:02.349  6813  6813 D AndroidRuntime: Shutting down VM
+12-01 01:13:05.394  6841  6841 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:05.396  6841  6841 I AndroidRuntime: Using default boot image
+12-01 01:13:05.396  6841  6841 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:05.461  6841  6841 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:06.478  6841  6841 D AndroidRuntime: Shutting down VM
+12-01 01:13:07.764  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:13:07.771  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:13:07.771   660   726 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:10.756  6876  6876 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:10.758  6876  6876 I AndroidRuntime: Using default boot image
+12-01 01:13:10.758  6876  6876 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:10.824  6876  6876 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:11.843  6876  6876 D AndroidRuntime: Shutting down VM
+12-01 01:13:14.732   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:13:14.735   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:13:17.746   660  1332 I ActivityTaskManager: Config changes=200 {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.135 fontWeightAdjustment=0}
+12-01 01:13:17.747   660  1332 V ActivityTaskManager: Sending to IME proc com.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h818dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.162 fontWeightAdjustment=0}
+12-01 01:13:17.789   660  1332 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:13:17.789   660  1332 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-01 01:13:17.790   660  1563 I AppWidgetServiceImpl: stopListening() 0
+12-01 01:13:17.810   660  1563 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:17.810   660  1563 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-01 01:13:17.825   660  1563 I AppWidgetServiceImpl: startListening() 0
+12-01 01:13:22.799   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:13:22.801   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-01 01:13:25.982  6922  6922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:25.984  6922  6922 I AndroidRuntime: Using default boot image
+12-01 01:13:25.984  6922  6922 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:26.051  6922  6922 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:27.072  6922  6922 D AndroidRuntime: Shutting down VM
+12-01 01:13:28.349  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:13:28.356  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:13:28.356   660  1332 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:31.343  6957  6957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:31.346  6957  6957 I AndroidRuntime: Using default boot image
+12-01 01:13:31.346  6957  6957 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:31.415  6957  6957 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:32.435  6957  6957 D AndroidRuntime: Shutting down VM
+12-01 01:13:35.484  6986  6986 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:35.487  6986  6986 I AndroidRuntime: Using default boot image
+12-01 01:13:35.487  6986  6986 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:35.556  6986  6986 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:36.575  6986  6986 D AndroidRuntime: Shutting down VM
+12-01 01:13:37.867  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:13:37.873  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:13:37.876   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:40.855  7021  7021 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:40.857  7021  7021 I AndroidRuntime: Using default boot image
+12-01 01:13:40.857  7021  7021 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:40.926  7021  7021 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:41.942  7021  7021 D AndroidRuntime: Shutting down VM
+12-01 01:13:45.000  7049  7049 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:45.003  7049  7049 I AndroidRuntime: Using default boot image
+12-01 01:13:45.003  7049  7049 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:45.071  7049  7049 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:46.091  7049  7049 D AndroidRuntime: Shutting down VM
+12-01 01:13:47.366  2671  2671 D Launcher: LongPressDiag: workspace long press on DoubleShadowBubbleTextView
+12-01 01:13:47.372  2671  2671 D Launcher: LongPressDiag: menu opened for Gallery
+12-01 01:13:47.375   660  2203 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-01 01:13:50.357  7084  7084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 01:13:50.359  7084  7084 I AndroidRuntime: Using default boot image
+12-01 01:13:50.359  7084  7084 I AndroidRuntime: Leaving lock profiling enabled
+12-01 01:13:50.426  7084  7084 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 01:13:51.444  7084  7084 D AndroidRuntime: Shutting down VM
+12-01 01:13:54.332   660   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-01 01:13:54.335   660   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
