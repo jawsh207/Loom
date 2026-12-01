@@ -65,6 +65,11 @@ public interface WorkspaceLayoutManager {
         if (child.getTag() == null) {
             Log.e(TAG, "child.getTag() is null here for view: " + child + " and itemInfo: "
                     + info);
+            // Loom: a view can lose its tag when it's reset for recycling, and addInScreen then
+            // throws, which stops the rest of the bind. The view was inflated for this item, so
+            // put the tag back.
+            child.setTag(info);
+            com.android.launcher3.folio.LongPressLog.log("restored a missing tag on " + info.title);
         }
 
         addInScreen(child, info.container, presenterPos.screenId, x, y, info.spanX, info.spanY);
