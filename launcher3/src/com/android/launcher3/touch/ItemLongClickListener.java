@@ -67,6 +67,11 @@ public class ItemLongClickListener {
                     + launcher.isWorkspaceLocked() + " dragging="
                     + launcher.getDragController().isDragging() + " splitSelection="
                     + launcher.isSplitSelectionActive());
+            // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
+            android.widget.Toast.makeText(launcher, "Loom diag: drag blocked (workspaceLocked="
+                    + launcher.isWorkspaceLocked() + ", dragging="
+                    + launcher.getDragController().isDragging() + ", split="
+                    + launcher.isSplitSelectionActive() + ")", android.widget.Toast.LENGTH_LONG).show();
             return false;
         }
         if (!launcher.isInState(NORMAL)
@@ -113,6 +118,11 @@ public class ItemLongClickListener {
         Log.d("Launcher", "LongPressDiag: drawer long press on " + v.getClass().getSimpleName());
         if (!canStartAllAppsItemDrag(launcher)) {
             Log.d("Launcher", "LongPressDiag: drawer drag blocked: " + canStartDrag(launcher));
+            // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
+            android.widget.Toast.makeText(launcher, "Loom diag: drawer drag blocked (workspaceLocked="
+                    + launcher.isWorkspaceLocked() + ", dragging="
+                    + launcher.getDragController().isDragging() + ", split="
+                    + launcher.isSplitSelectionActive() + ")", android.widget.Toast.LENGTH_LONG).show();
             return false;
         }
         if (com.android.launcher3.folio.HomeLock.isLocked(launcher)) return com.android.launcher3.folio.HomeLock.onLockedLongPress(launcher, v);

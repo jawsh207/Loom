@@ -51,6 +51,9 @@ class PopupControllerForAppIcon<T> : PopupController<T> where T : Context, T : A
                     openPopup.originalView + " attached=" +
                     (openPopup.originalView as? View)?.isAttachedToWindow + " item=" +
                     item.title)
+                // Loom: temporary diagnostic (LongPressDiag), shown as a toast.
+                android.widget.Toast.makeText(activityContext,
+                    "Loom diag: another menu is still open", android.widget.Toast.LENGTH_LONG).show()
                 icon.clearFocus()
                 return null
             }
