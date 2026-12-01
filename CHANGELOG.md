@@ -5,10 +5,11 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+- Fixed: icon long presses could stop working after the wallpaper changed, until Loom was restarted.
+
 ## 0.6.4 (2026-11-30)
 
 - Changed: unlocking the home screen (Lock home screen) no longer ends after 45 seconds. It stays unlocked until you choose **Lock desktop** from an empty spot's menu, leave Loom for another app, or turn the screen off. Rotating the phone keeps it unlocked.
-- Fixed: icon long presses could stop working after the wallpaper changed, until Loom was restarted.
 
 ## 0.6.3 (2026-11-26)
 
