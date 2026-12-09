@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """Emulator test that changing the grid size (Home settings › Grid) keeps the whole layout.
 
-Builds a home screen with a widget, app icons, a folder on the home screen and a folder in the
-dock, then changes the grid three times: to the smallest size (3×3, dock of 3), to the
+Builds a home screen with a widget, app icons, a folder on the home screen and a full dock
+holding a folder, then changes the grid three times: to the smallest size (3×3, dock of 3), to the
 largest (8×10, dock of 8) and back to the phone's default. After each change it saves a
 backup (Home settings › Backup & restore), pulls it off the emulator and reads the layout
 database inside it, checking that:
@@ -283,6 +283,23 @@ def build_layout():
             sh(f"input draganddrop {x1} {y1} {x2} {y2} 2500")
             time.sleep(3)
         go_home()
+        # The stock Pixel layouts find the browser only by its "browser app" category, which
+        # the emulator's browser doesn't declare, so its dock spot can be left empty: fill it.
+        nodes = snap("dock-folder")
+        dock = [n for n in nodes if n["desc"] and n["bounds"][1] > h * 0.8]
+        taken = [center(n)[0] for n in dock]
+        free = [int(w * (k + 0.5) / 4) for k in range(4)
+                if all(abs(w * (k + 0.5) / 4 - x) > w / 8 for x in taken)]
+        log(f"  dock after the folder: {[n['desc'] for n in dock]}; empty spots at x={free}")
+        for fx in free:
+            nodes = open_drawer("drawer-dock-fill", r"search apps") or []
+            icons = [n for n in nodes if n["id"].endswith("/icon") and n["desc"]
+                     and h * 0.25 < n["bounds"][1] < h * 0.85]
+            if len(icons) >= 2:
+                (x1, y1), y2 = center(icons[-2]), center(dock[0])[1]
+                sh(f"input draganddrop {x1} {y1} {fx} {y2} 2500")
+                time.sleep(3)
+            go_home()
     # Six apps from the drawer onto the home screen, spread over the top half.
     spots = [(0.2, 0.42), (0.4, 0.42), (0.6, 0.42), (0.8, 0.42), (0.2, 0.55), (0.2, 0.55)]
     placed = 0
