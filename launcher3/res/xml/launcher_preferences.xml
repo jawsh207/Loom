@@ -40,6 +40,15 @@
             android:title="@string/drawer_tabs_settings_title"
             android:summary="@string/drawer_tabs_settings_summary"
             android:persistent="false" />
+
+        <!-- Loom: stock Pixel's "Apps list settings › Show long app names" (res-stock), as a
+             row here rather than a screen holding a single switch. -->
+        <SwitchPreference
+            android:key="pref_enable_two_line_toggle"
+            android:title="@string/app_list_pref_screen_enable_two_line_title"
+            android:summary="@string/app_list_pref_screen_enable_two_line_summary"
+            android:defaultValue="@bool/apps_list_pref_two_lines_toggle"
+            android:persistent="true" />
     </PreferenceCategory>
 
     <PreferenceCategory android:key="group_features" android:persistent="false">
@@ -101,6 +110,15 @@
             android:summary="@string/folio_allow_rotation_summary"
             android:defaultValue="false"
             android:persistent="true" />
+        <!-- Loom: stock Pixel's Landscape mode (res-stock); hidden on tablets and foldables.
+             LAUNCHER_FIXED_LANDSCAPE_MODE ENABLED(2014) / DISABLED(2020) -->
+        <SwitchPreference
+            android:key="pref_fixed_landscape_mode"
+            android:title="@string/landscape_mode_title"
+            android:summary="@string/landscape_mode_desc"
+            android:defaultValue="false"
+            launcher:logIdOn="2014"
+            launcher:logIdOff="2020" />
         <SwitchPreference
             android:key="pref_folio_lock_home"
             android:title="@string/folio_lock_title"
