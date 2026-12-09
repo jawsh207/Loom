@@ -1,0 +1,17 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[0, 0, 1080, 2400] text='' desc='' id=app.folio.launcher:id/drag_layer click=false
+[0, 0, 1080, 2400] text='' desc='' id=com.android.launcher3.widgetpicker:id/widgets_catalog click=false
+[426, 223, 655, 296] text='Widgets' desc='' id= click=false
+[26, 338, 1054, 475] text='' desc='Search' id= click=true
+[37, 625, 1043, 1143] text='' desc='' id=com.android.launcher3.widgetpicker:id/widget_preview click=false
+[37, 1143, 1043, 1332] text='' desc='' id=com.android.launcher3.widgetpicker:id/widget_details click=true
+[387, 1143, 693, 1332] text='' desc='Photo Gallery widget, 2 wide by 2 high' id= click=false
+[471, 1216, 693, 1259] text='Photo Gallery' desc='' id= click=false
+[37, 1364, 1043, 1749] text='' desc='' id=com.android.launcher3.widgetpicker:id/widget_preview click=false
+[37, 1749, 1043, 1938] text='' desc='' id=com.android.launcher3.widgetpicker:id/widget_details click=true
+[407, 1749, 673, 1938] text='' desc='Messaging widget, 2 wide by 2 high' id= click=false
+[491, 1822, 673, 1865] text='Messaging' desc='' id= click=false
+[265, 2106, 580, 2232] text='' desc='' id=com.android.launcher3.widgetpicker:id/featured_widgets_tab click=true
+[391, 2148, 538, 2191] text='Featured' desc='Featured widgets' id= click=false
+[580, 2106, 816, 2232] text='' desc='' id=com.android.launcher3.widgetpicker:id/personal_widgets_tab click=true
+[637, 2148, 760, 2191] text='Browse' desc='Browse widgets' id= click=false

@@ -1,0 +1,26 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[63, 296, 513, 723] text='' desc='Home screen preview: 3 columns, 3 rows, 3 dock icons' id= click=false
+[179, 744, 397, 797] text='Home screen' desc='' id= click=false
+[566, 296, 1017, 725] text='' desc='App drawer preview: 4 columns' id= click=false
+[698, 746, 885, 799] text='App drawer' desc='' id= click=false
+[74, 894, 292, 947] text='Home screen' desc='' id= click=false
+[84, 1010, 592, 1073] text='Choose home screen size' desc='' id= click=false
+[84, 1176, 618, 1239] text='Columns' desc='' id= click=false
+[619, 1145, 745, 1271] text='' desc='Fewer columns' id= click=true
+[744, 1170, 870, 1244] text='3' desc='' id= click=false
+[871, 1145, 997, 1271] text='' desc='More columns' id= click=true
+[84, 1352, 618, 1415] text='Rows' desc='' id= click=false
+[619, 1321, 745, 1447] text='' desc='Fewer rows' id= click=true
+[744, 1346, 870, 1420] text='3' desc='' id= click=false
+[871, 1321, 997, 1447] text='' desc='More rows' id= click=true
+[84, 1517, 433, 1580] text='Choose dock size' desc='' id= click=false
+[84, 1683, 618, 1746] text='Dock icons' desc='' id= click=false
+[619, 1652, 745, 1778] text='' desc='Fewer dock icons' id= click=true
+[744, 1677, 870, 1751] text='3' desc='' id= click=false
+[871, 1652, 997, 1778] text='' desc='More dock icons' id= click=true
+[74, 1861, 261, 1906] text='App drawer' desc='' id= click=false
+[43, 181, 106, 244] text='' desc='Back' id= click=false
+[148, 175, 252, 249] text='Grid' desc='' id= click=false
+[42, 1948, 1038, 2074] text="Your home screen and dock keep everything: items stay where they are when they fit, and anything that doesn't moves to the nearest free spot or to a new page." desc='' id= click=false
+[494, 2143, 587, 2196] text='Apply' desc='' id= click=false
+[0, 2274, 1080, 2400] text='' desc='' id=android:id/navigationBarBackground click=false

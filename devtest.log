@@ -1,0 +1,201 @@
+system ready
+system ready
+system ready
+Performing Streamed Install
+Success
+
+Success
+
+setup 0: home role=app.folio.launcher top=topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[01-before-widget-menu] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Widgets' at [472, 472, 1039, 609]
+[02-picker] activity: topResumedActivity=ActivityRecord{116074453 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+[03-picker-clock-0] activity: topResumedActivity=ActivityRecord{116074453 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+[04-picker-clock-1] activity: topResumedActivity=ActivityRecord{116074453 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  widget: ''
+[05-picker-selected] activity: topResumedActivity=ActivityRecord{116074453 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+[06-widget-bind] activity: topResumedActivity=ActivityRecord{68420958 u0 com.android.settings/.AllowBindAppWidgetActivity t8}
+  Clock widget placed and bound: True
+[07-start] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  dock: ['Phone', 'Messaging', 'WebView Browser Tester', 'Camera']
+[08-drawer-dock-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[09-drawer-dock-1] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[10-dock-folder] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  dock after the folder: ['Folder: Unnamed folder, 2 items', 'Messaging', 'WebView Browser Tester', 'Camera']; empty spots at x=[]
+[11-drawer-0-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[12-drawer-1-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[13-drawer-2-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[14-drawer-3-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[15-drawer-4-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[16-drawer-4-1] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[17-drawer-5-0] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  apps dragged onto the home screen: 6 (the last one onto another: a folder)
+[18-built] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[19-before-backup-screen-find0] activity: topResumedActivity=ActivityRecord{39977547 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[20-before-backup-screen-find1] activity: topResumedActivity=ActivityRecord{39977547 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[21-before-before-backup-tap] activity: topResumedActivity=ActivityRecord{42669955 u0 app.folio.launcher/com.android.launcher3.folio.BackupActivity t9}
+  tapping 'Back up' at [189, 609, 347, 672]
+[22-before-save-picker] activity: topResumedActivity=ActivityRecord{231195116 u0 com.android.documentsui/.picker.PickActivity t9}
+  before: saved grid settings {}
+  before: 14 items
+      7 c=-101 s= 0 (0,0) 1x1 t=2 
+      2 c=-101 s= 1 (1,0) 1x1 t=0 Messaging
+      3 c=-101 s= 2 (2,0) 1x1 t=0 WebView Browser Tester
+      4 c=-101 s= 3 (3,0) 1x1 t=0 Camera
+      6 c=-100 s= 0 (0,0) 2x1 t=4 com.android.deskclock/com.android.alarmc
+      9 c=-100 s= 0 (0,1) 1x1 t=0 Loom
+     10 c=-100 s= 0 (1,1) 1x1 t=0 Messaging
+     11 c=-100 s= 0 (2,1) 1x1 t=0 Phone
+     12 c=-100 s= 0 (3,1) 1x1 t=0 Search
+     14 c=-100 s= 0 (0,3) 1x1 t=0 TMoble
+     13 c=-100 s= 0 (0,4) 1x1 t=0 Settings
+      5 c=-100 s= 0 (1,4) 1x1 t=0 Gallery
+      1 c=   7 s= 0 (-1,-1) 1x1 t=0 Phone
+      8 c=   7 s= 0 (-1,-1) 1x1 t=0 WebView Browser Tester
+  layout: 14 items; apps 12, folders 1, widgets 1, shortcuts 0; in the dock 4; in folders 2
+  test layout has a widget: True
+  test layout has a folder: True
+  test layout's dock is full (4): True
+[23-small-grid-find0] activity: topResumedActivity=ActivityRecord{234624196 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[24-small-grid-screen] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[25-before-small-custom-home] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Choose home screen size' at [84, 1535, 592, 1598]
+[26-grid-columns] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[27-grid-columns] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[28-grid-rows] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[29-grid-rows] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[30-grid-rows] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[31-small-dock-switch] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[32-before-small-custom-dock] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Choose dock size' at [84, 1512, 433, 1575]
+[33-grid-dock icons] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[34-grid-dock icons] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[35-small-grid-set] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[36-before-small-apply] activity: topResumedActivity=ActivityRecord{198024755 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Apply' at [494, 2143, 587, 2196]
+[37-small-home] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[38-small-backup-screen-find0] activity: topResumedActivity=ActivityRecord{52701065 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[39-small-backup-screen-find1] activity: topResumedActivity=ActivityRecord{52701065 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[40-before-small-backup-tap] activity: topResumedActivity=ActivityRecord{55164752 u0 app.folio.launcher/com.android.launcher3.folio.BackupActivity t9}
+  tapping 'Back up' at [189, 609, 347, 672]
+[41-small-save-picker] activity: topResumedActivity=ActivityRecord{6570630 u0 com.android.documentsui/.picker.PickActivity t9}
+  small: saved grid settings {'rows': 3, 'hotseat': 3, 'columns': 3}
+  small: 14 items
+      7 c=-101 s= 0 (0,0) 1x1 t=2 
+      2 c=-101 s= 1 (1,0) 1x1 t=0 Messaging
+      3 c=-101 s= 2 (2,0) 1x1 t=0 WebView Browser Tester
+      6 c=-100 s= 0 (0,0) 2x1 t=4 com.android.deskclock/com.android.alarmc
+     12 c=-100 s= 0 (2,0) 1x1 t=0 Search
+      9 c=-100 s= 0 (0,1) 1x1 t=0 Loom
+     10 c=-100 s= 0 (1,1) 1x1 t=0 Messaging
+     11 c=-100 s= 0 (2,1) 1x1 t=0 Phone
+     14 c=-100 s= 0 (0,2) 1x1 t=0 TMoble
+     13 c=-100 s= 0 (1,2) 1x1 t=0 Settings
+      5 c=-100 s= 0 (2,2) 1x1 t=0 Gallery
+      4 c=-100 s= 1 (0,0) 1x1 t=0 Camera
+      1 c=   7 s= 0 (-1,-1) 1x1 t=0 Phone
+      8 c=   7 s= 0 (-1,-1) 1x1 t=0 WebView Browser Tester
+  small: grid really is 3x3, dock 3: True ({'rows': 3, 'hotseat': 3, 'columns': 3})
+  small 3x3: nothing lost: True (14 items kept)
+  small 3x3: nothing added: True ([])
+  small 3x3: items and folder contents unchanged: True ([])
+  small 3x3: all inside the 3x3 grid: True ([])
+  small 3x3: nothing overlaps: True ([])
+  small 3x3: dock fits 3 icons: True ([0, 1, 2])
+  small 3x3: widget keeps its id and isn't waiting to be set up: True (id 3, restored 0, 2x1)
+[42-large-grid-find0] activity: topResumedActivity=ActivityRecord{219332278 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[43-large-grid-screen] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[44-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[45-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[46-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[47-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[48-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[49-grid-columns] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[50-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[51-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[52-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[53-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[54-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[55-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[56-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[57-grid-rows] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[58-large-dock-switch] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[59-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[60-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[61-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[62-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[63-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[64-grid-dock icons] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[65-large-grid-set] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[66-before-large-apply] activity: topResumedActivity=ActivityRecord{62269517 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Apply' at [494, 2143, 587, 2196]
+[67-large-home] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[68-large-backup-screen-find0] activity: topResumedActivity=ActivityRecord{151469387 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[69-large-backup-screen-find1] activity: topResumedActivity=ActivityRecord{151469387 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[70-before-large-backup-tap] activity: topResumedActivity=ActivityRecord{191182824 u0 app.folio.launcher/com.android.launcher3.folio.BackupActivity t9}
+  tapping 'Back up' at [189, 609, 347, 672]
+[71-large-save-picker] activity: topResumedActivity=ActivityRecord{209135582 u0 com.android.documentsui/.picker.PickActivity t9}
+  large: saved grid settings {'rows': 10, 'hotseat': 8, 'columns': 8}
+  large: 14 items
+      7 c=-101 s= 0 (0,0) 1x1 t=2 
+      2 c=-101 s= 1 (1,0) 1x1 t=0 Messaging
+      3 c=-101 s= 2 (2,0) 1x1 t=0 WebView Browser Tester
+      6 c=-100 s= 0 (0,0) 2x1 t=4 com.android.deskclock/com.android.alarmc
+     12 c=-100 s= 0 (2,0) 1x1 t=0 Search
+      9 c=-100 s= 0 (0,1) 1x1 t=0 Loom
+     10 c=-100 s= 0 (1,1) 1x1 t=0 Messaging
+     11 c=-100 s= 0 (2,1) 1x1 t=0 Phone
+     14 c=-100 s= 0 (0,2) 1x1 t=0 TMoble
+     13 c=-100 s= 0 (1,2) 1x1 t=0 Settings
+      5 c=-100 s= 0 (2,2) 1x1 t=0 Gallery
+      4 c=-100 s= 1 (0,0) 1x1 t=0 Camera
+      1 c=   7 s= 0 (-1,-1) 1x1 t=0 Phone
+      8 c=   7 s= 0 (-1,-1) 1x1 t=0 WebView Browser Tester
+  large: grid really is 8x10, dock 8: True ({'rows': 10, 'hotseat': 8, 'columns': 8})
+  large 8x10: nothing lost: True (14 items kept)
+  large 8x10: nothing added: True ([])
+  large 8x10: items and folder contents unchanged: True ([])
+  large 8x10: all inside the 8x10 grid: True ([])
+  large 8x10: nothing overlaps: True ([])
+  large 8x10: dock fits 8 icons: True ([0, 1, 2])
+  large 8x10: widget keeps its id and isn't waiting to be set up: True (id 3, restored 0, 2x1)
+[72-default-grid-find0] activity: topResumedActivity=ActivityRecord{127898896 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[73-default-grid-screen] activity: topResumedActivity=ActivityRecord{127221743 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[74-before-default-defaults] activity: topResumedActivity=ActivityRecord{127221743 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  !! no node matching /^back to the defaults$/
+[75-before-default-defaults] activity: topResumedActivity=ActivityRecord{127221743 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Back to the defaults' at [64, 1754, 391, 1807]
+[76-default-grid-defaults] activity: topResumedActivity=ActivityRecord{127221743 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+[77-before-default-apply] activity: topResumedActivity=ActivityRecord{127221743 u0 app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity t9}
+  tapping 'Apply' at [494, 2143, 587, 2196]
+[78-default-home] activity: topResumedActivity=ActivityRecord{254557805 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[79-default-backup-screen-find0] activity: topResumedActivity=ActivityRecord{187004008 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[80-default-backup-screen-find1] activity: topResumedActivity=ActivityRecord{187004008 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[81-before-default-backup-tap] activity: topResumedActivity=ActivityRecord{233856114 u0 app.folio.launcher/com.android.launcher3.folio.BackupActivity t9}
+  tapping 'Back up' at [189, 609, 347, 672]
+[82-default-save-picker] activity: topResumedActivity=ActivityRecord{232390018 u0 com.android.documentsui/.picker.PickActivity t9}
+  default: saved grid settings {'rows': 0, 'hotseat': 0, 'columns': 0}
+  default: 14 items
+      7 c=-101 s= 0 (0,0) 1x1 t=2 
+      2 c=-101 s= 1 (1,0) 1x1 t=0 Messaging
+      3 c=-101 s= 2 (2,0) 1x1 t=0 WebView Browser Tester
+      6 c=-100 s= 0 (0,0) 2x1 t=4 com.android.deskclock/com.android.alarmc
+     12 c=-100 s= 0 (2,0) 1x1 t=0 Search
+      9 c=-100 s= 0 (0,1) 1x1 t=0 Loom
+     10 c=-100 s= 0 (1,1) 1x1 t=0 Messaging
+     11 c=-100 s= 0 (2,1) 1x1 t=0 Phone
+     14 c=-100 s= 0 (0,2) 1x1 t=0 TMoble
+     13 c=-100 s= 0 (1,2) 1x1 t=0 Settings
+      5 c=-100 s= 0 (2,2) 1x1 t=0 Gallery
+      4 c=-100 s= 1 (0,0) 1x1 t=0 Camera
+      1 c=   7 s= 0 (-1,-1) 1x1 t=0 Phone
+      8 c=   7 s= 0 (-1,-1) 1x1 t=0 WebView Browser Tester
+  default: grid really is back to the default: True ({'rows': 0, 'hotseat': 0, 'columns': 0})
+  default 4x5: nothing lost: True (14 items kept)
+  default 4x5: nothing added: True ([])
+  default 4x5: items and folder contents unchanged: True ([])
+  default 4x5: all inside the 4x5 grid: True ([])
+  default 4x5: nothing overlaps: True ([])
+  default 4x5: dock fits 4 icons: True ([0, 1, 2])
+  default 4x5: widget keeps its id and isn't waiting to be set up: True (id 3, restored 0, 2x1)
+  RESULT: all checks passed

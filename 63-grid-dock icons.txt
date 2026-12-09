@@ -1,0 +1,28 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[63, 296, 513, 520] text='' desc='Home screen preview: 8 columns, 10 rows, 7 dock icons' id= click=false
+[179, 541, 397, 594] text='Home screen' desc='' id= click=false
+[566, 296, 1017, 522] text='' desc='App drawer preview: 4 columns' id= click=false
+[698, 543, 885, 596] text='App drawer' desc='' id= click=false
+[74, 691, 292, 744] text='Home screen' desc='' id= click=false
+[84, 807, 592, 870] text='Choose home screen size' desc='' id= click=false
+[84, 973, 618, 1036] text='Columns' desc='' id= click=false
+[619, 942, 745, 1068] text='' desc='Fewer columns' id= click=true
+[744, 967, 870, 1041] text='8' desc='' id= click=false
+[871, 942, 997, 1068] text='' desc='More columns' id= click=true
+[84, 1149, 618, 1212] text='Rows' desc='' id= click=false
+[619, 1118, 745, 1244] text='' desc='Fewer rows' id= click=true
+[744, 1143, 870, 1217] text='10' desc='' id= click=false
+[871, 1118, 997, 1244] text='' desc='More rows' id= click=true
+[84, 1314, 433, 1377] text='Choose dock size' desc='' id= click=false
+[84, 1480, 618, 1543] text='Dock icons' desc='' id= click=false
+[619, 1449, 745, 1575] text='' desc='Fewer dock icons' id= click=true
+[744, 1474, 870, 1548] text='7' desc='' id= click=false
+[871, 1449, 997, 1575] text='' desc='More dock icons' id= click=true
+[74, 1658, 261, 1711] text='App drawer' desc='' id= click=false
+[84, 1769, 649, 1832] text='Choose app drawer columns' desc='' id= click=false
+[84, 1832, 559, 1885] text='Using the default: 4 columns' desc='' id= click=false
+[43, 181, 106, 244] text='' desc='Back' id= click=false
+[148, 175, 252, 249] text='Grid' desc='' id= click=false
+[42, 1948, 1038, 2074] text="Your home screen and dock keep everything: items stay where they are when they fit, and anything that doesn't moves to the nearest free spot or to a new page." desc='' id= click=false
+[494, 2143, 587, 2196] text='Apply' desc='' id= click=false
+[0, 2274, 1080, 2400] text='' desc='' id=android:id/navigationBarBackground click=false

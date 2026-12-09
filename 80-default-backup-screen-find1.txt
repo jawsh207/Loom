@@ -1,0 +1,36 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[0, 0, 1080, 2400] text='' desc='' id=app.folio.launcher:id/content_parent click=false
+[0, 0, 1080, 275] text='' desc='' id=app.folio.launcher:id/app_bar click=false
+[0, 0, 1080, 275] text='' desc='Home settings' id=app.folio.launcher:id/collapsing_toolbar click=false
+[0, 128, 1080, 275] text='' desc='' id=app.folio.launcher:id/action_bar click=false
+[0, 275, 1080, 2400] text='' desc='' id=app.folio.launcher:id/content_frame click=false
+[0, 275, 1080, 2400] text='' desc='' id=android:id/list_container click=false
+[0, 275, 1080, 2400] text='' desc='' id=app.folio.launcher:id/recycler_view click=false
+[95, 294, 378, 365] text='Drawer tabs' desc='' id=android:id/title click=false
+[95, 365, 968, 416] text='Create tabs for the app drawer and choose their apps' desc='' id=android:id/summary click=false
+[95, 507, 614, 578] text='Show long app names' desc='' id=android:id/title click=false
+[95, 578, 808, 672] text='Long app names take two lines in the app drawer and search' desc='' id=android:id/summary click=false
+[808, 465, 996, 714] text='' desc='' id=android:id/widget_frame click=false
+[850, 553, 996, 626] text='' desc='' id=android:id/switch_widget click=false
+[95, 819, 237, 890] text='Feeds' desc='' id=android:id/title click=false
+[95, 890, 879, 941] text='Feed panel, add or import feeds, refresh interval' desc='' id=android:id/summary click=false
+[95, 1032, 305, 1103] text='Gestures' desc='' id=android:id/title click=false
+[95, 1103, 872, 1154] text='Swipe down for notifications, double-tap to lock' desc='' id=android:id/summary click=false
+[95, 1245, 808, 1316] text='Add app icons to home screen' desc='' id=android:id/title click=false
+[95, 1316, 316, 1367] text='For new apps' desc='' id=android:id/summary click=false
+[808, 1203, 996, 1409] text='' desc='' id=android:id/widget_frame click=false
+[850, 1269, 996, 1342] text='' desc='' id=android:id/switch_widget click=false
+[95, 1514, 495, 1585] text='Backup & restore' desc='' id=android:id/title click=false
+[95, 1585, 787, 1636] text='Save your setup to a file, or bring one back' desc='' id=android:id/summary click=false
+[95, 1783, 738, 1854] text='Allow home screen rotation' desc='' id=android:id/title click=false
+[95, 1854, 808, 1991] text="Turn with the phone when auto-rotate is on. Off keeps the home screen and Loom's settings upright." desc='' id=android:id/summary click=false
+[808, 1741, 996, 2033] text='' desc='' id=android:id/widget_frame click=false
+[850, 1850, 996, 1923] text='' desc='' id=android:id/switch_widget click=false
+[95, 2082, 501, 2153] text='Landscape mode' desc='' id=android:id/title click=false
+[95, 2153, 723, 2204] text='Set home screen into landscape mode' desc='' id=android:id/summary click=false
+[808, 2040, 996, 2246] text='' desc='' id=android:id/widget_frame click=false
+[850, 2106, 996, 2179] text='' desc='' id=android:id/switch_widget click=false
+[95, 2295, 526, 2366] text='Lock home screen' desc='' id=android:id/title click=false
+[95, 2366, 808, 2400] text="Shortcuts, folders and widgets on the home screen and dock can't be moved, removed or added. Apps still open and their menus still work. Touch and hold an empty spot on the home screen, then hold the button to unlock it. It stays unlocked until you choose Lock desktop from that menu, leave Loom or lock the screen." desc='' id=android:id/summary click=false
+[808, 2253, 996, 2400] text='' desc='' id=android:id/widget_frame click=false
+[0, 2274, 1080, 2400] text='' desc='' id=android:id/navigationBarBackground click=false

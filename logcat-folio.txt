@@ -1,0 +1,607 @@
+--------- beginning of system
+12-09 05:53:24.780   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:53:24.783   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:53:31.841   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:53:31.844   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+--------- beginning of main
+12-09 05:53:38.626  2742  2742 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:53:38.629  2742  2742 I AndroidRuntime: Using default boot image
+12-09 05:53:38.629  2742  2742 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:53:38.719  2742  2742 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:53:39.747  2742  2742 D AndroidRuntime: Shutting down VM
+12-09 05:53:40.636   662  2038 I ActivityTaskManager: START u0 {act=android.intent.action.PICK xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity} with LAUNCH_SINGLE_TOP from uid 10150 (sr=254557805) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:53:41.082   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity for user 0: +452ms
+12-09 05:53:41.090   662  2038 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:53:46.819  2782  2782 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:53:46.822  2782  2782 I AndroidRuntime: Using default boot image
+12-09 05:53:46.822  2782  2782 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:53:46.915  2782  2782 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:53:47.945  2782  2782 D AndroidRuntime: Shutting down VM
+12-09 05:53:53.094  2825  2825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:53:53.097  2825  2825 I AndroidRuntime: Using default boot image
+12-09 05:53:53.097  2825  2825 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:53:53.185  2825  2825 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:53:54.210  2825  2825 D AndroidRuntime: Shutting down VM
+12-09 05:53:57.226  2859  2859 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:53:57.229  2859  2859 I AndroidRuntime: Using default boot image
+12-09 05:53:57.229  2859  2859 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:53:57.320  2859  2859 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:53:58.349  2859  2859 D AndroidRuntime: Shutting down VM
+12-09 05:54:02.365  2890  2890 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:02.368  2890  2890 I AndroidRuntime: Using default boot image
+12-09 05:54:02.368  2890  2890 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:02.460  2890  2890 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:03.498  2890  2890 D AndroidRuntime: Shutting down VM
+12-09 05:54:04.396  2660  2660 D ContextTracker: Registering callback: callback=com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@c49ab73, context=com.android.launcher3.Launcher@40882e4, reason=WidgetPickerActivity.OnWidgetInteraction
+12-09 05:54:04.397  2660  2660 D ContextTracker: Unregistering callback: com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@c49ab73, reason=ContextTracker.registerCallback: Intent handled
+12-09 05:54:04.401   662  1144 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=116074453) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-09 05:54:04.401   662  1144 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{116074453 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8 f}}
+12-09 05:54:04.403   662  2166 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-09 05:54:04.403   662  2166 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{3:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:null}
+12-09 05:54:04.403   662  2166 I AppWidgetServiceImpl: Allocated widget id 3 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-09 05:54:04.403   662  2166 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-09 05:54:04.408   662  2166 I ActivityTaskManager: START u0 {act=android.appwidget.action.APPWIDGET_BIND xflg=0x4 cmp=com.android.settings/.AllowBindAppWidgetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=254557805) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:54:04.481   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:54:04.481   662  2038 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:54:04.481   662  2038 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-09 05:54:04.488   662  2038 I AppWidgetServiceImpl: hasBindAppWidgetPermission() 0
+12-09 05:54:05.438   662   682 I ActivityTaskManager: Displayed com.android.settings/.AllowBindAppWidgetActivity for user 0: +1s29ms
+12-09 05:54:10.556  2924  2924 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:10.559  2924  2924 I AndroidRuntime: Using default boot image
+12-09 05:54:10.559  2924  2924 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:10.648  2924  2924 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:11.677  2924  2924 D AndroidRuntime: Shutting down VM
+12-09 05:54:13.751   662  1803 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-09 05:54:13.752   662   986 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 3
+12-09 05:54:13.754   662  1803 I AppWidgetServiceImpl: Bound widget 3 to provider ProviderId{user:0, app:10105, cmp:ComponentInfo{com.android.deskclock/com.android.alarmclock.AnalogAppWidgetProvider}}
+12-09 05:54:13.755   662  1803 I AppWidgetServiceImpl: hasBindAppWidgetPermission() 0
+12-09 05:54:13.756   662  1030 I AppWidgetServiceImpl: setBindAppWidgetPermission() 0
+12-09 05:54:13.800   662  1803 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-09 05:54:13.944   662   986 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-09 05:54:13.944   662   986 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10105 package com.android.deskclock isStopped false
+12-09 05:54:13.944   662   986 D AppWidgetServiceImpl: Trying to notify widget update for package null with widget id: 3
+12-09 05:54:13.946   662  1030 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 05:54:13.951   662  1030 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:54:13.978   662  1030 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-09 05:54:13.985   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:54:14.014   662  2038 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-09 05:54:14.014   662  2038 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 05:54:14.016   662   986 D AppWidgetServiceImpl: Trying to notify widget update for package com.android.deskclock with widget id: 3
+12-09 05:54:14.103   662  2038 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:54:14.128   662  2038 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:54:14.128   662  1144 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-09 05:54:14.129   662  2038 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 05:54:14.131   662   986 D AppWidgetServiceImpl: Trying to notify widget update for package com.android.deskclock with widget id: 3
+12-09 05:54:19.598   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:54:19.601   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:54:22.637   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:54:22.639   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:54:25.826  2993  2993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:25.829  2993  2993 I AndroidRuntime: Using default boot image
+12-09 05:54:25.829  2993  2993 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:25.919  2993  2993 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:26.938  2993  2993 D AndroidRuntime: Shutting down VM
+12-09 05:54:31.487  3028  3028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:31.490  3028  3028 I AndroidRuntime: Using default boot image
+12-09 05:54:31.490  3028  3028 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:31.582  3028  3028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:32.604  3028  3028 D AndroidRuntime: Shutting down VM
+12-09 05:54:33.486   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:54:33.489   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:54:42.073  3062  3062 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:42.076  3062  3062 I AndroidRuntime: Using default boot image
+12-09 05:54:42.076  3062  3062 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:42.167  3062  3062 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:43.190  3062  3062 D AndroidRuntime: Shutting down VM
+12-09 05:54:44.485   662  1803 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:54:49.750   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:54:49.753   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:54:52.938  3101  3101 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:52.941  3101  3101 I AndroidRuntime: Using default boot image
+12-09 05:54:52.941  3101  3101 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:53.035  3101  3101 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:54.058  3101  3101 D AndroidRuntime: Shutting down VM
+12-09 05:54:58.493  3135  3135 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:54:58.496  3135  3135 I AndroidRuntime: Using default boot image
+12-09 05:54:58.496  3135  3135 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:54:58.588  3135  3135 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:54:59.610  3135  3135 D AndroidRuntime: Shutting down VM
+12-09 05:55:00.896   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:55:06.158   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:55:06.160   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:55:12.787  3184  3184 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:55:12.790  3184  3184 I AndroidRuntime: Using default boot image
+12-09 05:55:12.790  3184  3184 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:55:12.878  3184  3184 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:55:13.902  3184  3184 D AndroidRuntime: Shutting down VM
+12-09 05:55:15.185   662  1803 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:55:20.454   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:55:20.457   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:55:27.176  3233  3233 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:55:27.179  3233  3233 I AndroidRuntime: Using default boot image
+12-09 05:55:27.179  3233  3233 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:55:27.268  3233  3233 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:55:28.291  3233  3233 D AndroidRuntime: Shutting down VM
+12-09 05:55:29.602   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:55:34.823   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:55:34.825   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:55:41.481  3283  3283 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:55:41.484  3283  3283 I AndroidRuntime: Using default boot image
+12-09 05:55:41.484  3283  3283 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:55:41.574  3283  3283 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:55:42.596  3283  3283 D AndroidRuntime: Shutting down VM
+12-09 05:55:43.879   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:55:49.116   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:55:49.119   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:55:55.787  3338  3338 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:55:55.790  3338  3338 I AndroidRuntime: Using default boot image
+12-09 05:55:55.790  3338  3338 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:55:55.881  3338  3338 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:55:56.902  3338  3338 D AndroidRuntime: Shutting down VM
+12-09 05:55:57.777   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:55:57.779   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:56:06.347  3373  3373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:06.351  3373  3373 I AndroidRuntime: Using default boot image
+12-09 05:56:06.351  3373  3373 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:06.442  3373  3373 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:07.464  3373  3373 D AndroidRuntime: Shutting down VM
+12-09 05:56:08.919   662  1030 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:56:14.011   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:56:14.014   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:56:20.626  3422  3422 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:20.629  3422  3422 I AndroidRuntime: Using default boot image
+12-09 05:56:20.629  3422  3422 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:20.720  3422  3422 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:21.745  3422  3422 D AndroidRuntime: Shutting down VM
+12-09 05:56:23.029   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:56:28.325   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:56:28.328   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:56:31.508  3461  3461 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:31.511  3461  3461 I AndroidRuntime: Using default boot image
+12-09 05:56:31.511  3461  3461 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:31.603  3461  3461 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:32.625  3461  3461 D AndroidRuntime: Shutting down VM
+12-09 05:56:33.497   662  2038 W ActivityTaskManager: callingPackage for (uid=2000, pid=3484) has no WPC
+12-09 05:56:33.502   662  2038 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 05:56:33.807   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +309ms
+12-09 05:56:34.015   662  2039 I AppWidgetServiceImpl: stopListening() 0
+12-09 05:56:37.031  3496  3496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:37.035  3496  3496 I AndroidRuntime: Using default boot image
+12-09 05:56:37.035  3496  3496 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:37.126  3496  3496 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:38.154  3496  3496 D AndroidRuntime: Shutting down VM
+12-09 05:56:41.278  3525  3525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:41.281  3525  3525 I AndroidRuntime: Using default boot image
+12-09 05:56:41.281  3525  3525 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:41.420  3525  3525 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:42.446  3525  3525 D AndroidRuntime: Shutting down VM
+12-09 05:56:43.339   662  2039 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.BackupActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=39977547) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:56:43.505   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.BackupActivity for user 0: +167ms
+12-09 05:56:46.469  3557  3557 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:46.472  3557  3557 I AndroidRuntime: Using default boot image
+12-09 05:56:46.472  3557  3557 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:46.564  3557  3557 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:47.587  3557  3557 D AndroidRuntime: Shutting down VM
+12-09 05:56:48.470   662  1806 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT typ=application/zip xflg=0x4 cmp=com.android.documentsui/.picker.PickActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=42669955) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:56:49.327   662   682 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity for user 0: +856ms
+12-09 05:56:52.615  3606  3606 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:56:52.618  3606  3606 I AndroidRuntime: Using default boot image
+12-09 05:56:52.618  3606  3606 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:56:52.708  3606  3606 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:56:53.732  3606  3606 D AndroidRuntime: Shutting down VM
+12-09 05:56:59.633   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:56:59.638   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-09 05:56:59.641   662  1803 I AppWidgetServiceImpl: startListening() 0
+12-09 05:57:02.703   662  1516 W ActivityTaskManager: callingPackage for (uid=2000, pid=3656) has no WPC
+12-09 05:57:02.708   662  1516 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 05:57:02.951   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +248ms
+12-09 05:57:03.135   662  1030 I AppWidgetServiceImpl: stopListening() 0
+12-09 05:57:06.137  3668  3668 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:06.140  3668  3668 I AndroidRuntime: Using default boot image
+12-09 05:57:06.140  3668  3668 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:06.232  3668  3668 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:07.259  3668  3668 D AndroidRuntime: Shutting down VM
+12-09 05:57:08.157   662  1030 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=234624196) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:57:08.398   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity for user 0: +242ms
+12-09 05:57:12.284  3699  3699 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:12.287  3699  3699 I AndroidRuntime: Using default boot image
+12-09 05:57:12.287  3699  3699 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:12.380  3699  3699 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:13.413  3699  3699 D AndroidRuntime: Shutting down VM
+12-09 05:57:14.425  3723  3723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:14.428  3723  3723 I AndroidRuntime: Using default boot image
+12-09 05:57:14.428  3723  3723 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:14.524  3723  3723 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:15.550  3723  3723 D AndroidRuntime: Shutting down VM
+12-09 05:57:17.584  3753  3753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:17.588  3753  3753 I AndroidRuntime: Using default boot image
+12-09 05:57:17.588  3753  3753 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:17.685  3753  3753 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:18.707  3753  3753 D AndroidRuntime: Shutting down VM
+12-09 05:57:20.247  3784  3784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:20.250  3784  3784 I AndroidRuntime: Using default boot image
+12-09 05:57:20.251  3784  3784 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:20.344  3784  3784 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:21.367  3784  3784 D AndroidRuntime: Shutting down VM
+12-09 05:57:22.366  3808  3808 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:22.369  3808  3808 I AndroidRuntime: Using default boot image
+12-09 05:57:22.369  3808  3808 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:22.460  3808  3808 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:23.483  3808  3808 D AndroidRuntime: Shutting down VM
+12-09 05:57:25.004  3838  3838 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:25.007  3838  3838 I AndroidRuntime: Using default boot image
+12-09 05:57:25.007  3838  3838 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:25.098  3838  3838 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:26.124  3838  3838 D AndroidRuntime: Shutting down VM
+12-09 05:57:27.669  3868  3868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:27.672  3868  3868 I AndroidRuntime: Using default boot image
+12-09 05:57:27.672  3868  3868 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:27.762  3868  3868 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:28.783  3868  3868 D AndroidRuntime: Shutting down VM
+12-09 05:57:31.772  3902  3902 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:31.775  3902  3902 I AndroidRuntime: Using default boot image
+12-09 05:57:31.776  3902  3902 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:31.867  3902  3902 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:32.890  3902  3902 D AndroidRuntime: Shutting down VM
+12-09 05:57:33.901  3926  3926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:33.904  3926  3926 I AndroidRuntime: Using default boot image
+12-09 05:57:33.904  3926  3926 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:33.995  3926  3926 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:35.019  3926  3926 D AndroidRuntime: Shutting down VM
+12-09 05:57:37.042  3956  3956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:37.045  3956  3956 I AndroidRuntime: Using default boot image
+12-09 05:57:37.045  3956  3956 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:37.137  3956  3956 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:38.162  3956  3956 D AndroidRuntime: Shutting down VM
+12-09 05:57:39.685  3987  3987 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:39.688  3987  3987 I AndroidRuntime: Using default boot image
+12-09 05:57:39.688  3987  3987 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:39.785  3987  3987 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:40.809  3987  3987 D AndroidRuntime: Shutting down VM
+12-09 05:57:41.811  4010  4010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:41.815  4010  4010 I AndroidRuntime: Using default boot image
+12-09 05:57:41.815  4010  4010 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:41.904  4010  4010 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:42.927  4010  4010 D AndroidRuntime: Shutting down VM
+12-09 05:57:43.927  4033  4033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:57:43.931  4033  4033 I AndroidRuntime: Using default boot image
+12-09 05:57:43.931  4033  4033 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:57:44.022  4033  4033 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:57:45.049  4033  4033 D AndroidRuntime: Shutting down VM
+12-09 05:57:45.934   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:45.935   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:57:45.935   662  1030 I AppWidgetServiceImpl: updateAppWidgetOptions() 0
+12-09 05:57:45.938   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:45.938   662  1144 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:57:45.940   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:45.941   662  1144 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:57:45.945   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:45.945   662  1144 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:57:45.966   662  1144 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=198024755) (BAL_ALLOW_VISIBLE_WINDOW) result code=2
+12-09 05:57:45.969   662  1803 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 05:57:45.988   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:46.045   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:46.046   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:46.046   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:57:46.084   662  1144 I AppWidgetServiceImpl: startListening() 0
+12-09 05:57:46.173   662  1030 I AppWidgetServiceImpl: getAppWidgetIdsForHost() 0
+12-09 05:57:46.303   662  2166 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:57:46.376   662  2039 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-09 05:57:46.602   662  2166 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 05:57:58.002   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:57:58.005   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 05:58:06.192  4070  4070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:06.195  4070  4070 I AndroidRuntime: Using default boot image
+12-09 05:58:06.195  4070  4070 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:06.287  4070  4070 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:07.309  4070  4070 D AndroidRuntime: Shutting down VM
+12-09 05:58:08.181   662  1803 W ActivityTaskManager: callingPackage for (uid=2000, pid=4093) has no WPC
+12-09 05:58:08.185   662  1803 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 05:58:08.386   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +204ms
+12-09 05:58:08.514   662  2166 I AppWidgetServiceImpl: stopListening() 0
+12-09 05:58:11.562  4105  4105 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:11.565  4105  4105 I AndroidRuntime: Using default boot image
+12-09 05:58:11.565  4105  4105 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:11.655  4105  4105 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:12.681  4105  4105 D AndroidRuntime: Shutting down VM
+12-09 05:58:15.741  4133  4133 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:15.746  4133  4133 I AndroidRuntime: Using default boot image
+12-09 05:58:15.746  4133  4133 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:15.912  4133  4133 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:16.951  4133  4133 D AndroidRuntime: Shutting down VM
+12-09 05:58:17.850   662   677 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.BackupActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=52701065) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:58:18.008   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.BackupActivity for user 0: +162ms
+12-09 05:58:20.969  4164  4164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:20.972  4164  4164 I AndroidRuntime: Using default boot image
+12-09 05:58:20.972  4164  4164 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:21.063  4164  4164 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:22.092  4164  4164 D AndroidRuntime: Shutting down VM
+12-09 05:58:22.978   662  2058 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT typ=application/zip xflg=0x4 cmp=com.android.documentsui/.picker.PickActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=55164752) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:58:23.668   662   682 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity for user 0: +691ms
+12-09 05:58:27.122  4201  4201 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:27.125  4201  4201 I AndroidRuntime: Using default boot image
+12-09 05:58:27.125  4201  4201 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:27.216  4201  4201 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:28.238  4201  4201 D AndroidRuntime: Shutting down VM
+12-09 05:58:34.143   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 05:58:34.147   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-09 05:58:34.150   662   677 I AppWidgetServiceImpl: startListening() 0
+12-09 05:58:37.204   662  1030 W ActivityTaskManager: callingPackage for (uid=2000, pid=4246) has no WPC
+12-09 05:58:37.208   662  1030 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 05:58:37.502   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +298ms
+12-09 05:58:37.760   662  2166 I AppWidgetServiceImpl: stopListening() 0
+12-09 05:58:40.696  4258  4258 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:40.699  4258  4258 I AndroidRuntime: Using default boot image
+12-09 05:58:40.699  4258  4258 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:40.790  4258  4258 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:41.818  4258  4258 D AndroidRuntime: Shutting down VM
+12-09 05:58:42.720   662   677 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=219332278) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 05:58:42.925   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity for user 0: +209ms
+12-09 05:58:46.834  4289  4289 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:46.837  4289  4289 I AndroidRuntime: Using default boot image
+12-09 05:58:46.837  4289  4289 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:46.928  4289  4289 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:47.968  4289  4289 D AndroidRuntime: Shutting down VM
+12-09 05:58:48.970  4313  4313 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:48.974  4313  4313 I AndroidRuntime: Using default boot image
+12-09 05:58:48.974  4313  4313 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:49.066  4313  4313 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:50.088  4313  4313 D AndroidRuntime: Shutting down VM
+12-09 05:58:51.610  4343  4343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:51.613  4343  4343 I AndroidRuntime: Using default boot image
+12-09 05:58:51.613  4343  4343 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:51.705  4343  4343 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:52.727  4343  4343 D AndroidRuntime: Shutting down VM
+12-09 05:58:54.244  4372  4372 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:54.247  4372  4372 I AndroidRuntime: Using default boot image
+12-09 05:58:54.247  4372  4372 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:54.341  4372  4372 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:55.362  4372  4372 D AndroidRuntime: Shutting down VM
+12-09 05:58:56.891  4401  4401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:56.894  4401  4401 I AndroidRuntime: Using default boot image
+12-09 05:58:56.894  4401  4401 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:56.988  4401  4401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:58:58.009  4401  4401 D AndroidRuntime: Shutting down VM
+12-09 05:58:59.531  4430  4430 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:58:59.535  4430  4430 I AndroidRuntime: Using default boot image
+12-09 05:58:59.535  4430  4430 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:58:59.627  4430  4430 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:00.648  4430  4430 D AndroidRuntime: Shutting down VM
+12-09 05:59:02.168  4459  4459 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:02.171  4459  4459 I AndroidRuntime: Using default boot image
+12-09 05:59:02.171  4459  4459 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:02.262  4459  4459 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:03.292  4459  4459 D AndroidRuntime: Shutting down VM
+12-09 05:59:04.306  4482  4482 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:04.309  4482  4482 I AndroidRuntime: Using default boot image
+12-09 05:59:04.309  4482  4482 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:04.402  4482  4482 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:05.422  4482  4482 D AndroidRuntime: Shutting down VM
+12-09 05:59:06.966  4512  4512 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:06.969  4512  4512 I AndroidRuntime: Using default boot image
+12-09 05:59:06.969  4512  4512 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:07.064  4512  4512 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:08.095  4512  4512 D AndroidRuntime: Shutting down VM
+12-09 05:59:09.616  4541  4541 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:09.619  4541  4541 I AndroidRuntime: Using default boot image
+12-09 05:59:09.619  4541  4541 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:09.712  4541  4541 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:10.734  4541  4541 D AndroidRuntime: Shutting down VM
+12-09 05:59:12.254  4570  4570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:12.257  4570  4570 I AndroidRuntime: Using default boot image
+12-09 05:59:12.257  4570  4570 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:12.352  4570  4570 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:13.373  4570  4570 D AndroidRuntime: Shutting down VM
+12-09 05:59:14.903  4599  4599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:14.906  4599  4599 I AndroidRuntime: Using default boot image
+12-09 05:59:14.906  4599  4599 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:15.001  4599  4599 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:16.023  4599  4599 D AndroidRuntime: Shutting down VM
+12-09 05:59:17.554  4628  4628 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:17.557  4628  4628 I AndroidRuntime: Using default boot image
+12-09 05:59:17.557  4628  4628 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:17.648  4628  4628 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:18.672  4628  4628 D AndroidRuntime: Shutting down VM
+12-09 05:59:20.200  4657  4657 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:20.204  4657  4657 I AndroidRuntime: Using default boot image
+12-09 05:59:20.204  4657  4657 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:20.300  4657  4657 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:21.322  4657  4657 D AndroidRuntime: Shutting down VM
+12-09 05:59:22.859  4686  4686 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:22.862  4686  4686 I AndroidRuntime: Using default boot image
+12-09 05:59:22.863  4686  4686 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:22.955  4686  4686 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:23.977  4686  4686 D AndroidRuntime: Shutting down VM
+12-09 05:59:26.959  4720  4720 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:26.961  4720  4720 I AndroidRuntime: Using default boot image
+12-09 05:59:26.961  4720  4720 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:27.053  4720  4720 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:28.076  4720  4720 D AndroidRuntime: Shutting down VM
+12-09 05:59:29.076  4743  4743 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:29.079  4743  4743 I AndroidRuntime: Using default boot image
+12-09 05:59:29.079  4743  4743 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:29.172  4743  4743 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:30.196  4743  4743 D AndroidRuntime: Shutting down VM
+12-09 05:59:31.717  4773  4773 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:31.720  4773  4773 I AndroidRuntime: Using default boot image
+12-09 05:59:31.720  4773  4773 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:31.810  4773  4773 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:32.835  4773  4773 D AndroidRuntime: Shutting down VM
+12-09 05:59:34.359  4802  4802 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:34.363  4802  4802 I AndroidRuntime: Using default boot image
+12-09 05:59:34.363  4802  4802 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:34.457  4802  4802 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:35.483  4802  4802 D AndroidRuntime: Shutting down VM
+12-09 05:59:37.005  4831  4831 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:37.008  4831  4831 I AndroidRuntime: Using default boot image
+12-09 05:59:37.008  4831  4831 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:37.100  4831  4831 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:38.125  4831  4831 D AndroidRuntime: Shutting down VM
+12-09 05:59:39.663  4860  4860 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:39.666  4860  4860 I AndroidRuntime: Using default boot image
+12-09 05:59:39.666  4860  4860 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:39.759  4860  4860 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:40.782  4860  4860 D AndroidRuntime: Shutting down VM
+12-09 05:59:42.302  4889  4889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:42.305  4889  4889 I AndroidRuntime: Using default boot image
+12-09 05:59:42.305  4889  4889 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:42.397  4889  4889 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:43.419  4889  4889 D AndroidRuntime: Shutting down VM
+12-09 05:59:44.420  4912  4912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:44.423  4912  4912 I AndroidRuntime: Using default boot image
+12-09 05:59:44.423  4912  4912 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:44.516  4912  4912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:45.539  4912  4912 D AndroidRuntime: Shutting down VM
+12-09 05:59:46.548  4935  4935 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 05:59:46.550  4935  4935 I AndroidRuntime: Using default boot image
+12-09 05:59:46.551  4935  4935 I AndroidRuntime: Leaving lock profiling enabled
+12-09 05:59:46.644  4935  4935 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 05:59:47.668  4935  4935 D AndroidRuntime: Shutting down VM
+12-09 05:59:48.551   662   676 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.553   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:59:48.553   662  1030 I AppWidgetServiceImpl: updateAppWidgetOptions() 0
+12-09 05:59:48.559   662  1030 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.559   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:59:48.565   662  1030 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.565   662  1030 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:59:48.567   662  2166 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 05:59:48.573   662   676 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=62269517) (BAL_ALLOW_VISIBLE_WINDOW) result code=2
+12-09 05:59:48.643   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.682   662  1030 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.683   662  1030 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.686   662   676 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 05:59:48.758   662  1030 I AppWidgetServiceImpl: startListening() 0
+12-09 05:59:48.774   662  1030 I AppWidgetServiceImpl: getAppWidgetIdsForHost() 0
+12-09 05:59:48.826   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 05:59:48.979   662  1144 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-09 05:59:49.012   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 06:00:00.612   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 06:00:00.615   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 06:00:08.802  4971  4971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:08.805  4971  4971 I AndroidRuntime: Using default boot image
+12-09 06:00:08.805  4971  4971 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:08.896  4971  4971 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:09.927  4971  4971 D AndroidRuntime: Shutting down VM
+12-09 06:00:10.804   662  2166 W ActivityTaskManager: callingPackage for (uid=2000, pid=4994) has no WPC
+12-09 06:00:10.808   662  2166 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 06:00:11.035   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +230ms
+12-09 06:00:11.273   662  2058 I AppWidgetServiceImpl: stopListening() 0
+12-09 06:00:14.224  5006  5006 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:14.227  5006  5006 I AndroidRuntime: Using default boot image
+12-09 06:00:14.227  5006  5006 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:14.320  5006  5006 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:15.348  5006  5006 D AndroidRuntime: Shutting down VM
+12-09 06:00:18.466  5034  5034 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:18.480  5034  5034 I AndroidRuntime: Using default boot image
+12-09 06:00:18.480  5034  5034 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:18.663  5034  5034 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:19.700  5034  5034 D AndroidRuntime: Shutting down VM
+12-09 06:00:20.609   662   676 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.BackupActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=151469387) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 06:00:20.770   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.BackupActivity for user 0: +170ms
+12-09 06:00:23.721  5065  5065 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:23.724  5065  5065 I AndroidRuntime: Using default boot image
+12-09 06:00:23.724  5065  5065 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:23.816  5065  5065 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:24.837  5065  5065 D AndroidRuntime: Shutting down VM
+12-09 06:00:25.723   662  2166 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT typ=application/zip xflg=0x4 cmp=com.android.documentsui/.picker.PickActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=191182824) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 06:00:26.633   662   682 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity for user 0: +906ms
+12-09 06:00:29.867  5106  5106 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:29.870  5106  5106 I AndroidRuntime: Using default boot image
+12-09 06:00:29.870  5106  5106 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:29.963  5106  5106 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:30.988  5106  5106 D AndroidRuntime: Shutting down VM
+12-09 06:00:36.893   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 06:00:36.898   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-09 06:00:36.901   662   677 I AppWidgetServiceImpl: startListening() 0
+12-09 06:00:39.953   662   676 W ActivityTaskManager: callingPackage for (uid=2000, pid=5152) has no WPC
+12-09 06:00:39.957   662   676 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 06:00:40.212   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +255ms
+12-09 06:00:40.271   662   677 I AppWidgetServiceImpl: stopListening() 0
+12-09 06:00:43.396  5164  5164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:43.399  5164  5164 I AndroidRuntime: Using default boot image
+12-09 06:00:43.399  5164  5164 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:43.492  5164  5164 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:44.520  5164  5164 D AndroidRuntime: Shutting down VM
+12-09 06:00:45.422   662  2058 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=127898896) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 06:00:45.602   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.GridSettingsActivity for user 0: +185ms
+12-09 06:00:49.541  5195  5195 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:49.544  5195  5195 I AndroidRuntime: Using default boot image
+12-09 06:00:49.544  5195  5195 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:49.635  5195  5195 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:50.657  5195  5195 D AndroidRuntime: Shutting down VM
+12-09 06:00:51.688  5223  5223 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:51.691  5223  5223 I AndroidRuntime: Using default boot image
+12-09 06:00:51.692  5223  5223 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:51.785  5223  5223 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:52.808  5223  5223 D AndroidRuntime: Shutting down VM
+12-09 06:00:55.801  5251  5251 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:55.804  5251  5251 I AndroidRuntime: Using default boot image
+12-09 06:00:55.804  5251  5251 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:55.896  5251  5251 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:00:56.922  5251  5251 D AndroidRuntime: Shutting down VM
+12-09 06:00:58.946  5282  5282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:00:58.949  5282  5282 I AndroidRuntime: Using default boot image
+12-09 06:00:58.949  5282  5282 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:00:59.041  5282  5282 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:00.072  5282  5282 D AndroidRuntime: Shutting down VM
+12-09 06:01:01.084  5305  5305 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:01.087  5305  5305 I AndroidRuntime: Using default boot image
+12-09 06:01:01.087  5305  5305 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:01.181  5305  5305 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:02.207  5305  5305 D AndroidRuntime: Shutting down VM
+12-09 06:01:03.103   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.104   662  2038 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 06:01:03.104   662  2038 I AppWidgetServiceImpl: updateAppWidgetOptions() 0
+12-09 06:01:03.105   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.106   662  2038 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 06:01:03.111   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.112   662  2038 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 06:01:03.122   662  2038 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.126   662  2038 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-09 06:01:03.127   662  2039 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=127221743) (BAL_ALLOW_VISIBLE_WINDOW) result code=2
+12-09 06:01:03.165   662  2039 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.169   662  2039 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.172   662  2166 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-09 06:01:03.242   662  2039 I AppWidgetServiceImpl: startListening() 0
+12-09 06:01:03.470   662  1144 I AppWidgetServiceImpl: getAppWidgetIdsForHost() 0
+12-09 06:01:03.496   662  1144 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-09 06:01:03.527   662  1144 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-09 06:01:03.717   662  1144 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-09 06:01:15.156   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 06:01:15.159   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-09 06:01:23.346  5341  5341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:23.349  5341  5341 I AndroidRuntime: Using default boot image
+12-09 06:01:23.349  5341  5341 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:23.440  5341  5341 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:24.463  5341  5341 D AndroidRuntime: Shutting down VM
+12-09 06:01:25.337   662  1144 W ActivityTaskManager: callingPackage for (uid=2000, pid=5364) has no WPC
+12-09 06:01:25.342   662  1144 I ActivityTaskManager: START u0 {act=android.intent.action.APPLICATION_PREFERENCES flg=0x10008000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.settings.SettingsActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-09 06:01:25.597   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.settings.SettingsActivity for user 0: +259ms
+12-09 06:01:25.716   662  1803 I AppWidgetServiceImpl: stopListening() 0
+12-09 06:01:28.786  5376  5376 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:28.789  5376  5376 I AndroidRuntime: Using default boot image
+12-09 06:01:28.789  5376  5376 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:28.884  5376  5376 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:29.908  5376  5376 D AndroidRuntime: Shutting down VM
+12-09 06:01:33.066  5404  5404 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:33.072  5404  5404 I AndroidRuntime: Using default boot image
+12-09 06:01:33.072  5404  5404 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:33.204  5404  5404 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:34.232  5404  5404 D AndroidRuntime: Shutting down VM
+12-09 06:01:35.117   662  2038 I ActivityTaskManager: START u0 {xflg=0x4 cmp=app.folio.launcher/com.android.launcher3.folio.BackupActivity} with LAUNCH_MULTIPLE from uid 10150 (sr=187004008) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 06:01:35.263   662   682 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.folio.BackupActivity for user 0: +140ms
+12-09 06:01:38.257  5436  5436 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:38.260  5436  5436 I AndroidRuntime: Using default boot image
+12-09 06:01:38.260  5436  5436 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:38.351  5436  5436 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:39.372  5436  5436 D AndroidRuntime: Shutting down VM
+12-09 06:01:40.265   662  1803 I ActivityTaskManager: START u0 {act=android.intent.action.CREATE_DOCUMENT typ=application/zip xflg=0x4 cmp=com.android.documentsui/.picker.PickActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=233856114) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-09 06:01:40.961   662   682 I ActivityTaskManager: Displayed com.android.documentsui/.picker.PickActivity for user 0: +695ms
+12-09 06:01:44.409  5474  5474 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 06:01:44.412  5474  5474 I AndroidRuntime: Using default boot image
+12-09 06:01:44.412  5474  5474 I AndroidRuntime: Leaving lock profiling enabled
+12-09 06:01:44.503  5474  5474 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-09 06:01:45.528  5474  5474 D AndroidRuntime: Shutting down VM
+12-09 06:01:51.427   662   683 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-09 06:01:51.434   662   683 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-09 06:01:51.438   662  2039 I AppWidgetServiceImpl: startListening() 0
