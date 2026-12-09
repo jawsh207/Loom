@@ -373,6 +373,11 @@ public class SettingsActivity extends FragmentActivity
                     return true;
                 case NOTIFICATION_DOTS_PREFERENCE_KEY:
                     return BuildConfig.NOTIFICATION_DOTS_ENABLED;
+                case com.android.launcher3.LauncherPrefs.ENABLE_TWO_LINE_TOGGLE_KEY:
+                    // Loom: Launcher3 only uses this setting when the phone's language is
+                    // English (InvariantDeviceProfile), so don't offer a switch that does nothing.
+                    return com.android.launcher3.Flags.enableTwolineToggle()
+                            && com.android.launcher3.Utilities.isEnglishLanguage(getContext());
                 case DEVELOPER_OPTIONS_KEY:
                     if (IS_STUDIO_BUILD) {
                         preference.setOrder(0);

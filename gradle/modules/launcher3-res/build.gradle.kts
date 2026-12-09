@@ -37,6 +37,16 @@ extensions.getByType<com.android.build.api.dsl.LibraryExtension>().sourceSets.ge
     manifest.srcFile(vendoredManifest(project, "launcher3/AndroidManifest-common.xml"))
 }
 
+// Stock Pixel OS grids, layouts and settings that GrapheneOS adds on top of `res` (Soong:
+// resource_dirs ["res", "res-stock"], where the later directory wins). Gradle refuses the same
+// resource twice in one source set, so res-stock goes in the build-type source sets, which
+// override main's resources the same way.
+listOf("debug", "release").forEach { buildType ->
+    extensions.getByType<com.android.build.api.dsl.LibraryExtension>().sourceSets.getByName(buildType) {
+        res.setSrcDirs(listOf(rootProject.file("launcher3/res-stock")))
+    }
+}
+
 dependencies {
     api(project(":dynamiccolors"))
     api(project(":iconloaderlib"))

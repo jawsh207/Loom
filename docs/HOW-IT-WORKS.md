@@ -96,10 +96,16 @@ Everything is in **Home settings** (long-press an empty spot › Home settings):
 | Gestures | Double-tap to lock, swipe down for notifications |
 | Add app icons to home screen | New apps go on the home screen |
 | Backup & restore | Save your setup to a file, or bring one back |
+| Show long app names | Long app names take two lines in the app drawer and search (shown only when the phone's language is English, the only case where it works) |
 | Allow home screen rotation | Let the home screen and Loom's settings turn with the phone |
+| Landscape mode | Keep the home screen sideways (phones only) |
 | Lock home screen | Stop the home screen and dock from being changed |
 
 ### Changing the grid size
+There are two places to pick a size. The system's **Wallpaper & style › App grid** offers the
+same sizes as GrapheneOS's launcher (on phones: Small, Medium, Large and XL). Loom's **Grid**
+setting then works on top of that choice; left on the default, it simply uses it.
+
 A different home screen size means a different arrangement, so Loom moves your layout onto
 the new grid: each item stays in its spot if it still fits; if not, it goes to the nearest
 free spot on the same page, then any page with room, then a new page at the end. Dock icons
