@@ -1,8 +1,8 @@
 # Copyright (C) 2026 The Folio Authors
 # SPDX-License-Identifier: Apache-2.0
 
-# Installs the latest Loom build of main on an Android emulator, makes it the home app and
-# runs a scripted test: adding widgets, or the feed panel. Screenshots, UI dumps and logs go to
+# Installs the latest Loom build of the branch it's run from (main, normally) on an Android
+# emulator, makes it the home app and runs a scripted test: adding widgets, or the feed panel. Screenshots, UI dumps and logs go to
 # the ci-devtest branch.
 name: Device test
 
@@ -27,7 +27,7 @@ on:
         description: "System image type to prefer (default, google_apis, aosp_atd...); blank: default"
         default: ""
       release:
-        description: "Test a published release (e.g. v0.3.3) instead of the latest build of main"
+        description: "Test a published release (e.g. v0.3.3) instead of the latest build of this branch"
         default: ""
 
 permissions:
@@ -55,7 +55,9 @@ jobs:
             ls -l folio.apk
             exit 0
           fi
-          RUN=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow build.yml --branch main \
+          # The build of the branch this test was started on, so a branch can be tested
+          # before it's merged.
+          RUN=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow build.yml --branch "$GITHUB_REF_NAME" \
             --status success --limit 1 --json databaseId -q '.[0].databaseId')
           echo "APK from build run $RUN"
           gh run download "$RUN" --repo "$GITHUB_REPOSITORY" --name Loom --dir apk
