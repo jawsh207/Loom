@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+## 0.6.7 (2026-12-09)
+
 - Updated to GrapheneOS's latest launcher: work profile apps no longer turn up in app search while the work profile is paused or locked.
 - New in Home settings: **Show long app names** shows long names on two lines in the app drawer and search (shown only when the phone's language is English, the only case where it works), and **Landscape mode** keeps the home screen sideways (phones only).
 
