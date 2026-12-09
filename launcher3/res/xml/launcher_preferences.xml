@@ -41,13 +41,13 @@
             android:summary="@string/drawer_tabs_settings_summary"
             android:persistent="false" />
 
-        <!-- Loom: stock Pixel's "Apps list settings › Show long app names" (res-stock), as a
-             row here rather than a screen holding a single switch. -->
+        <!-- Loom: Launcher3's two-line app names setting, which GrapheneOS's launcher only
+             offers through Pixel's settings screen. -->
         <SwitchPreference
             android:key="pref_enable_two_line_toggle"
-            android:title="@string/app_list_pref_screen_enable_two_line_title"
-            android:summary="@string/app_list_pref_screen_enable_two_line_summary"
-            android:defaultValue="@bool/apps_list_pref_two_lines_toggle"
+            android:title="@string/folio_two_line_names_title"
+            android:summary="@string/folio_two_line_names_summary"
+            android:defaultValue="false"
             android:persistent="true" />
     </PreferenceCategory>
 
@@ -110,7 +110,7 @@
             android:summary="@string/folio_allow_rotation_summary"
             android:defaultValue="false"
             android:persistent="true" />
-        <!-- Loom: stock Pixel's Landscape mode (res-stock); hidden on tablets and foldables.
+        <!-- Loom: Launcher3's Landscape mode (its own strings); hidden on tablets and foldables.
              LAUNCHER_FIXED_LANDSCAPE_MODE ENABLED(2014) / DISABLED(2020) -->
         <SwitchPreference
             android:key="pref_fixed_landscape_mode"

@@ -102,10 +102,6 @@ Everything is in **Home settings** (long-press an empty spot › Home settings):
 | Lock home screen | Stop the home screen and dock from being changed |
 
 ### Changing the grid size
-There are two places to pick a size. The system's **Wallpaper & style › App grid** offers the
-same sizes as GrapheneOS's launcher (on phones: Small, Medium, Large and XL). Loom's **Grid**
-setting then works on top of that choice; left on the default, it simply uses it.
-
 A different home screen size means a different arrangement, so Loom moves your layout onto
 the new grid: each item stays in its spot if it still fits; if not, it goes to the nearest
 free spot on the same page, then any page with room, then a new page at the end. Dock icons

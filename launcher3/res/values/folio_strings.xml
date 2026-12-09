@@ -101,4 +101,7 @@
     <!-- Home settings: let the home screen turn with the phone -->
     <string name="folio_allow_rotation_title">Allow home screen rotation</string>
     <string name="folio_allow_rotation_summary">Turn with the phone when auto-rotate is on. Off keeps the home screen and Loom\'s settings upright.</string>
+    <!-- Home settings: Launcher3's two-line app names setting (shown only in English). -->
+    <string name="folio_two_line_names_title">Show long app names</string>
+    <string name="folio_two_line_names_summary">Long app names take two lines in the app drawer and search</string>
 </resources>

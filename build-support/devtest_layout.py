@@ -283,8 +283,8 @@ def build_layout():
             sh(f"input draganddrop {x1} {y1} {x2} {y2} 2500")
             time.sleep(3)
         go_home()
-        # The stock Pixel layouts find the browser only by its "browser app" category, which
-        # the emulator's browser doesn't declare, so its dock spot can be left empty: fill it.
+        # A dock spot stays empty when the default layout names an app the emulator doesn't
+        # have (or can't match); fill it, so the dock really is full.
         nodes = snap("dock-folder")
         dock = [n for n in nodes if n["desc"] and n["bounds"][1] > h * 0.8]
         taken = [center(n)[0] for n in dock]
