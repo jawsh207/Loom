@@ -1,0 +1,98 @@
+name: Screenshots
+
+# Takes the store screenshots: opens the newest build of main on an Android 16 emulator running
+# an AOSP system image (Android's own apps, nothing from Google), walks through the home screen,
+# drawer tabs, settings and the feed panel (build-support/screenshots.py, with the made-up feed
+# in build-support/screenshots-feed) and saves each screen as a PNG. The pictures go to the
+# "screenshots" branch, replacing what was there, to be looked over before any are copied into
+# fastlane/metadata/android/en-US/images/phoneScreenshots on main, where the README and the
+# Zapstore listing use them. Run it by hand from the Actions tab, after a build of main.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # to push the screenshots branch
+  actions: read   # to download the APK from the latest build
+
+concurrency:
+  group: screenshots
+  cancel-in-progress: true
+
+env:
+  ANDROID_AVD_HOME: /home/runner/avd
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow build.yml --branch main \
+            --status success --limit 1 --json databaseId -q '.[0].databaseId')
+          echo "APK from build run $RUN"
+          gh run download "$RUN" --repo "$GITHUB_REPOSITORY" --name Loom --dir apk
+          cp apk/*.apk loom.apk
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      # The AOSP ("default") image: no Google apps or services to show up in the pictures.
+      - name: Install emulator and system image
+        run: |
+          SDKMANAGER=$(ls "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort | tail -1)
+          AVDMANAGER=$(dirname "$SDKMANAGER")/avdmanager
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          IMG="system-images;android-36;default;x86_64"
+          "$SDKMANAGER" emulator platform-tools "$IMG" > /dev/null
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | "$AVDMANAGER" create avd -n shots -k "$IMG" -d pixel_7 --force
+          CFG="$ANDROID_AVD_HOME/shots.avd/config.ini"
+          sed -i '/^disk.dataPartition.size/d;/^hw.ramSize/d' "$CFG"
+          printf 'disk.dataPartition.size=8G\nhw.ramSize=4096\n' >> "$CFG"
+
+      - name: Boot emulator
+        timeout-minutes: 20
+        run: |
+          set +e
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          "$ANDROID_HOME/emulator/emulator" -avd shots -no-window -no-audio -no-boot-anim \
+            -gpu swiftshader_indirect -no-snapshot -wipe-data -memory 4096 -cores 4 > emulator.log 2>&1 &
+          timeout 900 adb wait-for-device
+          for i in $(seq 1 120); do
+            [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ] && break
+            sleep 5
+          done
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          sleep 20
+          [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]
+
+      - name: Take the screenshots
+        continue-on-error: true
+        run: |
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
+          python3 -m http.server 8000 --directory build-support/screenshots-feed > http.log 2>&1 &
+          python3 build-support/screenshots.py out loom.apk 2>&1 | tee screenshots.log
+
+      - name: Push them to the screenshots branch
+        run: |
+          ls out/shots/*.png > /dev/null || { echo "::error::No screenshots were taken."; exit 1; }
+          mkdir -p "$RUNNER_TEMP/push" && cp out/shots/*.png screenshots.log "$RUNNER_TEMP/push/"
+          git config user.name jawsh
+          git config user.email 76641448+jawsh207@users.noreply.github.com
+          git checkout --orphan screenshots
+          git rm -rq --cached . && git clean -fdxq
+          cp "$RUNNER_TEMP"/push/* .
+          git add *.png screenshots.log
+          git commit -qm "Screenshots of Loom from run $GITHUB_RUN_ID"
+          git push -f origin screenshots
+          echo "::notice title=Screenshots::$(ls *.png | wc -l) pictures are on the screenshots branch."
