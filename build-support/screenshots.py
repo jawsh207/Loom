@@ -4,8 +4,8 @@
 """Takes Loom's store screenshots on an emulator. Used by .github/workflows/screenshots.yml.
 
 The emulator runs an AOSP system image, so the home screen and drawer show Android's own apps
-and nothing from Google. Loom becomes the home app; the script puts a widget, a few apps and a
-folder on the home screen and hides the emulator's carrier app, then makes two drawer tabs,
+and nothing from Google. Loom becomes the home app; the script puts a widget and a few apps on
+the home screen and hides the emulator's carrier app, then makes two drawer tabs,
 opens an app's long-press menu, Home settings and the grid screen, turns the feed panel on
 with a made-up local feed (build-support/screenshots-feed, served by the workflow at
 10.0.2.2:8000), opens the panel and an article, and finishes with the home screen in the dark
@@ -159,18 +159,13 @@ def main():
     go_home()
     time.sleep(3)
 
-    # A widget and a few apps on the home screen, two of them in a folder.
+    # A widget and a row of apps on the home screen.
     add_widget_attempt("widget")
     w, h = screen_size()
     row = int(h * 0.64)
     cols = [w // 8, w * 3 // 8, w * 5 // 8, w * 7 // 8]
     hide_app("TMoble")  # the emulator's carrier app
-    drag_to_home("Calendar", cols[0], row)
-    go_home()
-    cal = next((n for n in snap("home-calendar") if re.fullmatch("calendar", n["desc"], re.I)
-                and n["bounds"][1] > h // 3), None)  # the icon, not the widget
-    if cal:
-        drag_to_home("Clock", *center(cal), hover=True)  # held over Calendar: a folder
+    drag_to_home("Clock", cols[0], row)
     drag_to_home("Contacts", cols[1], row)
     drag_to_home("Files", cols[2], row)
     drag_to_home("Settings", cols[3], row)
