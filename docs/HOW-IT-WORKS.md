@@ -177,4 +177,5 @@ a claim message from zapstore.dev on its own. See the README's Zapstore section.
 
 The store pictures are taken by the Screenshots workflow (`.github/workflows/screenshots.yml`),
 run by hand: it walks through the app on an emulator (`build-support/screenshots.py`, on an Android image with no Google apps, with a made-up feed from `build-support/screenshots-feed/`) and pushes the pictures to the
-`screenshots` branch. The ones chosen are kept in `fastlane/metadata/android/en-US/images/`.
+`screenshots` branch. The pictures in `fastlane/metadata/android/en-US/images/`, used by the
+README and the Zapstore listing, can come from there or from a phone.
