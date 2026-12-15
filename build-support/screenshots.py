@@ -4,7 +4,8 @@
 """Takes Loom's store screenshots on an emulator. Used by .github/workflows/screenshots.yml.
 
 The emulator runs an AOSP system image, so the home screen and drawer show Android's own apps
-and nothing from Google. Loom becomes the home app; then the script makes two drawer tabs,
+and nothing from Google. Loom becomes the home app; the script puts a widget, a few apps and a
+folder on the home screen, then makes two drawer tabs,
 opens an app's long-press menu, Home settings and the grid screen, turns the feed panel on
 with a made-up local feed (build-support/screenshots-feed, served by the workflow at
 10.0.2.2:8000), opens the panel and an article, and finishes with the home screen in the dark
@@ -16,7 +17,8 @@ usage: screenshots.py OUT_DIR LOOM_APK"""
 import re
 import time
 
-from devtest import OUT, adb, find, log, open_home_settings, save_logs, screen_size, setup_home, sh, snap, tap
+from devtest import (OUT, adb, add_widget_attempt, find, log, open_home_settings, save_logs, screen_size,
+                     setup_home, sh, snap, tap)
 from devtest_feed import add_feed, scroll_to
 from devtest_grid import center, go_home, long_press, open_drawer
 
@@ -73,6 +75,19 @@ def app_in_drawer(nodes, names):
     return None
 
 
+def drag_to_home(app, x, y):
+    """Drags [app] from the drawer onto the home screen at x, y (a long press, then a move)."""
+    nodes = open_drawer(f"drag-{app}", r"^settings$")
+    icon = find(nodes or [], "^" + app + "$")
+    if not icon:
+        log(f"  !! no {app} to drag")
+        go_home()
+        return
+    ix, iy = center(icon)
+    sh(f"input draganddrop {ix} {iy} {x} {y} 2500")
+    time.sleep(3)
+
+
 def put_in_new_tab(app, tab, nodes, picture=None):
     """Long-presses [app] in the drawer and adds it to a new tab called [tab]."""
     icon = find(nodes, "^" + app + "$")
@@ -94,6 +109,19 @@ def main():
     # Gesture navigation, as on a phone set up today.
     sh("cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural")
     time.sleep(4)
+    go_home()
+    time.sleep(3)
+
+    # A widget and a few apps on the home screen, two of them in a folder.
+    add_widget_attempt("widget")
+    w, h = screen_size()
+    row = int(h * 0.64)
+    cols = [w // 8, w * 3 // 8, w * 5 // 8, w * 7 // 8]
+    drag_to_home("Clock", cols[0], row)
+    drag_to_home("Calendar", cols[0], row)  # dropped on Clock: a folder
+    drag_to_home("Contacts", cols[1], row)
+    drag_to_home("Files", cols[2], row)
+    drag_to_home("Settings", cols[3], row)
     go_home()
     time.sleep(3)
     shot("home")
@@ -129,22 +157,22 @@ def main():
         sh("input keyevent KEYCODE_BACK")
         time.sleep(2)
 
-    # The feed panel, with the made-up feed.
+    # The feed panel: turned on in Home settings, then the made-up feed added from the panel.
     open_home_settings()
     n = scroll_to(r"^feeds$", "settings-feeds")
     if n:
         tap(n)
         time.sleep(4)
         if tap_match(r"^feed panel$", "feeds-enable"):
-            add_feed(FEED, "fieldnotes")
-            time.sleep(15)
             sh("input keyevent KEYCODE_HOME")
             time.sleep(3)
             sh("input keyevent KEYCODE_HOME")  # the first page
             time.sleep(2)
             w, h = screen_size()
             sh(f"input swipe {w // 8} {h // 2} {w * 7 // 8} {h // 2} 400")
-            time.sleep(6)
+            time.sleep(4)
+            add_feed(FEED, "fieldnotes")
+            time.sleep(15)
             shot("feed")
             if tap_match(r"tide pools", "feed-article", wait=8):
                 shot("article")
