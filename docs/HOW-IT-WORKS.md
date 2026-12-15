@@ -165,3 +165,12 @@ renaming and hiding, colorful icons, theme colours, notification dots on cover f
 the top of the feed and selecting article text, backup and restore, rotation, accessibility labels, and work profiles and Private Space. A
 few things can only be checked on a real GrapheneOS phone, such as GrapheneOS-only menu
 options and the icon shape and app names switch in Wallpaper & style.
+
+## Publishing on Zapstore
+
+Releases also go to Zapstore, the Nostr app store, by hand from the Actions tab.
+`zapstore.yaml` is the store listing. `.github/workflows/zapstore-publish.yml` builds Zapstore's
+publishing tool with one added file, `.github/zapstore/ci_proof_signer.go`, which signs the app's
+claim with the release key from the repository's secrets, and publishes the newest release
+signed through a bunker (the `SIGN_WITH` secret). `.github/workflows/zapstore-claim.yml` signs
+a claim message from zapstore.dev on its own. See the README's Zapstore section.
