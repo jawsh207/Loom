@@ -1,0 +1,23 @@
+# The Zapstore listing (zapstore.dev). New releases come from this repository's GitHub releases:
+# Zapstore reads each release's notes and its signed Loom-X.Y.Z.apk. The icon and name come from
+# the APK. See README › Zapstore.
+repository: https://github.com/jawsh207/Loom
+release_filter: '^v[0-9]+\.[0-9]+\.[0-9]+$'
+match: '^Loom-[0-9]+\.[0-9]+\.[0-9]+\.apk$'
+
+summary: A home-screen launcher built from GrapheneOS's, with drawer tabs, cover folders and feeds
+description: |
+  A home-screen launcher built from GrapheneOS's Launcher3, with no search bar. Built for
+  GrapheneOS's Android 17 and tested on Android 16.
+
+  - **Drawer tabs**: sort the app drawer into tabs of your own and swipe between them.
+  - **Rename and hide apps** from a long-press.
+  - **Cover folders**: a tap opens the first app, a swipe up opens the folder.
+  - **Grid sizes** for the home screen, dock and drawer, with a live preview.
+  - **Feed panel**: swipe right to read RSS, Atom and JSON feeds, articles included.
+  - **Gestures**: double-tap to lock, swipe down for notifications.
+  - **Backup & restore** of your whole home screen and settings, and **Lock home screen**.
+  - Colourful icons for GrapheneOS's apps.
+license: Apache-2.0
+website: https://github.com/jawsh207/Loom
+tags: [launcher, home-screen, grapheneos, rss]
