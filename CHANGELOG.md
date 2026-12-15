@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+## 0.6.8 (2026-12-15)
+
 - Fixed: widgets could shrink, with extra empty space around them, until Loom was restarted. It could happen when the phone rotated or switched to dark mode while a full-screen app was open.
 
 ## 0.6.7 (2026-12-09)
