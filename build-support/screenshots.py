@@ -5,7 +5,7 @@
 
 The emulator runs an AOSP system image, so the home screen and drawer show Android's own apps
 and nothing from Google. Loom becomes the home app; the script puts a widget, a few apps and a
-folder on the home screen, then makes two drawer tabs,
+folder on the home screen and hides the emulator's carrier app, then makes two drawer tabs,
 opens an app's long-press menu, Home settings and the grid screen, turns the feed panel on
 with a made-up local feed (build-support/screenshots-feed, served by the workflow at
 10.0.2.2:8000), opens the panel and an article, and finishes with the home screen in the dark
@@ -75,8 +75,9 @@ def app_in_drawer(nodes, names):
     return None
 
 
-def drag_to_home(app, x, y):
-    """Drags [app] from the drawer onto the home screen at x, y (a long press, then a move)."""
+def drag_to_home(app, x, y, hover=False):
+    """Drags [app] from the drawer onto the home screen at x, y: a long press, a slow move and,
+    with [hover], a pause over the spot, which is what makes a folder when another app is there."""
     nodes = open_drawer(f"drag-{app}", r"^settings$")
     icon = find(nodes or [], "^" + app + "$")
     if not icon:
@@ -84,18 +85,43 @@ def drag_to_home(app, x, y):
         go_home()
         return
     ix, iy = center(icon)
-    sh(f"input draganddrop {ix} {iy} {x} {y} 2500")
+    sh(f"input motionevent DOWN {ix} {iy}")
+    time.sleep(1.2)
+    for i in range(1, 11):
+        sh(f"input motionevent MOVE {ix + (x - ix) * i // 10} {iy + (y - iy) * i // 10}")
+        time.sleep(0.1)
+    for _ in range(12 if hover else 2):
+        sh(f"input motionevent MOVE {x} {y}")
+        time.sleep(0.15)
+    sh(f"input motionevent UP {x} {y}")
     time.sleep(3)
 
 
+def hide_app(app):
+    """Hides [app] from the drawer with Loom's own Hide (long-press menu)."""
+    nodes = open_drawer(f"hide-{app}", r"^settings$")
+    icon = find(nodes or [], "^" + app + "$")
+    if not icon:
+        go_home()
+        return
+    long_press(*center(icon))
+    if tap_match(r"^hide$", f"hide-{app}-menu"):
+        n = find(snap(f"hide-{app}-confirm"), r"^hide$")
+        if n:
+            tap(n)
+            time.sleep(2)
+    go_home()
+
+
 def put_in_new_tab(app, tab, nodes, picture=None):
-    """Long-presses [app] in the drawer and adds it to a new tab called [tab]."""
+    """Long-presses [app] in the drawer and adds it to a new tab called [tab]. The first long
+    press is pictured, as the menu shows Rename, Add to tab and Hide."""
     icon = find(nodes, "^" + app + "$")
     if not icon:
         log(f"  !! no {app} in the drawer")
         return
     long_press(*center(icon))
-    if picture:
+    if picture and not any(SHOTS.glob(f"*-{picture}.png")):
         shot(picture)
     if not tap_match(r"^add to tab$", f"{app}-menu"):
         return
@@ -117,8 +143,9 @@ def main():
     w, h = screen_size()
     row = int(h * 0.64)
     cols = [w // 8, w * 3 // 8, w * 5 // 8, w * 7 // 8]
-    drag_to_home("Clock", cols[0], row)
-    drag_to_home("Calendar", cols[0], row)  # dropped on Clock: a folder
+    hide_app("TMoble")  # the emulator's carrier app
+    drag_to_home("Calendar", cols[0], row)
+    drag_to_home("Clock", cols[0], row, hover=True)  # held over Calendar: a folder
     drag_to_home("Contacts", cols[1], row)
     drag_to_home("Files", cols[2], row)
     drag_to_home("Settings", cols[3], row)
@@ -129,14 +156,29 @@ def main():
     # The drawer, with two tabs of Android's own apps.
     nodes = open_drawer("drawer", r"^settings$")
     if nodes:
-        first = app_in_drawer(nodes, ["Calculator", "Clock", "Files", "Calendar"])
-        if first:
-            put_in_new_tab(first, "Tools", nodes, picture="app-menu")
-        time.sleep(2)
-        nodes = snap("drawer-tab1")
-        second = app_in_drawer(nodes, ["Camera", "Gallery", "Music", "Photos"])
-        if second:
-            put_in_new_tab(second, "Media", nodes)
+        # Retried: the name doesn't always land in the dialog on the first go.
+        for _ in range(2):
+            first = app_in_drawer(nodes, ["Calculator", "Clock", "Files", "Calendar"])
+            if first:
+                put_in_new_tab(first, "Tools", nodes, picture="app-menu")
+            time.sleep(2)
+            nodes = snap("drawer-tab1")
+            if find(nodes, r"^tools$"):
+                break
+            sh("input keyevent KEYCODE_BACK")
+            time.sleep(1)
+            nodes = open_drawer("drawer-retry", r"^settings$") or []
+        for _ in range(2):
+            second = app_in_drawer(nodes, ["Camera", "Gallery", "Music", "Photos"])
+            if second:
+                put_in_new_tab(second, "Media", nodes)
+            time.sleep(2)
+            nodes = snap("drawer-tab2")
+            if find(nodes, r"^media$"):
+                break
+            sh("input keyevent KEYCODE_BACK")
+            time.sleep(1)
+            nodes = open_drawer("drawer-retry2", r"^settings$") or []
         time.sleep(2)
         sh("input keyevent KEYCODE_BACK")
         time.sleep(2)
