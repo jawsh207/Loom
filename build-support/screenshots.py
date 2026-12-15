@@ -126,6 +126,7 @@ def put_in_new_tab(app, tab, nodes, picture=None):
     if not tap_match(r"^add to tab$", f"{app}-menu"):
         return
     tap_match(r"^new tab$", f"{app}-new-tab")  # offered once a tab already exists
+    tap_match(r"^tab name$", f"{app}-tab-field", wait=1)  # the text box, so typing lands in it
     type_text(tab)
     tap_match(r"^ok$", f"{app}-tab-ok")
 
@@ -145,7 +146,11 @@ def main():
     cols = [w // 8, w * 3 // 8, w * 5 // 8, w * 7 // 8]
     hide_app("TMoble")  # the emulator's carrier app
     drag_to_home("Calendar", cols[0], row)
-    drag_to_home("Clock", cols[0], row, hover=True)  # held over Calendar: a folder
+    go_home()
+    cal = next((n for n in snap("home-calendar") if re.fullmatch("calendar", n["desc"], re.I)
+                and n["bounds"][1] > h // 3), None)  # the icon, not the widget
+    if cal:
+        drag_to_home("Clock", *center(cal), hover=True)  # held over Calendar: a folder
     drag_to_home("Contacts", cols[1], row)
     drag_to_home("Files", cols[2], row)
     drag_to_home("Settings", cols[3], row)
