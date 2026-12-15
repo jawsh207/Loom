@@ -153,8 +153,15 @@ public class WindowManagerProxy {
     WindowInsets normalizeWindowInsets(Context context, boolean taskbarShownOnHome,
             WindowInsets oldInsets, Rect outInsets) {
         if (!mTaskbarDrawnInProcess) {
-            outInsets.set(oldInsets.getSystemWindowInsetLeft(), oldInsets.getSystemWindowInsetTop(),
-                    oldInsets.getSystemWindowInsetRight(), oldInsets.getSystemWindowInsetBottom());
+            // Loom: count the status and navigation bars even while they're hidden, as the branch
+            // below does. The screen's size is read again when the phone rotates or switches to
+            // dark mode, and a full-screen app may have the bars hidden right then. The home
+            // screen then counted as taller than it is, so widgets were told a size they don't
+            // have, and Android showed their smaller landscape layout until Loom restarted.
+            Insets stableInsets = oldInsets.getInsetsIgnoringVisibility(
+                    WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+            outInsets.set(stableInsets.left, stableInsets.top, stableInsets.right,
+                    stableInsets.bottom);
             return oldInsets;
         }
 
