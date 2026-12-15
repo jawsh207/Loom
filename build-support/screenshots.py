@@ -78,11 +78,16 @@ def app_in_drawer(nodes, names):
 def drag_to_home(app, x, y, hover=False):
     """Drags [app] from the drawer onto the home screen at x, y: a long press, a slow move and,
     with [hover], a pause over the spot, which is what makes a folder when another app is there."""
-    nodes = open_drawer(f"drag-{app}", r"^settings$")
-    icon = find(nodes or [], "^" + app + "$")
+    icon = None
+    for attempt in range(3):  # the drawer sometimes doesn't open on the first swipe
+        nodes = open_drawer(f"drag-{app}-{attempt}", r"^settings$")
+        icon = find(nodes or [], "^" + app + "$")
+        if icon:
+            break
+        go_home()
+        time.sleep(3)
     if not icon:
         log(f"  !! no {app} to drag")
-        go_home()
         return
     ix, iy = center(icon)
     sh(f"input motionevent DOWN {ix} {iy}")
@@ -188,6 +193,7 @@ def main():
         sh("input keyevent KEYCODE_BACK")
         time.sleep(2)
         nodes = open_drawer("drawer-again", r"^settings$")
+        log("  drawer shows: " + ", ".join(n["desc"] for n in (nodes or []) if n["desc"]))
         shot("drawer")
         if tap_match(r"^tools$", "tab-tools"):
             shot("drawer-tab")
