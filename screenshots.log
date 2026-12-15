@@ -1,0 +1,51 @@
+system ready
+system ready
+system ready
+Performing Streamed Install
+Success
+
+Success
+
+setup 0: home role=app.folio.launcher top=topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+=== attempt: widget ===
+[01-widget-home] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[02-before-widget-options] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Widgets' at [472, 472, 1039, 609]
+[03-widget-picker] activity: topResumedActivity=ActivityRecord{48640843 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  first featured widget: 'Conversation widget, 2 wide by 1 high'
+[04-widget-selected] activity: topResumedActivity=ActivityRecord{48640843 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  tapping 'Add Conversation widget'
+[05-widget-after-add] activity: topResumedActivity=ActivityRecord{168387815 u0 com.android.settings/.AllowBindAppWidgetActivity t8}
+  bind dialog: tapping 'CREATE'
+[06-widget-result] activity: topResumedActivity=ActivityRecord{128045223 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+[07-widget-result-later] activity: topResumedActivity=ActivityRecord{128045223 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+  widget-like views on home: 0
+[08-hide-TMoble-0] activity: topResumedActivity=ActivityRecord{128045223 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+[09-hide-TMoble-1] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[10-hide-TMoble-2] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[11-drag-Clock-0-0] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[12-drag-Clock-0-1] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[13-drag-Contacts-0-0] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[14-drag-Files-0-0] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[15-drag-Settings-0-0] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[16-drag-Settings-0-1] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+shot 01-home.png
+[17-drawer-0] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[18-drawer-1] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[19-drawer-2] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+shot 02-settings.png
+[20-settings-grid-find0] activity: topResumedActivity=ActivityRecord{258404293 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+shot 03-grid.png
+[21-settings-feeds-find0] activity: topResumedActivity=ActivityRecord{920738 u0 app.folio.launcher/com.android.launcher3.settings.SettingsActivity t9}
+[22-feeds-enable] activity: topResumedActivity=ActivityRecord{164338606 u0 app.folio.launcher/com.android.launcher3.folio.feed.FeedSettingsActivity t9}
+[23-before-add-fieldnotes] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Add feed' at [467, 995, 614, 1048]
+[24-add-fieldnotes-dialog] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[25-before-add-fieldnotes-confirm] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Add' at [788, 1536, 854, 1589]
+[26-add-fieldnotes-done] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  add http://10.0.2.2:8000/rss.xml: ok
+shot 04-feed.png
+[27-feed-article] activity: topResumedActivity=ActivityRecord{149028763 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+shot 05-article.png
+shot 06-home-dark.png
