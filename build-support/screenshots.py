@@ -80,7 +80,7 @@ def drag_to_home(app, x, y, hover=False):
     with [hover], a pause over the spot, which is what makes a folder when another app is there."""
     icon = None
     for attempt in range(3):  # the drawer sometimes doesn't open on the first swipe
-        nodes = open_drawer(f"drag-{app}-{attempt}", r"^settings$")
+        nodes = open_drawer(f"drag-{app}-{attempt}", r"^search apps$")
         icon = find(nodes or [], "^" + app + "$")
         if icon:
             break
@@ -104,7 +104,7 @@ def drag_to_home(app, x, y, hover=False):
 
 def hide_app(app):
     """Hides [app] from the drawer with Loom's own Hide (long-press menu)."""
-    nodes = open_drawer(f"hide-{app}", r"^settings$")
+    nodes = open_drawer(f"hide-{app}", r"^search apps$")
     icon = find(nodes or [], "^" + app + "$")
     if not icon:
         go_home()
@@ -164,7 +164,7 @@ def main():
     shot("home")
 
     # The drawer, with two tabs of Android's own apps.
-    nodes = open_drawer("drawer", r"^settings$")
+    nodes = open_drawer("drawer", r"^search apps$")
     if nodes:
         # Retried: the name doesn't always land in the dialog on the first go.
         for _ in range(2):
@@ -177,7 +177,7 @@ def main():
                 break
             sh("input keyevent KEYCODE_BACK")
             time.sleep(1)
-            nodes = open_drawer("drawer-retry", r"^settings$") or []
+            nodes = open_drawer("drawer-retry", r"^search apps$") or []
         for _ in range(2):
             second = app_in_drawer(nodes, ["Camera", "Gallery", "Music", "Photos"])
             if second:
@@ -188,11 +188,11 @@ def main():
                 break
             sh("input keyevent KEYCODE_BACK")
             time.sleep(1)
-            nodes = open_drawer("drawer-retry2", r"^settings$") or []
+            nodes = open_drawer("drawer-retry2", r"^search apps$") or []
         time.sleep(2)
         sh("input keyevent KEYCODE_BACK")
         time.sleep(2)
-        nodes = open_drawer("drawer-again", r"^settings$")
+        nodes = open_drawer("drawer-again", r"^search apps$")
         log("  drawer shows: " + ", ".join(n["desc"] for n in (nodes or []) if n["desc"]))
         shot("drawer")
         if tap_match(r"^tools$", "tab-tools"):
