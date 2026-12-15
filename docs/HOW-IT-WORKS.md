@@ -174,3 +174,7 @@ publishing tool with one added file, `.github/zapstore/ci_proof_signer.go`, whic
 claim with the release key from the repository's secrets, and publishes the newest release
 signed through a bunker (the `SIGN_WITH` secret). `.github/workflows/zapstore-claim.yml` signs
 a claim message from zapstore.dev on its own. See the README's Zapstore section.
+
+The store pictures are taken by the Screenshots workflow (`.github/workflows/screenshots.yml`),
+run by hand: it walks through the app on an emulator (`build-support/screenshots.py`, on an Android image with no Google apps, with a made-up feed from `build-support/screenshots-feed/`) and pushes the pictures to the
+`screenshots` branch. The ones chosen are kept in `fastlane/metadata/android/en-US/images/`.
