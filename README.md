@@ -21,6 +21,16 @@ What Loom adds (for a plain-language tour of how it all works, see [docs/HOW-IT-
 - **Feed panel** (off by default): swipe right from the first home screen page to read RSS, Atom and JSON feeds in a Material 3 panel. Opening an article shows just the article (text, images, headings, quotes and links), pulled from its page the way Firefox's Reader View does, instead of loading the whole website. Add a feed or just a site's address, import or export OPML, sort feeds into folders, and star articles. Article text can be selected and copied. **Share** sends an article's link (pick a browser there to open it in one), and **Listen** reads it out loud with the phone's text-to-speech engine. The story style (compact or large images) and text size are in **Manage feeds › Style**. **Manage feeds › At the top** can put a **Coming up** card (the date, your next alarm and your next 4 calendar events in the coming 7 days) and one widget of your choice above the stories (drag the handle under it to resize it; **Widget first** puts it above Coming up). New articles are checked in the background, from every hour to once a day (or only when you refresh), optionally only on Wi-Fi. Turn it on in **Home settings › Feeds**; Loom only uses the network for this, and only while it's on.
 - **Easy to switch to**: Loom appears in other launchers' app drawers. Opening it asks to make Loom your default home app.
 
+## Screenshots
+
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="200" alt="Home screen with Android's own apps and a widget"> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="200" alt="App drawer with tabs"> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="200" alt="A drawer tab">
+
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="200" alt="Rename, add to a tab or hide an app"> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" width="200" alt="Feed panel"> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/6.png" width="200" alt="Reading an article in the feed panel">
+
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/7.png" width="200" alt="Grid sizes with a live preview"> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/8.png" width="200" alt="Home settings">
+
+Taken on an emulator by the Screenshots workflow (`.github/workflows/screenshots.yml`).
+
 ## Download
 
 Open **Releases** and download the APK from the newest release.
