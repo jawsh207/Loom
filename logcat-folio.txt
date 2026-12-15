@@ -1,0 +1,212 @@
+--------- beginning of system
+12-15 17:35:26.091   662   691 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-15 17:35:26.094   662   691 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+--------- beginning of main
+12-15 17:35:33.355  2746  2746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:35:33.357  2746  2746 I AndroidRuntime: Using default boot image
+12-15 17:35:33.357  2746  2746 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:35:33.429  2746  2746 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:35:34.454  2746  2746 D AndroidRuntime: Shutting down VM
+12-15 17:35:35.322   662   691 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-15 17:35:35.324   662   691 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-15 17:35:37.538  2786  2786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:35:37.541  2786  2786 I AndroidRuntime: Using default boot image
+12-15 17:35:37.541  2786  2786 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:35:37.609  2786  2786 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:35:38.629  2786  2786 D AndroidRuntime: Shutting down VM
+12-15 17:35:43.220  2817  2817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:35:43.223  2817  2817 I AndroidRuntime: Using default boot image
+12-15 17:35:43.223  2817  2817 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:35:43.291  2817  2817 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:35:44.317  2817  2817 D AndroidRuntime: Shutting down VM
+12-15 17:35:45.210   662  2196 I ActivityTaskManager: START u0 {act=android.intent.action.PICK xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity} with LAUNCH_SINGLE_TOP from uid 10150 (sr=243420047) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-15 17:35:45.703   662  1891 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:35:45.713   662   690 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity for user 0: +499ms
+12-15 17:35:46.742   662  1891 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:35:46.742   662  2070 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:35:46.742   662  1891 I AppWidgetServiceImpl: cannot find widget for appWidgetId=-1 uid=10150 packageName=app.folio.launcher
+12-15 17:35:46.742   662  2070 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-15 17:35:55.319  2857  2857 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:35:55.322  2857  2857 I AndroidRuntime: Using default boot image
+12-15 17:35:55.322  2857  2857 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:35:55.391  2857  2857 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:35:56.425  2857  2857 D AndroidRuntime: Shutting down VM
+12-15 17:36:00.425  2890  2890 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:00.427  2890  2890 I AndroidRuntime: Using default boot image
+12-15 17:36:00.427  2890  2890 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:00.496  2890  2890 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:01.527  2890  2890 D AndroidRuntime: Shutting down VM
+12-15 17:36:02.390  2684  2684 D ContextTracker: Registering callback: callback=com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@d0634a9, context=com.android.launcher3.Launcher@590c09a, reason=WidgetPickerActivity.OnWidgetInteraction
+12-15 17:36:02.391  2684  2684 D ContextTracker: Unregistering callback: com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@d0634a9, reason=ContextTracker.registerCallback: Intent handled
+12-15 17:36:02.394   662  2070 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=267899051) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-15 17:36:02.395   662   736 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{267899051 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8 f}}
+12-15 17:36:02.396   662  1134 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-15 17:36:02.396   662  1134 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{3:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:null}
+12-15 17:36:02.396   662  1134 I AppWidgetServiceImpl: Allocated widget id 3 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:36:02.396   662  1134 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-15 17:36:02.401   662  2178 I ActivityTaskManager: START u0 {act=android.appwidget.action.APPWIDGET_BIND xflg=0x4 cmp=com.android.settings/.AllowBindAppWidgetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10150 (rr=243420047) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-15 17:36:02.448   662  1134 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:36:02.448   662  2178 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:36:02.461   662  2178 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-15 17:36:02.476   662  2178 I AppWidgetServiceImpl: hasBindAppWidgetPermission() 0
+12-15 17:36:03.296   662   690 I ActivityTaskManager: Displayed com.android.settings/.AllowBindAppWidgetActivity for user 0: +895ms
+12-15 17:36:08.537  2926  2926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:08.539  2926  2926 I AndroidRuntime: Using default boot image
+12-15 17:36:08.539  2926  2926 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:08.607  2926  2926 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:09.626  2926  2926 D AndroidRuntime: Shutting down VM
+12-15 17:36:11.675   662   736 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-15 17:36:11.676   662   736 I AppWidgetServiceImpl: Bound widget 3 to provider ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}
+12-15 17:36:11.679   662   736 I AppWidgetServiceImpl: hasBindAppWidgetPermission() 0
+12-15 17:36:11.679   662  2178 I AppWidgetServiceImpl: setBindAppWidgetPermission() 0
+12-15 17:36:11.681   662  1891 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:11.685   662  1891 I AppWidgetServiceImpl: createAppWidgetConfigIntentSender() 0
+12-15 17:36:11.695   662  1891 I ActivityTaskManager: START u0 {act=android.appwidget.action.APPWIDGET_CONFIGURE xflg=0x4 cmp=com.android.systemui/.people.PeopleSpaceActivity (has extras)} with LAUNCH_MULTIPLE from uid 1000 (realCallingUid=10150) (rr=243420047) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-15 17:36:11.697   662  2196 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-15 17:36:11.702   662  2196 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:11.712   662  2196 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:12.084   662   690 I ActivityTaskManager: Displayed com.android.systemui/.people.PeopleSpaceActivity for user 0: +392ms
+12-15 17:36:12.252   662  2077 I AppWidgetServiceImpl: stopListening() 0
+12-15 17:36:17.632  2965  2965 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:17.634  2965  2965 I AndroidRuntime: Using default boot image
+12-15 17:36:17.634  2965  2965 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:17.700  2965  2965 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:18.745  2965  2965 D AndroidRuntime: Shutting down VM
+12-15 17:36:24.719  2989  2989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:24.721  2989  2989 I AndroidRuntime: Using default boot image
+12-15 17:36:24.721  2989  2989 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:24.787  2989  2989 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:25.823  2989  2989 D AndroidRuntime: Shutting down VM
+12-15 17:36:26.697   662   691 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-15 17:36:26.700   662   691 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-15 17:36:26.702  2684  2684 E Launcher: Error: appWidgetId (EXTRA_APPWIDGET_ID) was not returned from the widget configuration activity.
+12-15 17:36:26.702   662  1891 I AppWidgetServiceImpl: deleteAppWidgetId() 0
+12-15 17:36:26.702   662  1891 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{3:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}}
+12-15 17:36:26.702   662  1891 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:36:26.702   662  1891 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{3:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}}
+12-15 17:36:26.703   662  1891 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}
+12-15 17:36:26.703   662  1891 I AppWidgetServiceImpl: Deleted widget id 3 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:36:26.704   662  1891 I AppWidgetServiceImpl: startListening() 0
+12-15 17:36:28.910  3032  3032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:28.912  3032  3032 I AndroidRuntime: Using default boot image
+12-15 17:36:28.912  3032  3032 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:28.981  3032  3032 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:30.000  3032  3032 D AndroidRuntime: Shutting down VM
+12-15 17:36:34.547  3061  3061 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:34.549  3061  3061 I AndroidRuntime: Using default boot image
+12-15 17:36:34.549  3061  3061 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:34.617  3061  3061 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:35.645  3061  3061 D AndroidRuntime: Shutting down VM
+12-15 17:36:36.522   662  1134 I ActivityTaskManager: START u0 {act=android.intent.action.PICK xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity} with LAUNCH_SINGLE_TOP from uid 10150 (sr=243420047) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-15 17:36:36.720   662  1133 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:36:36.725   662   690 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity for user 0: +205ms
+12-15 17:36:37.383   662  1134 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:37.383   662  1133 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:36:37.383   662  1134 I AppWidgetServiceImpl: cannot find widget for appWidgetId=-1 uid=10150 packageName=app.folio.launcher
+12-15 17:36:37.383   662  1133 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-15 17:36:46.637  3095  3095 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:46.639  3095  3095 I AndroidRuntime: Using default boot image
+12-15 17:36:46.639  3095  3095 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:46.707  3095  3095 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:47.737  3095  3095 D AndroidRuntime: Shutting down VM
+12-15 17:36:51.776  3128  3128 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:51.778  3128  3128 I AndroidRuntime: Using default boot image
+12-15 17:36:51.778  3128  3128 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:51.848  3128  3128 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:36:52.875  3128  3128 D AndroidRuntime: Shutting down VM
+12-15 17:36:53.739  2684  2684 D ContextTracker: Registering callback: callback=com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@a63c0e9, context=com.android.launcher3.Launcher@590c09a, reason=WidgetPickerActivity.OnWidgetInteraction
+12-15 17:36:53.740  2684  2684 D ContextTracker: Unregistering callback: com.android.launcher3.widgetpicker.listeners.WidgetPickerAddItemListener@a63c0e9, reason=ContextTracker.registerCallback: Intent handled
+12-15 17:36:53.743   662  1133 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=188896009) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-15 17:36:53.743   662  1891 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{188896009 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8 f}}
+12-15 17:36:53.744   662  2077 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-15 17:36:53.744   662  2077 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{4:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:null}
+12-15 17:36:53.745   662  2077 I AppWidgetServiceImpl: Allocated widget id 4 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:36:53.745   662  1891 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-15 17:36:53.746   662  1891 I AppWidgetServiceImpl: Bound widget 4 to provider ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}
+12-15 17:36:53.746   662  1035 I AppWidgetServiceImpl: createAppWidgetConfigIntentSender() 0
+12-15 17:36:53.747   662  1035 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:53.750   662  2077 I ActivityTaskManager: START u0 {act=android.appwidget.action.APPWIDGET_CONFIGURE xflg=0x4 cmp=com.android.systemui/.people.PeopleSpaceActivity (has extras)} with LAUNCH_MULTIPLE from uid 1000 (realCallingUid=10150) (rr=243420047) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-15 17:36:53.751   662  1035 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-15 17:36:53.754   662  1891 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:53.755   662  1891 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:36:54.081   662   690 I ActivityTaskManager: Displayed com.android.systemui/.people.PeopleSpaceActivity for user 0: +320ms
+12-15 17:36:54.323   662  1133 I AppWidgetServiceImpl: stopListening() 0
+12-15 17:36:59.879  3164  3164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:36:59.881  3164  3164 I AndroidRuntime: Using default boot image
+12-15 17:36:59.881  3164  3164 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:36:59.947  3164  3164 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:00.969  3164  3164 D AndroidRuntime: Shutting down VM
+12-15 17:37:01.948  3187  3187 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:01.950  3187  3187 I AndroidRuntime: Using default boot image
+12-15 17:37:01.950  3187  3187 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:02.023  3187  3187 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:03.041  3187  3187 D AndroidRuntime: Shutting down VM
+12-15 17:37:09.015  3210  3210 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:09.017  3210  3210 I AndroidRuntime: Using default boot image
+12-15 17:37:09.017  3210  3210 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:09.084  3210  3210 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:10.103  3210  3210 D AndroidRuntime: Shutting down VM
+12-15 17:37:10.976   662   691 W ActivityTaskManager: callingPackage for (uid=-1, pid=0) has no WPC
+12-15 17:37:10.979   662   691 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=app.folio.launcher/com.android.launcher3.Launcher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-15 17:37:10.982  2684  2684 E Launcher: Error: appWidgetId (EXTRA_APPWIDGET_ID) was not returned from the widget configuration activity.
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: deleteAppWidgetId() 0
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{4:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}}
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: Pruning host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{4:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}}
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10124, cmp:ComponentInfo{com.android.systemui/com.android.systemui.people.widget.PeopleSpaceWidgetProvider}}}
+12-15 17:37:10.982   662   736 I AppWidgetServiceImpl: Deleted widget id 4 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:37:10.984   662  1035 I AppWidgetServiceImpl: startListening() 0
+12-15 17:37:13.185  3253  3253 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:13.188  3253  3253 I AndroidRuntime: Using default boot image
+12-15 17:37:13.188  3253  3253 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:13.256  3253  3253 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:14.276  3253  3253 D AndroidRuntime: Shutting down VM
+12-15 17:37:18.806  3282  3282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:18.809  3282  3282 I AndroidRuntime: Using default boot image
+12-15 17:37:18.809  3282  3282 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:18.878  3282  3282 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:19.898  3282  3282 D AndroidRuntime: Shutting down VM
+12-15 17:37:20.788   662  1891 I ActivityTaskManager: START u0 {act=android.intent.action.PICK xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity} with LAUNCH_SINGLE_TOP from uid 10150 (sr=243420047) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-15 17:37:20.956   662  2070 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:37:20.956   662   690 I ActivityTaskManager: Displayed app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity for user 0: +170ms
+12-15 17:37:30.906  3316  3316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:30.908  3316  3316 I AndroidRuntime: Using default boot image
+12-15 17:37:30.908  3316  3316 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:30.975  3316  3316 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:31.993  3316  3316 D AndroidRuntime: Shutting down VM
+12-15 17:37:33.274  2684  2684 D ContextTracker: Registering callback: callback=com.android.launcher3.widgetpicker.listeners.WidgetPickerDragItemListener@6ea30fc, context=com.android.launcher3.Launcher@590c09a, reason=WidgetPickerActivity.OnWidgetInteraction
+12-15 17:37:33.275  2684  2684 D ContextTracker: Unregistering callback: com.android.launcher3.widgetpicker.listeners.WidgetPickerDragItemListener@6ea30fc, reason=ContextTracker.registerCallback: Intent handled
+12-15 17:37:33.280   662  1891 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 xflg=0x4 pkg=app.folio.launcher cmp=app.folio.launcher/com.android.launcher3.Launcher} with LAUNCH_SINGLE_TASK from uid 10150 (sr=232819763) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+12-15 17:37:33.281   662  1891 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{232819763 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8 f}}
+12-15 17:37:35.878   662  2077 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-15 17:37:35.878   662  2077 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{5:Host{HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}}:null}
+12-15 17:37:35.878   662  2077 I AppWidgetServiceImpl: Allocated widget id 5 for host HostId{user:0, app:10150, hostId:1024, pkg:app.folio.launcher}
+12-15 17:37:35.884   662  1035 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-15 17:37:35.885   662  1035 I AppWidgetServiceImpl: Bound widget 5 to provider ProviderId{user:0, app:10107, cmp:ComponentInfo{com.android.messaging/com.android.messaging.widget.WidgetConversationProvider}}
+12-15 17:37:35.888   662  2077 I AppWidgetServiceImpl: createAppWidgetConfigIntentSender() 0
+12-15 17:37:35.911   662  2077 I ActivityTaskManager: START u0 {act=android.appwidget.action.APPWIDGET_CONFIGURE xflg=0x4 cmp=com.android.messaging/.ui.WidgetPickConversationActivity (has extras)} with LAUNCH_MULTIPLE from uid 1000 (realCallingUid=10150) (rr=243420047) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-15 17:37:35.935   662  2069 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-15 17:37:35.939   662  2069 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:37:35.945   662  2077 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:37:35.946   662  2077 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-15 17:37:35.947   662  2077 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-15 17:37:35.955   662  2077 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-15 17:37:35.956   662   991 D AppWidgetServiceImpl: Trying to notify widget update for package com.android.messaging with widget id: 5
+12-15 17:37:36.055   662  1891 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-15 17:37:37.665   662   690 I ActivityTaskManager: Displayed com.android.messaging/.ui.WidgetPickConversationActivity for user 0: +1s747ms
+12-15 17:37:37.768   662  1035 I AppWidgetServiceImpl: stopListening() 0
+12-15 17:37:42.076  3378  3378 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:42.078  3378  3378 I AndroidRuntime: Using default boot image
+12-15 17:37:42.079  3378  3378 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:42.148  3378  3378 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:43.166  3378  3378 D AndroidRuntime: Shutting down VM
+12-15 17:37:44.152  3401  3401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:44.155  3401  3401 I AndroidRuntime: Using default boot image
+12-15 17:37:44.155  3401  3401 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:44.222  3401  3401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:45.247  3401  3401 D AndroidRuntime: Shutting down VM
+12-15 17:37:51.233  3424  3424 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 17:37:51.235  3424  3424 I AndroidRuntime: Using default boot image
+12-15 17:37:51.236  3424  3424 I AndroidRuntime: Leaving lock profiling enabled
+12-15 17:37:51.305  3424  3424 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 17:37:52.326  3424  3424 D AndroidRuntime: Shutting down VM

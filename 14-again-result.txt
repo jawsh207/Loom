@@ -1,0 +1,7 @@
+[0, 0, 1080, 2400] text='' desc='' id=android:id/content click=false
+[237, 191, 844, 264] text='Conversation widgets' desc='' id= click=false
+[133, 395, 948, 444] text='Your recent conversations will show up here' desc='' id= click=false
+[329, 1290, 435, 1327] text='Friends' desc='' id= click=false
+[498, 1235, 751, 1272] text='Let’s chat tonight!' desc='' id= click=false
+[497, 2111, 584, 2164] text='Got it' desc='' id= click=false
+[0, 2274, 1080, 2400] text='' desc='' id=android:id/navigationBarBackground click=false

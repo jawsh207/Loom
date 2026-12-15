@@ -1,0 +1,11 @@
+[70, 923, 1010, 1479] text='' desc='' id=android:id/content click=false
+[70, 923, 1010, 1479] text='' desc='' id=android:id/parentPanel click=false
+[70, 923, 1010, 1062] text='' desc='' id=android:id/topPanel click=false
+[70, 923, 1010, 1041] text='' desc='' id=android:id/title_template click=false
+[133, 970, 947, 1041] text='Messaging' desc='' id=android:id/alertTitle click=false
+[70, 1041, 1010, 1062] text='' desc='' id=android:id/titleDividerNoCustom click=false
+[70, 1062, 1010, 1315] text='' desc='' id=android:id/contentPanel click=false
+[70, 1062, 1010, 1315] text='' desc='' id=android:id/scrollView click=false
+[70, 1062, 1010, 1315] text="This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer." desc='' id=android:id/message click=false
+[70, 1315, 1010, 1479] text='' desc='' id=android:id/buttonPanel click=false
+[810, 1326, 978, 1468] text='OK' desc='' id=android:id/button1 click=true

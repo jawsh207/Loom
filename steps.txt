@@ -1,0 +1,48 @@
+system ready
+system ready
+system ready
+Performing Streamed Install
+Success
+
+Success
+
+setup 0: home role=app.folio.launcher top=topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[01-first-home] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+=== attempt: add-button ===
+[02-add-button-home] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[03-before-add-button-options] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Widgets' at [472, 472, 1039, 609]
+[04-add-button-picker] activity: topResumedActivity=ActivityRecord{267899051 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  first featured widget: 'Conversation widget, 2 wide by 1 high'
+[05-add-button-selected] activity: topResumedActivity=ActivityRecord{267899051 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  tapping 'Add Conversation widget'
+[06-add-button-after-add] activity: topResumedActivity=ActivityRecord{32813543 u0 com.android.settings/.AllowBindAppWidgetActivity t8}
+  bind dialog: tapping 'CREATE'
+[07-add-button-result] activity: topResumedActivity=ActivityRecord{190756349 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+[08-add-button-result-later] activity: topResumedActivity=ActivityRecord{190756349 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+  widget-like views on home: 0
+=== attempt: again ===
+[09-again-home] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[10-before-again-options] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Widgets' at [472, 472, 1039, 609]
+[11-again-picker] activity: topResumedActivity=ActivityRecord{188896009 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  first featured widget: 'Conversation widget, 2 wide by 1 high'
+[12-again-selected] activity: topResumedActivity=ActivityRecord{188896009 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  tapping 'Add Conversation widget'
+[13-again-after-add] activity: topResumedActivity=ActivityRecord{1669816 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+  no bind dialog
+[14-again-result] activity: topResumedActivity=ActivityRecord{1669816 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+[15-again-result-later] activity: topResumedActivity=ActivityRecord{1669816 u0 com.android.systemui/.people.PeopleSpaceActivity t8}
+  widget-like views on home: 0
+=== attempt: drag ===
+[16-drag-home] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+[17-before-drag-options] activity: topResumedActivity=ActivityRecord{243420047 u0 app.folio.launcher/com.android.launcher3.Launcher t8}
+  tapping 'Widgets' at [472, 472, 1039, 609]
+[18-drag-picker] activity: topResumedActivity=ActivityRecord{232819763 u0 app.folio.launcher/com.android.launcher3.widgetpicker.WidgetPickerActivity t8}
+  first featured widget: 'Messaging widget, 2 wide by 2 high'
+  dragging preview from 540,751 to 540,1200
+[19-drag-after-add] activity: topResumedActivity=ActivityRecord{61950295 u0 com.android.messaging/.ui.WidgetPickConversationActivity t8}
+  no bind dialog
+[20-drag-result] activity: topResumedActivity=ActivityRecord{61950295 u0 com.android.messaging/.ui.WidgetPickConversationActivity t8}
+[21-drag-result-later] activity: topResumedActivity=ActivityRecord{61950295 u0 com.android.messaging/.ui.WidgetPickConversationActivity t8}
+  widget-like views on home: 0
