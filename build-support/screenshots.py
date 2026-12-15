@@ -17,15 +17,30 @@ usage: screenshots.py OUT_DIR LOOM_APK"""
 import re
 import time
 
-from devtest import (OUT, adb, add_widget_attempt, find, log, open_home_settings, save_logs, screen_size,
+from devtest import (OUT, adb, add_widget_attempt, find, find_id, log, open_home_settings, save_logs, screen_size,
                      setup_home, sh, snap, tap)
 from devtest_feed import add_feed, scroll_to
-from devtest_grid import center, go_home, long_press, open_drawer
+from devtest_grid import center, go_home, long_press
 
 SHOTS = OUT / "shots"
 SHOTS.mkdir(parents=True, exist_ok=True)
 FEED = "http://10.0.2.2:8000/rss.xml"
 shot_no = 0
+
+
+def open_drawer(name, _marker=None, tries=3):
+    """Swipes up to the app drawer; returns its nodes once its search box shows (by view id: the
+    box shows no text, and app names alone can't tell the drawer from the home screen)."""
+    w, h = screen_size()
+    for attempt in range(tries):
+        sh(f"input swipe {w // 2} {h * 4 // 5} {w // 2} {h // 5} 300")
+        time.sleep(3)
+        nodes = snap(f"{name}-{attempt}")
+        if find_id(nodes, "search_container_all_apps"):
+            return nodes
+        go_home()
+        time.sleep(2)
+    return None
 
 
 def demo_mode():
