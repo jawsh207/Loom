@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+## 0.6.9 (2026-12-22)
+
 - Loom now needs Android 16 or later. On older versions, the Loom you have keeps working but gets no more updates.
 
 ## 0.6.8 (2026-12-15)
