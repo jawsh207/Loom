@@ -8,7 +8,7 @@ match: '^Loom-[0-9]+\.[0-9]+\.[0-9]+\.apk$'
 summary: A home-screen launcher built from GrapheneOS's, with drawer tabs, cover folders and feeds
 description: |
   A home-screen launcher built from GrapheneOS's Launcher3, with no search bar. Built for
-  GrapheneOS's Android 17 and tested on Android 16.
+  GrapheneOS's Android 17 and tested on Android 16. Needs Android 16 or later.
 
   - **Drawer tabs**: sort the app drawer into tabs of your own and swipe between them.
   - **Rename and hide apps** from a long-press.
