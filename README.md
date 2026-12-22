@@ -40,7 +40,7 @@ Releases are only published when you ask for one: go to **Actions › Build rele
 
 Ordinary pushes still build the APK on **Actions › Build Loom**, to check the code compiles. That APK is kept as the run's **Loom** artifact but isn't published.
 
-Loom is built for GrapheneOS's Android 17 and is also tested on Android 16.
+Loom is built for GrapheneOS's Android 17 and is also tested on Android 16. It needs Android 16 or later.
 
 ### Installing on GrapheneOS
 1. Install the APK and open Loom from your current launcher, which asks to make it your home app. You can also pick it in **Settings › Apps › Default apps › Home app**. The GrapheneOS launcher stays installed, so you can switch back.

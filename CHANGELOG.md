@@ -5,6 +5,8 @@ What's new in each Loom release (called Folio before 0.3). The **Unreleased** se
 
 ## Unreleased
 
+- Loom now needs Android 16 or later. On older versions, the Loom you have keeps working but gets no more updates.
+
 ## 0.6.8 (2026-12-15)
 
 - Fixed: widgets could shrink, with extra empty space around them, until Loom was restarted. It could happen when the phone rotated or switched to dark mode while a full-screen app was open.
