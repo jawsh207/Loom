@@ -18,7 +18,7 @@ plugins {
 val compileSdkParts = providers.gradleProperty("folio.compileSdk").get().split(".")
 extra["folioCompileSdk"] = compileSdkParts[0].toInt()
 extra["folioCompileSdkMinor"] = compileSdkParts.getOrElse(1) { "0" }.toInt()
-extra["folioMinSdk"] = 31
+extra["folioMinSdk"] = 36 // Android 16
 extra["folioProtobuf"] = providers.gradleProperty("folio.protobuf").get()
 
 // aconfig flag values (GrapheneOS release config), see build-support/gen_flags.py.
