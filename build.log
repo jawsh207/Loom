@@ -1,0 +1,545 @@
+tool versions: 
+
+------------------------------------------------------------
+Gradle 9.9.4
+------------------------------------------------------------
+
+Build time:    2026-12-10 13:31:58 UTC
+Revision:      2ba2e7612d71111c28a471d1c68e0a7bf8605a7c
+
+Kotlin:        2.4.21
+Groovy:        4.0.33
+Ant:           Apache Ant(TM) version 1.10.17 compiled on April 6 2026
+Launcher JVM:  21.0.13.1 (Eclipse Adoptium 21.0.13.1+2-LTS)
+Daemon JVM:    /usr/lib/jvm/temurin-21-jdk-amd64 (no Daemon JVM specified, using current Java home)
+OS:            Linux 7.0.0-1024-azure amd64
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :dynamiccolors:preBuild UP-TO-DATE
+> Task :animationlib:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :appfunctions:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :appfunctions:preReleaseBuild UP-TO-DATE
+> Task :animationlib:preReleaseBuild UP-TO-DATE
+> Task :dynamiccolors:preReleaseBuild UP-TO-DATE
+> Task :animationlib:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseJniLibFolders
+> Task :appfunctions:mergeReleaseJniLibFolders
+> Task :dynamiccolors:mergeReleaseJniLibFolders
+> Task :flags:preBuild UP-TO-DATE
+> Task :flags:preReleaseBuild UP-TO-DATE
+> Task :animationlib:mergeReleaseNativeLibs NO-SOURCE
+> Task :appfunctions:mergeReleaseNativeLibs NO-SOURCE
+> Task :dynamiccolors:mergeReleaseNativeLibs NO-SOURCE
+> Task :flags:mergeReleaseJniLibFolders
+> Task :flags:mergeReleaseNativeLibs NO-SOURCE
+> Task :appfunctions:copyReleaseJniLibsProjectOnly
+> Task :iconloaderlib:preBuild UP-TO-DATE
+> Task :iconloaderlib:preReleaseBuild UP-TO-DATE
+> Task :animationlib:copyReleaseJniLibsProjectOnly
+> Task :dynamiccolors:copyReleaseJniLibsProjectOnly
+> Task :msdllib:preBuild UP-TO-DATE
+> Task :msdllib:preReleaseBuild UP-TO-DATE
+> Task :launcher3-res:preBuild UP-TO-DATE
+> Task :launcher3-res:preReleaseBuild UP-TO-DATE
+> Task :flags:copyReleaseJniLibsProjectOnly
+> Task :iconloaderlib:mergeReleaseJniLibFolders
+> Task :plugins:preBuild UP-TO-DATE
+> Task :plugins:preReleaseBuild UP-TO-DATE
+> Task :launcher3-res:mergeReleaseJniLibFolders
+> Task :iconloaderlib:mergeReleaseNativeLibs NO-SOURCE
+> Task :launcher3-res:mergeReleaseNativeLibs NO-SOURCE
+> Task :msdllib:mergeReleaseJniLibFolders
+> Task :iconloaderlib:copyReleaseJniLibsProjectOnly
+> Task :usertypelib:preBuild UP-TO-DATE
+> Task :usertypelib:preReleaseBuild UP-TO-DATE
+> Task :launcher3-res:copyReleaseJniLibsProjectOnly
+> Task :plugins:mergeReleaseJniLibFolders
+> Task :widgetpicker:preBuild UP-TO-DATE
+> Task :widgetpicker:preReleaseBuild UP-TO-DATE
+> Task :plugins:mergeReleaseNativeLibs NO-SOURCE
+> Task :msdllib:mergeReleaseNativeLibs NO-SOURCE
+> Task :usertypelib:mergeReleaseJniLibFolders
+> Task :msdllib:copyReleaseJniLibsProjectOnly
+> Task :wmshellshared:preBuild UP-TO-DATE
+> Task :plugins:copyReleaseJniLibsProjectOnly
+> Task :wmshellshared:preReleaseBuild UP-TO-DATE
+> Task :usertypelib:mergeReleaseNativeLibs NO-SOURCE
+> Task :widgetpicker:mergeReleaseJniLibFolders
+> Task :widgetpicker:mergeReleaseNativeLibs NO-SOURCE
+> Task :usertypelib:copyReleaseJniLibsProjectOnly
+> Task :widgetpicker:copyReleaseJniLibsProjectOnly
+> Task :wmshellshared:mergeReleaseJniLibFolders
+> Task :wmshellshared:mergeReleaseNativeLibs NO-SOURCE
+> Task :wmshellshared:copyReleaseJniLibsProjectOnly
+> Task :dynamiccolors:generateReleaseResources FROM-CACHE
+> Task :appfunctions:generateReleaseResources FROM-CACHE
+> Task :animationlib:generateReleaseResources FROM-CACHE
+> Task :animationlib:packageReleaseResources FROM-CACHE
+> Task :animationlib:processReleaseNavigationResources FROM-CACHE
+> Task :appfunctions:packageReleaseResources FROM-CACHE
+> Task :appfunctions:processReleaseNavigationResources FROM-CACHE
+> Task :dynamiccolors:packageReleaseResources FROM-CACHE
+> Task :dynamiccolors:processReleaseNavigationResources FROM-CACHE
+> Task :app:mergeReleaseNativeLibs
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:extractReleaseNativeSymbolTables FROM-CACHE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :flags:generateReleaseResources FROM-CACHE
+> Task :flags:packageReleaseResources FROM-CACHE
+> Task :flags:processReleaseNavigationResources FROM-CACHE
+> Task :appfunctions:parseReleaseLocalResources FROM-CACHE
+> Task :animationlib:parseReleaseLocalResources FROM-CACHE
+> Task :dynamiccolors:parseReleaseLocalResources FROM-CACHE
+> Task :dynamiccolors:generateReleaseRFile FROM-CACHE
+> Task :animationlib:generateReleaseRFile FROM-CACHE
+> Task :dynamiccolors:compileReleaseKotlin NO-SOURCE
+> Task :dynamiccolors:javaPreCompileRelease FROM-CACHE
+> Task :dynamiccolors:compileReleaseJavaWithJavac NO-SOURCE
+> Task :appfunctions:generateReleaseRFile FROM-CACHE
+> Task :dynamiccolors:bundleLibCompileToJarRelease
+> Task :iconloaderlib:generateReleaseResources FROM-CACHE
+> Task :iconloaderlib:packageReleaseResources FROM-CACHE
+> Task :iconloaderlib:processReleaseNavigationResources FROM-CACHE
+> Task :iconloaderlib:parseReleaseLocalResources FROM-CACHE
+> Task :usertypelib:generateReleaseResources FROM-CACHE
+> Task :usertypelib:packageReleaseResources FROM-CACHE
+> Task :usertypelib:processReleaseNavigationResources FROM-CACHE
+> Task :appfunctions:kspReleaseKotlin FROM-CACHE
+> Task :animationlib:compileReleaseKotlin FROM-CACHE
+> Task :usertypelib:parseReleaseLocalResources FROM-CACHE
+> Task :animationlib:javaPreCompileRelease FROM-CACHE
+> Task :usertypelib:generateReleaseRFile FROM-CACHE
+> Task :flags:parseReleaseLocalResources FROM-CACHE
+> Task :usertypelib:compileReleaseKotlin FROM-CACHE
+> Task :flags:generateReleaseRFile FROM-CACHE
+> Task :usertypelib:javaPreCompileRelease FROM-CACHE
+> Task :flags:compileReleaseKotlin NO-SOURCE
+> Task :flags:javaPreCompileRelease FROM-CACHE
+> Task :iconloaderlib:generateReleaseRFile FROM-CACHE
+> Task :appfunctions:compileReleaseKotlin FROM-CACHE
+> Task :usertypelib:compileReleaseJavaWithJavac NO-SOURCE
+> Task :appfunctions:javaPreCompileRelease FROM-CACHE
+> Task :appfunctions:compileReleaseJavaWithJavac NO-SOURCE
+> Task :usertypelib:bundleLibCompileToJarRelease
+> Task :appfunctions:bundleLibCompileToJarRelease
+> Task :iconloaderlib:javaPreCompileRelease FROM-CACHE
+> Task :msdllib:generateReleaseResources FROM-CACHE
+> Task :msdllib:packageReleaseResources FROM-CACHE
+> Task :msdllib:processReleaseNavigationResources FROM-CACHE
+> Task :msdllib:parseReleaseLocalResources FROM-CACHE
+> Task :launcher3-res:generateReleaseResources FROM-CACHE
+> Task :msdllib:generateReleaseRFile FROM-CACHE
+> Task :plugins:generateReleaseResources FROM-CACHE
+> Task :plugins:packageReleaseResources FROM-CACHE
+> Task :plugins:processReleaseNavigationResources FROM-CACHE
+> Task :plugins:parseReleaseLocalResources FROM-CACHE
+> Task :plugins:generateReleaseRFile FROM-CACHE
+> Task :launcher3-res:packageReleaseResources FROM-CACHE
+> Task :launcher3-res:processReleaseNavigationResources FROM-CACHE
+> Task :launcher3-res:parseReleaseLocalResources FROM-CACHE
+> Task :wmshellshared:generateReleaseResources FROM-CACHE
+> Task :widgetpicker:generateReleaseResources FROM-CACHE
+> Task :wmshellshared:packageReleaseResources FROM-CACHE
+> Task :wmshellshared:processReleaseNavigationResources FROM-CACHE
+> Task :wmshellshared:parseReleaseLocalResources FROM-CACHE
+> Task :widgetpicker:packageReleaseResources FROM-CACHE
+> Task :widgetpicker:processReleaseNavigationResources FROM-CACHE
+> Task :widgetpicker:parseReleaseLocalResources FROM-CACHE
+> Task :wmshellshared:generateReleaseRFile FROM-CACHE
+> Task :widgetpicker:generateReleaseRFile FROM-CACHE
+> Task :msdllib:compileReleaseKotlin FROM-CACHE
+> Task :msdllib:javaPreCompileRelease FROM-CACHE
+> Task :msdllib:compileReleaseJavaWithJavac NO-SOURCE
+> Task :msdllib:bundleLibCompileToJarRelease
+> Task :launcher3-res:generateReleaseRFile FROM-CACHE
+> Task :plugins:compileReleaseKotlin FROM-CACHE
+> Task :plugins:javaPreCompileRelease FROM-CACHE
+> Task :widgetpicker:kaptGenerateStubsReleaseKotlin FROM-CACHE
+> Task :animationlib:compileReleaseJavaWithJavac FROM-CACHE
+> Task :flags:compileReleaseJavaWithJavac FROM-CACHE
+> Task :animationlib:bundleLibCompileToJarRelease
+> Task :flags:bundleLibCompileToJarRelease
+> Task :wmshellshared:javaPreCompileRelease FROM-CACHE
+> Task :wmshellshared:compileReleaseKotlin FROM-CACHE
+> Task :wmshellshared:compileReleaseJavaWithJavac FROM-CACHE
+> Task :wmshellshared:bundleLibCompileToJarRelease
+> Task :launcher3-res:javaPreCompileRelease FROM-CACHE
+> Task :iconloaderlib:compileReleaseKotlin FROM-CACHE
+> Task :dynamiccolors:mergeReleaseGeneratedProguardFiles
+> Task :dynamiccolors:exportReleaseConsumerProguardFiles
+> Task :animationlib:mergeReleaseGeneratedProguardFiles
+> Task :animationlib:exportReleaseConsumerProguardFiles
+> Task :msdllib:mergeReleaseGeneratedProguardFiles
+> Task :msdllib:exportReleaseConsumerProguardFiles
+> Task :wmshellshared:mergeReleaseGeneratedProguardFiles
+> Task :wmshellshared:exportReleaseConsumerProguardFiles
+> Task :appfunctions:mergeReleaseGeneratedProguardFiles
+> Task :appfunctions:exportReleaseConsumerProguardFiles
+> Task :flags:mergeReleaseGeneratedProguardFiles
+> Task :flags:exportReleaseConsumerProguardFiles
+> Task :usertypelib:mergeReleaseGeneratedProguardFiles
+> Task :usertypelib:exportReleaseConsumerProguardFiles
+> Task :animationlib:bundleLibRuntimeToJarRelease
+> Task :iconloaderlib:compileReleaseJavaWithJavac FROM-CACHE
+> Task :iconloaderlib:bundleLibCompileToJarRelease
+> Task :iconloaderlib:mergeReleaseGeneratedProguardFiles
+> Task :iconloaderlib:exportReleaseConsumerProguardFiles
+> Task :app:checkReleaseDuplicateClasses
+> Task :animationlib:prepareReleaseArtProfile
+> Task :appfunctions:prepareReleaseArtProfile
+> Task :dynamiccolors:prepareReleaseArtProfile
+> Task :flags:prepareReleaseArtProfile
+> Task :iconloaderlib:prepareReleaseArtProfile
+> Task :launcher3-res:prepareReleaseArtProfile
+> Task :msdllib:prepareReleaseArtProfile
+> Task :usertypelib:prepareReleaseArtProfile
+> Task :wmshellshared:prepareReleaseArtProfile
+> Task :animationlib:mapReleaseSourceSetPaths
+> Task :app:generateLauncherProtos
+> Task :animationlib:compileReleaseLibraryResources FROM-CACHE
+> Task :app:generateReleaseResources FROM-CACHE
+> Task :animationlib:writeReleaseAarMetadata
+> Task :app:packageReleaseResources FROM-CACHE
+> Task :appfunctions:writeReleaseAarMetadata
+> Task :dynamiccolors:writeReleaseAarMetadata
+> Task :app:processReleaseNavigationResources FROM-CACHE
+> Task :flags:writeReleaseAarMetadata
+> Task :iconloaderlib:writeReleaseAarMetadata
+> Task :app:parseReleaseLocalResources FROM-CACHE
+> Task :launcher3-res:writeReleaseAarMetadata
+> Task :msdllib:writeReleaseAarMetadata
+> Task :usertypelib:writeReleaseAarMetadata
+> Task :plugins:compileReleaseJavaWithJavac FROM-CACHE
+> Task :wmshellshared:writeReleaseAarMetadata
+> Task :animationlib:extractDeepLinksRelease FROM-CACHE
+> Task :animationlib:processReleaseManifest FROM-CACHE
+> Task :plugins:bundleLibCompileToJarRelease
+> Task :plugins:mergeReleaseGeneratedProguardFiles
+> Task :appfunctions:extractDeepLinksRelease FROM-CACHE
+> Task :plugins:exportReleaseConsumerProguardFiles
+> Task :plugins:prepareReleaseArtProfile
+> Task :plugins:writeReleaseAarMetadata
+> Task :dynamiccolors:extractDeepLinksRelease FROM-CACHE
+> Task :app:generateReleaseRFile FROM-CACHE
+> Task :dynamiccolors:processReleaseManifest FROM-CACHE
+> Task :flags:extractDeepLinksRelease FROM-CACHE
+> Task :appfunctions:processReleaseManifest FROM-CACHE
+> Task :app:javaPreCompileRelease FROM-CACHE
+> Task :iconloaderlib:extractDeepLinksRelease FROM-CACHE
+> Task :flags:processReleaseManifest FROM-CACHE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:compileReleaseNavigationResources FROM-CACHE
+> Task :launcher3-res:extractDeepLinksRelease FROM-CACHE
+> Task :iconloaderlib:processReleaseManifest FROM-CACHE
+> Task :msdllib:extractDeepLinksRelease FROM-CACHE
+> Task :launcher3-res:processReleaseManifest FROM-CACHE
+> Task :msdllib:processReleaseManifest FROM-CACHE
+> Task :plugins:extractDeepLinksRelease FROM-CACHE
+> Task :usertypelib:extractDeepLinksRelease FROM-CACHE
+> Task :plugins:processReleaseManifest FROM-CACHE
+> Task :wmshellshared:extractDeepLinksRelease FROM-CACHE
+> Task :usertypelib:processReleaseManifest FROM-CACHE
+> Task :wmshellshared:processReleaseManifest FROM-CACHE
+> Task :appfunctions:mapReleaseSourceSetPaths
+> Task :dynamiccolors:mapReleaseSourceSetPaths
+> Task :dynamiccolors:compileReleaseLibraryResources FROM-CACHE
+> Task :appfunctions:compileReleaseLibraryResources FROM-CACHE
+> Task :iconloaderlib:mapReleaseSourceSetPaths
+> Task :flags:mapReleaseSourceSetPaths
+> Task :iconloaderlib:compileReleaseLibraryResources FROM-CACHE
+> Task :flags:compileReleaseLibraryResources FROM-CACHE
+> Task :msdllib:mapReleaseSourceSetPaths
+> Task :launcher3-res:mapReleaseSourceSetPaths
+> Task :msdllib:compileReleaseLibraryResources FROM-CACHE
+> Task :plugins:mapReleaseSourceSetPaths
+> Task :plugins:compileReleaseLibraryResources FROM-CACHE
+> Task :usertypelib:mapReleaseSourceSetPaths
+> Task :usertypelib:compileReleaseLibraryResources FROM-CACHE
+> Task :wmshellshared:mapReleaseSourceSetPaths
+> Task :wmshellshared:compileReleaseLibraryResources FROM-CACHE
+> Task :launcher3-res:compileReleaseLibraryResources FROM-CACHE
+> Task :dynamiccolors:bundleLibRuntimeToJarRelease
+> Task :flags:bundleLibRuntimeToJarRelease
+> Task :appfunctions:bundleLibRuntimeToJarRelease
+> Task :msdllib:bundleLibRuntimeToJarRelease
+> Task :iconloaderlib:bundleLibRuntimeToJarRelease
+> Task :plugins:bundleLibRuntimeToJarRelease
+> Task :wmshellshared:bundleLibRuntimeToJarRelease
+> Task :usertypelib:bundleLibRuntimeToJarRelease
+> Task :appfunctions:processReleaseJavaRes
+> Task :animationlib:processReleaseJavaRes
+> Task :dynamiccolors:processReleaseJavaRes NO-SOURCE
+> Task :flags:processReleaseJavaRes NO-SOURCE
+> Task :iconloaderlib:processReleaseJavaRes
+> Task :msdllib:processReleaseJavaRes
+> Task :usertypelib:processReleaseJavaRes
+> Task :plugins:processReleaseJavaRes
+> Task :animationlib:generateReleaseAssets UP-TO-DATE
+> Task :wmshellshared:processReleaseJavaRes
+> Task :appfunctions:generateReleaseAssets UP-TO-DATE
+> Task :animationlib:mergeReleaseAssets
+> Task :dynamiccolors:generateReleaseAssets UP-TO-DATE
+> Task :appfunctions:mergeReleaseAssets
+> Task :flags:generateReleaseAssets UP-TO-DATE
+> Task :dynamiccolors:mergeReleaseAssets
+> Task :iconloaderlib:generateReleaseAssets UP-TO-DATE
+> Task :widgetpicker:kaptReleaseKotlin FROM-CACHE
+> Task :flags:mergeReleaseAssets
+> Task :launcher3-res:generateReleaseAssets UP-TO-DATE
+> Task :iconloaderlib:mergeReleaseAssets
+> Task :msdllib:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseResources FROM-CACHE
+> Task :launcher3-res:mergeReleaseAssets
+> Task :plugins:generateReleaseAssets UP-TO-DATE
+> Task :msdllib:mergeReleaseAssets
+> Task :usertypelib:generateReleaseAssets UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease FROM-CACHE
+> Task :plugins:mergeReleaseAssets
+> Task :wmshellshared:generateReleaseAssets UP-TO-DATE
+> Task :usertypelib:mergeReleaseAssets
+> Task :animationlib:extractProguardFiles
+> Task :app:extractProguardFiles
+> Task :wmshellshared:mergeReleaseAssets
+> Task :app:mergeReleaseStartupProfile
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :appfunctions:createFullJarRelease
+> Task :appfunctions:extractProguardFiles
+> Task :widgetpicker:compileReleaseKotlin FROM-CACHE
+> Task :widgetpicker:javaPreCompileRelease FROM-CACHE
+> Task :app:extractReleaseVersionControlInfo
+> Task :dynamiccolors:createFullJarRelease
+> Task :dynamiccolors:extractProguardFiles
+> Task :widgetpicker:compileReleaseJavaWithJavac FROM-CACHE
+> Task :widgetpicker:bundleLibCompileToJarRelease
+> Task :launcher3-res:compileReleaseKotlin NO-SOURCE
+> Task :launcher3-res:compileReleaseJavaWithJavac NO-SOURCE
+> Task :launcher3-res:mergeReleaseGeneratedProguardFiles
+> Task :launcher3-res:exportReleaseConsumerProguardFiles
+> Task :widgetpicker:mergeReleaseGeneratedProguardFiles
+> Task :widgetpicker:exportReleaseConsumerProguardFiles
+> Task :launcher3-res:bundleLibCompileToJarRelease
+> Task :app:kaptGenerateStubsReleaseKotlin FROM-CACHE
+> Task :app:kaptReleaseKotlin FROM-CACHE
+> Task :app:compileReleaseKotlin FROM-CACHE
+> Task :app:compileReleaseJavaWithJavac FROM-CACHE
+> Task :widgetpicker:prepareReleaseArtProfile
+> Task :app:mergeReleaseArtProfile
+> Task :widgetpicker:writeReleaseAarMetadata
+> Task :dynamiccolors:generateReleaseLintModel
+> Task :animationlib:generateReleaseLintVitalModel
+> Task :widgetpicker:extractDeepLinksRelease FROM-CACHE
+> Task :launcher3-res:bundleLibRuntimeToJarRelease
+> Task :launcher3-res:processReleaseJavaRes NO-SOURCE
+> Task :widgetpicker:processReleaseManifest FROM-CACHE
+> Task :widgetpicker:mapReleaseSourceSetPaths
+> Task :widgetpicker:compileReleaseLibraryResources FROM-CACHE
+> Task :appfunctions:generateReleaseLintModel
+> Task :widgetpicker:processReleaseJavaRes
+> Task :widgetpicker:generateReleaseAssets UP-TO-DATE
+> Task :animationlib:lintVitalAnalyzeRelease FROM-CACHE
+> Task :widgetpicker:mergeReleaseAssets
+> Task :appfunctions:prepareLintJarForPublish
+> Task :animationlib:prepareLintJarForPublish
+> Task :animationlib:createFullJarRelease
+> Task :app:checkReleaseAarMetadata
+> Task :widgetpicker:bundleLibRuntimeToJarRelease
+> Task :flags:createFullJarRelease
+> Task :flags:extractProguardFiles
+> Task :animationlib:generateReleaseLintModel
+> Task :flags:generateReleaseLintModel
+> Task :iconloaderlib:createFullJarRelease
+> Task :flags:prepareLintJarForPublish
+> Task :iconloaderlib:extractProguardFiles
+> Task :usertypelib:createFullJarRelease
+> Task :usertypelib:extractProguardFiles
+> Task :iconloaderlib:prepareLintJarForPublish
+> Task :dynamiccolors:prepareLintJarForPublish
+> Task :launcher3-res:createFullJarRelease
+> Task :msdllib:createFullJarRelease
+> Task :launcher3-res:extractProguardFiles
+> Task :usertypelib:generateReleaseLintModel
+> Task :msdllib:extractProguardFiles
+> Task :plugins:createFullJarRelease
+> Task :plugins:extractProguardFiles
+> Task :msdllib:generateReleaseLintModel
+> Task :plugins:generateReleaseLintModel
+> Task :usertypelib:prepareLintJarForPublish
+> Task :msdllib:prepareLintJarForPublish
+> Task :plugins:prepareLintJarForPublish
+> Task :wmshellshared:createFullJarRelease
+> Task :wmshellshared:extractProguardFiles
+> Task :widgetpicker:createFullJarRelease
+> Task :widgetpicker:extractProguardFiles
+> Task :iconloaderlib:generateReleaseLintModel
+> Task :wmshellshared:generateReleaseLintModel
+> Task :launcher3-res:prepareLintJarForPublish
+> Task :wmshellshared:prepareLintJarForPublish
+> Task :launcher3-res:checkReleaseAarMetadata
+> Task :launcher3-res:extractDeepLinksForAarRelease FROM-CACHE
+> Task :dynamiccolors:checkReleaseAarMetadata
+> Task :dynamiccolors:extractDeepLinksForAarRelease FROM-CACHE
+> Task :launcher3-res:extractReleaseAnnotations FROM-CACHE
+> Task :dynamiccolors:extractReleaseAnnotations FROM-CACHE
+> Task :launcher3-res:mergeReleaseConsumerProguardFiles
+> Task :dynamiccolors:mergeReleaseConsumerProguardFiles
+> Task :launcher3-res:mergeReleaseJavaResource
+> Task :dynamiccolors:mergeReleaseJavaResource
+> Task :widgetpicker:generateReleaseLintModel
+> Task :widgetpicker:prepareLintJarForPublish
+> Task :dynamiccolors:syncReleaseLibJars FROM-CACHE
+> Task :launcher3-res:syncReleaseLibJars FROM-CACHE
+> Task :iconloaderlib:checkReleaseAarMetadata
+> Task :iconloaderlib:extractDeepLinksForAarRelease FROM-CACHE
+> Task :iconloaderlib:extractReleaseAnnotations FROM-CACHE
+> Task :iconloaderlib:mergeReleaseConsumerProguardFiles
+> Task :app:processReleaseMainManifest
+> Task :dynamiccolors:bundleReleaseLocalLintAar
+> Task :iconloaderlib:mergeReleaseJavaResource
+> Task :launcher3-res:generateReleaseLintModel
+> Task :iconloaderlib:syncReleaseLibJars FROM-CACHE
+> Task :animationlib:checkReleaseAarMetadata
+> Task :iconloaderlib:bundleReleaseLocalLintAar
+> Task :animationlib:extractDeepLinksForAarRelease FROM-CACHE
+> Task :animationlib:extractReleaseAnnotations FROM-CACHE
+> Task :animationlib:mergeReleaseConsumerProguardFiles
+> Task :msdllib:checkReleaseAarMetadata
+> Task :msdllib:extractDeepLinksForAarRelease FROM-CACHE
+> Task :animationlib:mergeReleaseJavaResource
+> Task :animationlib:syncReleaseLibJars FROM-CACHE
+> Task :app:processReleaseManifest
+> Task :msdllib:extractReleaseAnnotations FROM-CACHE
+> Task :animationlib:bundleReleaseLocalLintAar
+> Task :msdllib:mergeReleaseConsumerProguardFiles
+> Task :plugins:checkReleaseAarMetadata
+> Task :app:processReleaseManifestForPackage
+> Task :plugins:extractDeepLinksForAarRelease FROM-CACHE
+> Task :msdllib:mergeReleaseJavaResource
+> Task :launcher3-res:bundleReleaseLocalLintAar
+> Task :msdllib:syncReleaseLibJars FROM-CACHE
+> Task :msdllib:bundleReleaseLocalLintAar
+> Task :plugins:extractReleaseAnnotations FROM-CACHE
+> Task :plugins:mergeReleaseConsumerProguardFiles
+> Task :wmshellshared:checkReleaseAarMetadata
+> Task :wmshellshared:extractDeepLinksForAarRelease FROM-CACHE
+> Task :widgetpicker:checkReleaseAarMetadata
+> Task :widgetpicker:extractDeepLinksForAarRelease FROM-CACHE
+> Task :wmshellshared:extractReleaseAnnotations FROM-CACHE
+> Task :widgetpicker:extractReleaseAnnotations FROM-CACHE
+> Task :widgetpicker:mergeReleaseConsumerProguardFiles
+> Task :wmshellshared:mergeReleaseConsumerProguardFiles
+> Task :plugins:mergeReleaseJavaResource
+> Task :widgetpicker:mergeReleaseJavaResource
+> Task :wmshellshared:mergeReleaseJavaResource
+> Task :wmshellshared:syncReleaseLibJars FROM-CACHE
+> Task :plugins:syncReleaseLibJars FROM-CACHE
+> Task :plugins:bundleReleaseLocalLintAar
+> Task :wmshellshared:bundleReleaseLocalLintAar
+> Task :widgetpicker:syncReleaseLibJars FROM-CACHE
+> Task :widgetpicker:bundleReleaseLocalLintAar
+> Task :appfunctions:checkReleaseAarMetadata
+> Task :appfunctions:extractDeepLinksForAarRelease FROM-CACHE
+> Task :app:processReleaseJavaRes
+> Task :appfunctions:extractReleaseAnnotations FROM-CACHE
+> Task :appfunctions:mergeReleaseConsumerProguardFiles
+> Task :flags:checkReleaseAarMetadata
+> Task :appfunctions:mergeReleaseJavaResource
+> Task :flags:extractDeepLinksForAarRelease FROM-CACHE
+> Task :appfunctions:syncReleaseLibJars FROM-CACHE
+> Task :appfunctions:bundleReleaseLocalLintAar
+> Task :flags:extractReleaseAnnotations FROM-CACHE
+> Task :flags:mergeReleaseConsumerProguardFiles
+> Task :flags:mergeReleaseJavaResource
+> Task :flags:syncReleaseLibJars FROM-CACHE
+> Task :flags:bundleReleaseLocalLintAar
+> Task :app:mergeReleaseAssets
+> Task :usertypelib:checkReleaseAarMetadata
+> Task :app:compressReleaseAssets FROM-CACHE
+> Task :usertypelib:extractDeepLinksForAarRelease FROM-CACHE
+> Task :usertypelib:extractReleaseAnnotations FROM-CACHE
+> Task :usertypelib:mergeReleaseConsumerProguardFiles
+> Task :usertypelib:mergeReleaseJavaResource
+> Task :usertypelib:syncReleaseLibJars FROM-CACHE
+> Task :usertypelib:bundleReleaseLocalLintAar
+> Task :animationlib:writeReleaseLintModelMetadata
+> Task :appfunctions:lintVitalAnalyzeRelease FROM-CACHE
+> Task :appfunctions:writeReleaseLintModelMetadata
+> Task :app:generateReleaseLintVitalReportModel
+> Task :dynamiccolors:lintVitalAnalyzeRelease FROM-CACHE
+> Task :dynamiccolors:writeReleaseLintModelMetadata
+> Task :usertypelib:writeReleaseLintModelMetadata
+> Task :flags:lintVitalAnalyzeRelease FROM-CACHE
+> Task :flags:writeReleaseLintModelMetadata
+> Task :iconloaderlib:writeReleaseLintModelMetadata
+> Task :msdllib:writeReleaseLintModelMetadata
+> Task :plugins:writeReleaseLintModelMetadata
+> Task :iconloaderlib:lintVitalAnalyzeRelease FROM-CACHE
+> Task :widgetpicker:writeReleaseLintModelMetadata
+> Task :wmshellshared:writeReleaseLintModelMetadata
+> Task :launcher3-res:writeReleaseLintModelMetadata
+> Task :msdllib:lintVitalAnalyzeRelease FROM-CACHE
+> Task :plugins:lintVitalAnalyzeRelease FROM-CACHE
+> Task :usertypelib:lintVitalAnalyzeRelease FROM-CACHE
+> Task :widgetpicker:lintVitalAnalyzeRelease FROM-CACHE
+> Task :launcher3-res:lintVitalAnalyzeRelease FROM-CACHE
+> Task :wmshellshared:lintVitalAnalyzeRelease FROM-CACHE
+> Task :appfunctions:generateReleaseLintVitalModel
+> Task :dynamiccolors:generateReleaseLintVitalModel
+> Task :flags:generateReleaseLintVitalModel
+> Task :iconloaderlib:generateReleaseLintVitalModel
+> Task :launcher3-res:generateReleaseLintVitalModel
+> Task :msdllib:generateReleaseLintVitalModel
+> Task :plugins:generateReleaseLintVitalModel
+> Task :usertypelib:generateReleaseLintVitalModel
+> Task :widgetpicker:generateReleaseLintVitalModel
+> Task :wmshellshared:generateReleaseLintVitalModel
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:mergeReleaseJavaResource
+warn: removing resource app.folio.launcher:string/allow_rotation_title without required default value.
+warn: removing resource app.folio.launcher:string/folder_name_format_exact without required default value.
+warn: removing resource app.folio.launcher:string/folder_name_format_overflow without required default value.
+warn: removing resource app.folio.launcher:string/item_added_to_workspace without required default value.
+warn: removing resource app.folio.launcher:string/widgets_full_sheet_cancel_button_description without required default value.
+warn: removing resource app.folio.launcher:string/widgets_full_sheet_search_bar_hint without required default value.
+warn: removing resource app.folio.launcher:string/work_profile_edu_accept without required default value.
+
+> Task :app:processReleaseResources
+> Task :app:expandReleaseArtProfileWildcards FROM-CACHE
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:produceReleaseComposeMapping FROM-CACHE
+> Task :app:reportReleaseComposeMappingErrors
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:mergeReleaseComposeMapping FROM-CACHE
+> Task :app:compileReleaseArtProfile FROM-CACHE
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798088017863.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Loom/Loom/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 46s
+442 actionable tasks: 263 executed, 179 from cache
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
+V2 Signer: certificate DN: CN=Folio
+V2 Signer: certificate SHA-256 digest: 5acbbd65b56a3da013474344a728f1a6cdcfeefce22f45ca916f5f8141124018
