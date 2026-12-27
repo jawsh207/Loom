@@ -141,3 +141,6 @@ copy the `signature:` and `cert:` lines from the run's summary back into the cla
 ## License
 
 Apache License 2.0, like the AOSP and GrapheneOS code it's built from.
+
+The app carries these texts too, in `gradle/modules/app/src/main/assets/licenses/`. When `LICENSE` or `NOTICE`
+changes, copy it there as `LICENSE.txt` or `NOTICE.txt`.

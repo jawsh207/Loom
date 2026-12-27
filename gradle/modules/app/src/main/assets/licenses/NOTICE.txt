@@ -1,0 +1,30 @@
+Loom
+Copyright (C) 2026 The Folio Authors (Loom was called Folio before 0.3)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes the following third-party work:
+
+Android Open Source Project and GrapheneOS
+Loom is built on Launcher3 and parts of SystemUI from the Android Open Source Project, as distributed
+by GrapheneOS (https://github.com/GrapheneOS). Copyright (C) The Android Open Source Project.
+Licensed under the Apache License, Version 2.0. VENDORED.md lists the exact versions and changes.
+
+Readability4J
+A Kotlin port of Mozilla's Readability.js (https://github.com/dankito/Readability4J), licensed under
+the Apache License, Version 2.0. Readability.js is Copyright (c) 2010 Arc90 Inc, under the same license.
+
+jsoup
+Copyright (c) 2009-2026 Jonathan Hedley (https://jsoup.org/)
+Licensed under the MIT License (assets/licenses/MIT-jsoup.txt in the app).
+
+SLF4J, which Readability4J uses
+Copyright (c) 2004-2022 QOS.ch Sarl (Switzerland)
+Licensed under the MIT License (assets/licenses/MIT-slf4j.txt in the app).
+
+Protocol Buffers (protobuf-javalite)
+Copyright 2008 Google Inc.
+Licensed under the BSD 3-Clause License (assets/licenses/BSD-3-Clause-protobuf.txt in the app).
+
+AndroidX, Material Components, Dagger, Guava, javax.inject, Kotlin and kotlinx.coroutines
+Licensed under the Apache License, Version 2.0.
